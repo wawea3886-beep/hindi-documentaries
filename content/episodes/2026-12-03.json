@@ -1,0 +1,2112 @@
+{
+  "date": "2026-12-03",
+  "stage": "done",
+  "generatedAt": "2026-12-02T15:58:46.108Z",
+  "language": "ur",
+  "topic": {
+    "name": "Mars Polar Lander: The Probe That Went Silent Before Landing",
+    "category": "mystery",
+    "angle": "On December 3, 1999, NASA lost contact with a lander just before it touched down on Mars, and investigators could only guess whether a false landing signal shut the engines off too early.",
+    "why": "Anniversary today: contact was lost on 3 December 1999.",
+    "wikiTitles": [
+      "Mars Polar Lander",
+      "Mars Climate Orbiter",
+      "Deep Space 2",
+      "Mars Global Surveyor"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Mars Polar Lander",
+      "url": "https://en.wikipedia.org/wiki/Mars_Polar_Lander"
+    },
+    {
+      "title": "Mars Climate Orbiter",
+      "url": "https://en.wikipedia.org/wiki/Mars_Climate_Orbiter"
+    },
+    {
+      "title": "Deep Space 2",
+      "url": "https://en.wikipedia.org/wiki/Deep_Space_2"
+    },
+    {
+      "title": "Mars Global Surveyor",
+      "url": "https://en.wikipedia.org/wiki/Mars_Global_Surveyor"
+    }
+  ],
+  "photos": [
+    {
+      "id": "p1",
+      "title": "Solar system",
+      "description": "This is a montage of planetary images taken by spacecraft managed by the Jet Propulsion Laboratory in Pasadena, CA. Included are (from top to bottom) images of Mercury, Venus, Earth (and Moon), Mars, ",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Solar_system.jpg/1920px-Solar_system.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Solar_system.jpg",
+      "width": 1920,
+      "height": 2389,
+      "artist": "NASA/JPL",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p2",
+      "title": "Phoenix landing (PIA09943 cropped)",
+      "description": "An artist's pre-launch rendition of the Phoenix Mars probe during landing, which occurred successfully on May 25, 2008. The sophisticated landing system on Phoenix was designed to allow the spacecraft",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Phoenix_landing_%28PIA09943_cropped%29.jpg/1920px-Phoenix_landing_%28PIA09943_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Phoenix_landing_(PIA09943_cropped).jpg",
+      "width": 1920,
+      "height": 1280,
+      "artist": "NASA/JPL/Corby Waste",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p3",
+      "title": "Mars transparent",
+      "description": "",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mars_transparent.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_transparent.png",
+      "width": 1920,
+      "height": 1920,
+      "artist": "Unknown",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p4",
+      "title": "Mars Polar Lander undergoes testing",
+      "description": "In the Spacecraft Assembly and Encapsulation Facility-2 (SAEF-2), a KSC technician looks over the Mars Polar Lander before its encapsulation inside the backshell, a protective cover. The solar-powered",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Mars_Polar_Lander_undergoes_testing.jpg/1920px-Mars_Polar_Lander_undergoes_testing.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Polar_Lander_undergoes_testing.jpg",
+      "width": 1920,
+      "height": 1263,
+      "artist": "NASA, Image ID: KSC-98PC-1610",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p5",
+      "title": "Mars Polar Lander prelaunch",
+      "description": "Mars Polar Lander and Deep Space 2 beeing mounted on Delta upper stage",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Mars_Polar_Lander_prelaunch.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Polar_Lander_prelaunch.jpg",
+      "width": 1920,
+      "height": 1516,
+      "artist": "Unknown",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p6",
+      "title": "Mars Polar Lander close-up",
+      "description": "In the Spacecraft Assembly and Encapsulation Facility-2 (SAEF-2), the camera takes a close look at the Mars Polar Lander. The solar-powered spacecraft is targeted for launch from Cape Canaveral Air St",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Mars_Polar_Lander_close-up.jpg/1920px-Mars_Polar_Lander_close-up.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Polar_Lander_close-up.jpg",
+      "width": 1920,
+      "height": 1257,
+      "artist": "NASA, Image ID: KSC-98PC-1349",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p7",
+      "title": "Mars Polar Lander - targeted landing sector",
+      "description": "Map of the targeted landing region of Mars by the Mars Polar Lander.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Mars_Polar_Lander_-_targeted_landing_sector.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Polar_Lander_-_targeted_landing_sector.png",
+      "width": 1920,
+      "height": 1598,
+      "artist": "NASA",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p8",
+      "title": "Mars Polar Lander - spacecraft diagram",
+      "description": "Annotated diagram of the Mars Polar Lander spacecraft.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Mars_Polar_Lander_-_spacecraft_diagram.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Polar_Lander_-_spacecraft_diagram.png",
+      "width": 1920,
+      "height": 1525,
+      "artist": "NASA",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p9",
+      "title": "Mars Polar Lander - launch photo",
+      "description": "Launch photo of the Mars Polar Lander spacecraft aboard a Delta II rocket lifting off from Launch Complex 17A.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Mars_Polar_Lander_-_launch_photo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Polar_Lander_-_launch_photo.png",
+      "width": 1920,
+      "height": 3216,
+      "artist": "NASA/KSC",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p10",
+      "title": "Mars Polar Lander - launch configuration diagram",
+      "description": "Annotated diagram of the Mars Polar Lander launch configuration of a Delta II launch vehicle.",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Mars_Polar_Lander_-_launch_configuration_diagram.png/1920px-Mars_Polar_Lander_-_launch_configuration_diagram.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Polar_Lander_-_launch_configuration_diagram.png",
+      "width": 1920,
+      "height": 1645,
+      "artist": "NASA",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p11",
+      "title": "Mars Polar Lander - landing diagram",
+      "description": "Landing diagram of Mars Polar Lander.",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Mars_Polar_Lander_-_landing_diagram.png/1920px-Mars_Polar_Lander_-_landing_diagram.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Polar_Lander_-_landing_diagram.png",
+      "width": 1920,
+      "height": 1316,
+      "artist": "NASA",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p12",
+      "title": "Mars Polar Lander - interplanetary trajectory",
+      "description": "Diagram of the interplanetary trajectory of Mars Polar Lander enroute from Earth to Mars.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Mars_Polar_Lander_-_interplanetary_trajectory.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Polar_Lander_-_interplanetary_trajectory.png",
+      "width": 1920,
+      "height": 1617,
+      "artist": "NASA",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p13",
+      "title": "Mars Polar Lander - cruise configuration",
+      "description": "Diagram of the cruise stage configuration of Mars Polar Lander.",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Mars_Polar_Lander_-_cruise_configuration.png/1920px-Mars_Polar_Lander_-_cruise_configuration.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Polar_Lander_-_cruise_configuration.png",
+      "width": 1920,
+      "height": 1490,
+      "artist": "NASA",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p14",
+      "title": "Mars Polar Lander - artist depiction",
+      "description": "\"The Mars Polar Lander is shown on the surface of Mars. The spacecraft will travel 10 months from Earth to Mars to land near the southern polar cap in December 1999 and carry out a three- month missio",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Mars_Polar_Lander_-_artist_depiction.png/1920px-Mars_Polar_Lander_-_artist_depiction.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Polar_Lander_-_artist_depiction.png",
+      "width": 1920,
+      "height": 1559,
+      "artist": "NASA / JPL",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p15",
+      "title": "Mars Polar Lander - Mars Microphone instrument photo - microphone",
+      "description": "Instrument photo of the Mars Microphone that was incorporated into Mars Polar Lander.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Mars_Polar_Lander_-_Mars_Microphone_instrument_photo_-_microphone.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Polar_Lander_-_Mars_Microphone_instrument_photo_-_microphone.jpg",
+      "width": 1920,
+      "height": 2602,
+      "artist": "NASA / JPL",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p16",
+      "title": "Mars Polar Lander - MARDI instrument photo - mardi",
+      "description": "Instrument photo of the Mars Decent Imager that was incorporated into the Mars Polar Lander.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Mars_Polar_Lander_-_MARDI_instrument_photo_-_mardi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Polar_Lander_-_MARDI_instrument_photo_-_mardi.jpg",
+      "width": 1920,
+      "height": 1437,
+      "artist": "NASA / JPL / MSSS",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p17",
+      "title": "MSL Artist Concept (PIA14164 crop)",
+      "description": "Mars Rover Curiosity in Artist's Concept, Tall - This artist concept features NASA's Mars Science Laboratory Curiosity rover, a mobile robot for investigating Mars' past or present ability to sustain ",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/MSL_Artist_Concept_%28PIA14164_crop%29.jpg/1920px-MSL_Artist_Concept_%28PIA14164_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:MSL_Artist_Concept_(PIA14164_crop).jpg",
+      "width": 1920,
+      "height": 1440,
+      "artist": "NASA/JPL-Caltech",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p18",
+      "title": "M98patch",
+      "description": "The w:Mars Polar Lander mission logo.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/M98patch.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:M98patch.png",
+      "width": 1920,
+      "height": 1806,
+      "artist": "NASA JPL",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p19",
+      "title": "2001 mars odyssey wizja",
+      "description": "Artist's concept of 2001 Mars Odyssey spacecraft over Syrtis Major Planum.",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2001_mars_odyssey_wizja.jpg/1920px-2001_mars_odyssey_wizja.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:2001_mars_odyssey_wizja.jpg",
+      "width": 1920,
+      "height": 1562,
+      "artist": "NASA/JPL/Corby Waste",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p20",
+      "title": "Mars Observer - PMIRR Diagram",
+      "description": "Mars Pressure Modulator Infrared Radiometer (PMIRR) diagram. \"The Pressure Modulator Infrared Radiometer (PMIRR) will measure the temperature, water content, and pressure of the thin Martian atmospher",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Mars_Observer_-_PMIRR_Diagram.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Observer_-_PMIRR_Diagram.png",
+      "width": 1920,
+      "height": 1181,
+      "artist": "NASA/JPL",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p21",
+      "title": "Mars Climate orbiter - awaiting spin test - mco9811165",
+      "description": "In the Spacecraft Assembly and Encapsulation Facility -2 (SAEF-2), workers prepare the Mars Climate Orbiter for a spin test. Photos taken on November 13, 1998. Targeted for launch aboard a Delta II ro",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Mars_Climate_orbiter_-_awaiting_spin_test_-_mco9811165.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Climate_orbiter_-_awaiting_spin_test_-_mco9811165.jpg",
+      "width": 1920,
+      "height": 1280,
+      "artist": "NASA/JPL",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p22",
+      "title": "Mars Climate Orbiter during tests",
+      "description": "The Mars Surveyor '98 Climate Orbiter is shown here during acoustic tests that simulate launch conditions. The orbiter was to conduct a two year primary mission to profile the Martian atmosphere and m",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Mars_Climate_Orbiter_during_tests.jpg/1920px-Mars_Climate_Orbiter_during_tests.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Climate_Orbiter_during_tests.jpg",
+      "width": 1920,
+      "height": 2509,
+      "artist": "NASA",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p23",
+      "title": "Mars Climate Orbiter 2",
+      "description": "Artist's rendering of the Mars Climate Orbiter",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Mars_Climate_Orbiter_2.jpg/1920px-Mars_Climate_Orbiter_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Climate_Orbiter_2.jpg",
+      "width": 1920,
+      "height": 1745,
+      "artist": "NASA/JPL/Corby Waste",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p24",
+      "title": "Mars Climate Orbiter 1",
+      "description": "Mars Climate Orbiter photo taken in the Lockheed Martin Astronautics facility in Denver, Colorado in January 1998. It shows the assembly of the Mars Surveyor 98 Orbiter.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Mars_Climate_Orbiter_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Mars_Climate_Orbiter_1.jpg",
+      "width": 1920,
+      "height": 2430,
+      "artist": "NASA/JPL",
+      "license": "Public domain",
+      "licenseUrl": ""
+    }
+  ],
+  "youtube": {},
+  "meta": {
+    "youtubeTitle": "The Lander That Went Silent Before Touching Mars | Polar Lander True Story",
+    "slug": "2026-12-03-mars-polar-lander-the-probe-that-went-silent-before-landing",
+    "thumbnailText": "SILENT ON MARS",
+    "thumbnailPrompt": "A small lone spacecraft lander with three legs hovering above a rust-red, icy Martian south polar landscape, dark starry sky, dramatic rim lighting, high contrast, large empty dark space on the left for text, no people",
+    "characters": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars.",
+    "descriptionEn": "On December 3, 1999, NASA's Mars Polar Lander was minutes from touching down near the south pole of Mars. Engineers waited for a signal that would confirm a landing. It never came. In this documentary we follow the lander from its launch on January 3, 1999 to its final moments, along with the two tiny Deep Space 2 probes it carried. We look at the instruments it planned to use to hunt for ice and climate clues, the tense descent plan, and the failure review board's search for answers. Was a false touchdown signal to blame? What else could have gone wrong? And how did the loss of Mars Climate Orbiter just months earlier shape the story? Watch to find out.",
+    "descriptionUr": "3 December 1999 ko NASA ka Mars Polar Lander Mars ke south pole ke qareeb utarne hi wala tha. Mission control mein engineers ek signal ka intezar kar rahe thay jo kamyab landing ki tasdeeq karta. Wo signal kabhi nahi aaya. Is documentary mein hum lander ke launch se uske aakhri lamhon tak ka safar dekhte hain, saath hi do chhoti Deep Space 2 probes ki kahani bhi. Kya ek jhoota touchdown signal engines ko bund kar gaya? Aur Mars Climate Orbiter ki nakami ka is se kya talluq tha? Poori kahani jaanne ke liye aakhir tak dekhein.",
+    "tags": [
+      "mars polar lander",
+      "mars polar lander failure",
+      "mars polar lander sfs",
+      "deep space 2",
+      "mars polar lander documentary",
+      "mars polar lander in urdu",
+      "mars polar lander urdu",
+      "nasa mars failure",
+      "mars lander lost 1999",
+      "deep space 2 probes",
+      "mars climate orbiter",
+      "mars surveyor 98",
+      "mars south pole lander",
+      "planum australe",
+      "nasa mission failure",
+      "space documentary urdu",
+      "mars mission in urdu",
+      "nasa documentary roman urdu",
+      "mars lander kaise gum hua",
+      "mars global surveyor",
+      "mars mystery",
+      "nasa 1999 mars"
+    ],
+    "searchNames": [
+      "mars polar lander",
+      "deep space 2",
+      "mars lander 1999"
+    ],
+    "hashtags": [
+      "#MarsPolarLander",
+      "#NASA",
+      "#SpaceMystery"
+    ],
+    "metaDescription": "How NASA's Mars Polar Lander fell silent on December 3, 1999, minutes before touchdown, and what the failure board concluded about a false landing signal.",
+    "trendingTags": [
+      "mars polar lander",
+      "mars polar lander failure",
+      "mars polar lander sfs",
+      "deep space 2"
+    ]
+  },
+  "chapters": [
+    {
+      "titleEn": "Silence at 20:39 UTC",
+      "titleRoman": "20:39 UTC par khamoshi",
+      "covers": "Cold open: December 3, 1999, expected communication at 20:39 UTC after landing, no signal, lander declared lost. Questions: what happened, was it a false touchdown signal, what became of the probes. Promise of what the viewer will learn.",
+      "words": 220,
+      "beats": [
+        {
+          "id": "c1b1",
+          "text": "3 دسمبر 1999۔ Mars Polar Lander مریخ پر اتر رہا تھا، اور NASA کے مشن آپریٹرز اس کے ایک ہی signal کے منتظر تھے۔",
+          "roman": "3 December 1999. Mars Polar Lander Marikh par utar raha tha, aur NASA ke mission operators is ke ek hi signal ke muntazir thay.",
+          "visual": {
+            "type": "clip",
+            "query": "control room monitors",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "factFix": "The scene of everyone in NASA mission control watching the clock and screens is an invented detail. The sources only say communication was expected at 20:39 UTC and was never reestablished."
+        },
+        {
+          "id": "c1b2",
+          "text": "وقت تھا 20:39 UTC۔ Mars Polar Lander کو سطحِ مریخ پر اتر کر زمین کو پہلا پیغام بھیجنا تھا۔ لیکن اسکرینوں پر صرف خاموشی تھی۔",
+          "roman": "Waqt tha 20:39 UTC. Mars Polar Lander ko satah-e Marikh par utar kar zameen ko pehla paigham bhejna tha. Lekin screenon par sirf khamoshi thi.",
+          "visual": {
+            "type": "card",
+            "title": "3 DECEMBER 1999",
+            "text": "Expected signal: 20:39 UTC"
+          },
+          "highlight": "20:39 UTC"
+        },
+        {
+          "id": "c1b3",
+          "text": "انتظار بڑھتا گیا۔ کوئی signal نہیں آیا۔ نہ اگلے منٹوں میں، نہ بعد میں۔ آخرکار lander کو lost declare کر دیا گیا۔",
+          "roman": "Intezar barhta gaya. Koi signal nahi aaya. Na agle minuton mein, na baad mein. Aakhirkar lander ko lost declare kar diya gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "wall clock ticking",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c1b4",
+          "text": "یہ spacecraft 290 کلوگرام کا تھا، اور اس کا مشن مریخ کے جنوبی قطب کے قریب برف اور موسم کا راز تلاش کرنا تھا۔",
+          "roman": "Yeh spacecraft 290 kilogram ka tha, aur is ka mission Marikh ke janubi qutb ke qareeb barf aur mausam ka raaz talash karna tha.",
+          "visual": {
+            "type": "clip",
+            "query": "red desert dunes",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "290 KILOGRAMS"
+        },
+        {
+          "id": "c1b5",
+          "text": "تو آخر ہوا کیا؟ کیا lander سطح تک پہنچا؟ یا کوئی چھوٹی سی غلطی اسے مریخ کو چھونے سے پہلے ہی لے ڈوبی؟",
+          "roman": "To aakhir hua kya? Kya lander satah tak pohancha? Ya koi chhoti si ghalti isay Marikh ko chhoone se pehle hi le doobi?",
+          "visual": {
+            "type": "clip",
+            "query": "stars night sky",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c1b6",
+          "text": "کیا کسی false touchdown signal نے engines بند کروا دیے تھے؟ اور اس کے ساتھ گئی دو چھوٹی probes کا کیا بنا؟",
+          "roman": "Kya kisi false touchdown signal ne engines band karwa diye thay? Aur is ke sath gayi do chhoti probes ka kya bana?",
+          "visual": {
+            "type": "clip",
+            "query": "worried engineer monitor",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c1b7",
+          "text": "دوستو، اس video میں ہم اس mission کی پوری کہانی دیکھیں گے۔ اسے کیوں بنایا گیا، کیسا تھا، اور اتنے سالوں بعد بھی یہ سوال کیوں زندہ ہیں۔",
+          "roman": "Doston, is video mein hum is mission ki poori kahani dekhen ge. Isay kyun banaya gaya, kaisa tha, aur itne saalon baad bhi yeh sawal kyun zinda hain.",
+          "visual": {
+            "type": "clip",
+            "query": "space telescope observatory",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c1b8",
+          "text": "ہم یہ بھی دیکھیں گے کہ کون سی وجوہات کبھی ثابت نہیں ہو سکیں، اور probes کے بارے میں کیا معلوم ہے۔",
+          "roman": "Hum yeh bhi dekhen ge ke kaun si wajuhaat kabhi sabit nahi ho sakin, aur probes ke bare mein kya maloom hai.",
+          "visual": {
+            "type": "clip",
+            "query": "old documents desk",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c1b9",
+          "text": "اصل وجہ یقین سے معلوم نہیں، مگر Failure Review Board نے سب سے زیادہ ممکن وجہ ضرور بتائی تھی۔",
+          "roman": "Asal wajah yaqeen se maloom nahi, magar Failure Review Board ne sab se zyada mumkin wajah zaroor batayi thi.",
+          "visual": {
+            "type": "clip",
+            "query": "investigation meeting room",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c1b10",
+          "text": "تو چلیے، اس رات سے پہلے کی کہانی سے شروع کرتے ہیں، جب مریخ کے لیے ایک سستا اور نیا راستہ چنا گیا تھا۔",
+          "roman": "To chaliye, is raat se pehle ki kahani se shuru karte hain, jab Marikh ke liye ek sasta aur naya rasta chuna gaya tha.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket launch smoke",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        }
+      ],
+      "checked": true
+    },
+    {
+      "titleEn": "A Cheaper Way to Mars",
+      "titleRoman": "Mars tak sasta raasta",
+      "covers": "Mars Surveyor '98 program, small low-cost spacecraft approach from the Mars Climate Orbiter source, companion orbiter and lander, total lander cost US$165 million (development 110, launch 45, operations 10).",
+      "words": 380,
+      "beats": [
+        {
+          "id": "c2b1",
+          "text": "نوّے کی دہائی میں NASA کے سامنے ایک مسئلہ تھا۔ Mars Observer کھو چکا تھا، اور International Space Station کے بڑھتے اخراجات بھی سر پر تھے۔",
+          "roman": "Nawway ki dahai mein NASA ke samne ek masla tha. Mars Observer kho chuka tha, aur International Space Station ke barhte akhrajaat bhi sar par thay.",
+          "visual": {
+            "type": "clip",
+            "query": "space station orbit earth",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c2b2",
+          "text": "اس لیے NASA نے چھوٹے اور سستے سائنسی probes کی طرف دیکھنا شروع کیا۔ مقصد یہ تھا کہ کم خرچ میں focused سائنس کی جائے۔",
+          "roman": "Is liye NASA ne chhote aur saste saainsi probes ki taraf dekhna shuru kiya. Maqsad yeh tha ke kam kharch mein focused science ki jaye.",
+          "visual": {
+            "type": "clip",
+            "query": "small satellite assembly",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c2b3",
+          "text": "1994 میں Panel on Small Spacecraft Technology بنایا گیا۔ اس panel نے طے کیا کہ نئے spacecraft کا وزن 1,000 کلوگرام سے کم ہو اور instruments بہت focused ہوں۔",
+          "roman": "1994 mein Panel on Small Spacecraft Technology banaya gaya. Is panel ne tay kiya ke naye spacecraft ka wazan 1,000 kilogram se kam ho aur instruments bohat focused hon.",
+          "visual": {
+            "type": "clip",
+            "query": "engineers meeting table",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "UNDER 1,000 KG"
+        },
+        {
+          "id": "c2b4",
+          "text": "پھر 1995 میں نیا Mars Surveyor program شروع ہوا۔ اس کے مشن محدود مقاصد، کم لاگت اور بار بار launches کے اصول پر بنائے گئے تھے۔",
+          "roman": "Phir 1995 mein naya Mars Surveyor program shuru hua. Is ke mission mehdood maqasid, kam laagat aur bar bar launches ke usool par banaye gaye thay.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket launch pad",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c2b5",
+          "text": "اس program کا پہلا مشن Mars Global Surveyor تھا، جو 1996 میں روانہ ہوا۔ اس کا کام پورے مریخ کا نقشہ بنانا اور geology کا data جمع کرنا تھا۔",
+          "roman": "Is program ka pehla mission Mars Global Surveyor tha, jo 1996 mein rawana hua. Is ka kaam poore Marikh ka naqsha banana aur geology ka data jama karna tha.",
+          "visual": {
+            "type": "clip",
+            "query": "planet mars rotating",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c2b6",
+          "text": "اس کے بعد باری آئی Mars Surveyor '98 کی۔ اس میں دو spacecraft شامل تھے، ایک orbiter اور ایک lander، جو مل کر کام کرنے والے تھے۔",
+          "roman": "Is ke baad baari aayi Mars Surveyor '98 ki. Is mein do spacecraft shamil thay, ek orbiter aur ek lander, jo mil kar kaam karne wale thay.",
+          "visual": {
+            "type": "clip",
+            "query": "spacecraft clean room",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c2b7",
+          "text": "Orbiter کا نام Mars Climate Orbiter تھا۔ اس کا وزن 638 کلوگرام تھا، اور وہ 11 دسمبر 1998 کو launch ہوا۔ وہ مریخ کے موسم کا مطالعہ کرنے والا تھا۔",
+          "roman": "Orbiter ka naam Mars Climate Orbiter tha. Is ka wazan 638 kilogram tha, aur woh 11 December 1998 ko launch hua. Woh Marikh ke mausam ka mutalia karne wala tha.",
+          "visual": {
+            "type": "clip",
+            "query": "satellite orbiting planet",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "638 KG ORBITER"
+        },
+        {
+          "id": "c2b8",
+          "text": "اس orbiter کا ایک اور کام بھی تھا۔ اسے lander کے لیے communications relay بننا تھا، یعنی lander کا data زمین تک پہنچانے میں مدد دینی تھی۔",
+          "roman": "Is orbiter ka ek aur kaam bhi tha. Isay lander ke liye communications relay banna tha, yani lander ka data zameen tak pohanchane mein madad deni thi.",
+          "visual": {
+            "type": "clip",
+            "query": "satellite dish antenna",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c2b9",
+          "text": "اور lander؟ وہ Mars Polar Lander تھا، جس کا وزن 290 کلوگرام تھا۔ اسے 3 جنوری 1999 کو Delta II rocket کے ذریعے روانہ کیا گیا۔",
+          "roman": "Aur lander? Woh Mars Polar Lander tha, jis ka wazan 290 kilogram tha. Isay 3 January 1999 ko Delta II rocket ke zariye rawana kiya gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket liftoff night",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c2b10",
+          "text": "اب سوال لاگت کا تھا۔ Mars Polar Lander کی کل لاگت US$165 million تھی۔ یہ رقم تین حصوں میں بٹی ہوئی تھی۔",
+          "roman": "Ab sawal laagat ka tha. Mars Polar Lander ki kul laagat US$165 million thi. Yeh raqam teen hisson mein bati hui thi.",
+          "visual": {
+            "type": "card",
+            "title": "US$165 MILLION",
+            "text": "Total cost of Mars Polar Lander"
+          }
+        },
+        {
+          "id": "c2b11",
+          "text": "Spacecraft کی development پر US$110 million خرچ ہوئے۔ Launch کا اندازہ US$45 million تھا، اور mission operations کے لیے US$10 million رکھے گئے۔",
+          "roman": "Spacecraft ki development par US$110 million kharch hue. Launch ka andaza US$45 million tha, aur mission operations ke liye US$10 million rakhe gaye.",
+          "visual": {
+            "type": "clip",
+            "query": "calculator budget papers",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "110 + 45 + 10 MILLION"
+        },
+        {
+          "id": "c2b12",
+          "text": "اگر orbiter اور lander دونوں کو ساتھ جوڑیں تو NASA کے مطابق ان کی کل project cost US$327.6 million بنتی تھی۔ اس میں launch کا حصہ US$91.7 million تھا۔",
+          "roman": "Agar orbiter aur lander dono ko sath jodein to NASA ke mutabiq un ki kul project cost US$327.6 million banti thi. Is mein launch ka hissa US$91.7 million tha.",
+          "visual": {
+            "type": "clip",
+            "query": "financial charts screen",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c2b13",
+          "text": "یہ منصوبہ سستا ضرور تھا، مگر اس کے اہداف بہت بڑے تھے۔ ایک طرف orbiter کو مریخ کے گرد گھومنا تھا، دوسری طرف lander کو جنوبی قطب پر اترنا تھا۔",
+          "roman": "Yeh mansooba sasta zaroor tha, magar is ke ahdaaf bohat bare thay. Ek taraf orbiter ko Marikh ke gird ghoomna tha, doosri taraf lander ko janubi qutb par utarna tha.",
+          "visual": {
+            "type": "clip",
+            "query": "mars surface animation",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c2b14",
+          "text": "بعد میں جب دونوں مشن ناکام ہوئے تو Thomas Young کے مطابق Mars Surveyor '98 program کم از کم 30 فیصد کم funded تھا۔",
+          "roman": "Baad mein jab dono mission nakam hue to Thomas Young ke mutabiq Mars Surveyor '98 program kam az kam 30 feesad kam funded tha.",
+          "visual": {
+            "type": "clip",
+            "query": "empty office hallway",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "UNDERFUNDED BY 30%"
+        },
+        {
+          "id": "c2b15",
+          "text": "اس پر ہم آخر میں بات کریں گے۔ فی الحال دیکھتے ہیں کہ lander کو کہاں جانا تھا، اور وہاں کیا تلاش کرنا تھا۔",
+          "roman": "Is par hum aakhir mein baat karen ge. Fil haal dekhte hain ke lander ko kahan jana tha, aur wahan kya talash karna tha.",
+          "visual": {
+            "type": "clip",
+            "query": "frozen polar landscape",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        }
+      ],
+      "checked": true
+    },
+    {
+      "titleEn": "Hunting for Ice at the Pole",
+      "titleRoman": "Qutb par barf ki talash",
+      "covers": "Mission objectives: frozen water under dust, climate history, landing site in Planum Australe/Ultimi Scopuli, Send Your Name to Mars CD-ROM with one million names.",
+      "words": 380,
+      "beats": [
+        {
+          "id": "c3b1",
+          "text": "Mars Polar Lander کی منزل مریخ کا جنوبی قطب تھا۔ لیکن یہ جگہ آخر کیوں چنی گئی تھی؟ اس کے پیچھے ایک بڑا سوال تھا۔",
+          "roman": "Mars Polar Lander ki manzil Marikh ka janubi qutb tha. Lekin yeh jagah aakhir kyun chuni gayi thi? Is ke peechhe ek bara sawal tha.",
+          "visual": {
+            "type": "clip",
+            "query": "polar ice landscape",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c3b2",
+          "text": "NASA کو شک تھا کہ جنوبی قطب پر dust کی پتلی تہہ کے نیچے جمی ہوئی پانی کی بڑی مقدار موجود ہو سکتی ہے۔",
+          "roman": "NASA ko shak tha ke janubi qutb par dust ki patli tah ke neeche jami hui pani ki bari miqdar maujood ho sakti hai.",
+          "visual": {
+            "type": "clip",
+            "query": "frozen ice layers",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "FROZEN WATER UNDER DUST"
+        },
+        {
+          "id": "c3b3",
+          "text": "Landing site چننے میں سب سے بڑا عامل یہی تھا کہ مریخ کے جنوبی قطب میں ممکنہ پانی کتنا ہو سکتا ہے۔",
+          "roman": "Landing site chunne mein sab se bara amil yehi tha ke Marikh ke janubi qutb mein mumkina pani kitna ho sakta hai.",
+          "visual": {
+            "type": "clip",
+            "query": "scientist examining map",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c3b4",
+          "text": "مشن کی بڑی امید یہی تھی کہ قطب کی مٹی کے نیچے پانی کے نشان مل جائیں گے۔",
+          "roman": "Mission ki bari umeed yehi thi ke qutb ki mitti ke neeche pani ke nishan mil jayen ge.",
+          "visual": {
+            "type": "clip",
+            "query": "soil sample closeup",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c3b5",
+          "text": "ہدف کا علاقہ Planum Australe میں تھا۔ Landing zone کا نام Ultimi Scopuli تھا، کیونکہ وہاں بہت سے scopuli ہیں، یعنی lobate یا irregular scarps۔",
+          "roman": "Hadaf ka ilaqa Planum Australe mein tha. Landing zone ka naam Ultimi Scopuli tha, kyunke wahan bohat se scopuli hain, yani lobate ya irregular scarps.",
+          "visual": {
+            "type": "clip",
+            "query": "rocky cliff scarps",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c3b6",
+          "text": "Lander کو تقریباً 76°S اور 195°W کے آس پاس اترنا تھا۔ یہ مریخ کے جنوبی قطب کے قریب کا علاقہ ہے۔",
+          "roman": "Lander ko taqriban 76°S aur 195°W ke aas paas utarna tha. Yeh Marikh ke janubi qutb ke qareeb ka ilaqa hai.",
+          "visual": {
+            "type": "map",
+            "place": "Planum Australe, Mars",
+            "lat": -76,
+            "lon": 165,
+            "zoom": "region",
+            "label": "Planum Australe landing target"
+          },
+          "highlight": "76°S 195°W"
+        },
+        {
+          "id": "c3b7",
+          "text": "Deep Space 2 کی دو چھوٹی probes کو بھی تقریباً 73°S اور 210°W کے قریب سطح سے ٹکرانا تھا۔ یہ دونوں مشن ایک ہی علاقے کے لیے بنے تھے۔",
+          "roman": "Deep Space 2 ki do chhoti probes ko bhi taqriban 73°S aur 210°W ke qareeb satah se takrana tha. Yeh dono mission ek hi ilaqe ke liye banay thay.",
+          "visual": {
+            "type": "clip",
+            "query": "meteor impact animation",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c3b8",
+          "text": "لیکن مشن صرف برف ڈھونڈنے تک محدود نہیں تھا۔ اس کے کئی primary objectives تھے، اور ہر ایک مریخ کی کہانی کا الگ حصہ بتاتا۔",
+          "roman": "Lekin mission sirf barf dhoondne tak mehdood nahi tha. Is ke kai primary objectives thay, aur har ek Marikh ki kahani ka alag hissa batata.",
+          "visual": {
+            "type": "clip",
+            "query": "scientist laboratory",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c3b9",
+          "text": "پہلا مقصد تھا layered terrain پر اترنا، جو جنوبی قطبی علاقے میں پایا جاتا ہے۔ پھر قدیم climates اور حالیہ periodic climate change کے ثبوت تلاش کرنا۔",
+          "roman": "Pehla maqsad tha layered terrain par utarna, jo janubi qutbi ilaqe mein paya jata hai. Phir qadeem climates aur haalia periodic climate change ke saboot talash karna.",
+          "visual": {
+            "type": "clip",
+            "query": "rock layers canyon",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c3b10",
+          "text": "موجودہ climate اور موسمی تبدیلی کو سمجھنا بھی ضروری تھا، خاص طور پر atmosphere اور سطحِ مریخ کے درمیان water vapor کے تبادلے کو۔",
+          "roman": "Maujooda climate aur mausami tabdeeli ko samajhna bhi zaroori tha, khas tor par atmosphere aur satah-e Marikh ke darmiyan water vapor ke tabadle ko.",
+          "visual": {
+            "type": "clip",
+            "query": "clouds weather timelapse",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c3b11",
+          "text": "Lander کو near-surface ground ice تلاش کرنی تھی، اور مٹی میں physically یا chemically بندھے carbon dioxide اور پانی کا تجزیہ کرنا تھا۔",
+          "roman": "Lander ko near-surface ground ice talash karni thi, aur mitti mein physically ya chemically bandhe carbon dioxide aur pani ka tajziya karna tha.",
+          "visual": {
+            "type": "clip",
+            "query": "laboratory sample analysis",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c3b12",
+          "text": "آخری مقصد landing site کی surface morphology، geology، topography اور weather کا مطالعہ تھا، یعنی زمین کی شکلیں، ساخت، اونچ نیچ اور موسم۔",
+          "roman": "Aakhri maqsad landing site ki surface morphology, geology, topography aur weather ka mutalia tha, yani zameen ki shaklein, saakht, unch neech aur mausam.",
+          "visual": {
+            "type": "clip",
+            "query": "terrain elevation map",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c3b13",
+          "text": "منصوبے کے مطابق lander کو کم از کم 90 Martian sols تک سائنس کرنی تھی، اور extended mission کا امکان بھی موجود تھا۔",
+          "roman": "Mansoobe ke mutabiq lander ko kam az kam 90 Martian sols tak science karni thi, aur extended mission ka imkan bhi maujood tha.",
+          "visual": {
+            "type": "clip",
+            "query": "calendar pages turning",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "AT LEAST 90 SOLS"
+        },
+        {
+          "id": "c3b14",
+          "text": "ایک دلچسپ بات سنیے۔ Lander پر ایک CD-ROM بھی رکھی گئی تھی، جس میں دنیا بھر کے ایک million بچوں کے نام محفوظ تھے۔",
+          "roman": "Ek dilchasp baat suniye. Lander par ek CD-ROM bhi rakhi gayi thi, jis mein duniya bhar ke ek million bachchon ke naam mehfooz thay.",
+          "visual": {
+            "type": "clip",
+            "query": "compact disc spinning",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "1 MILLION NAMES"
+        },
+        {
+          "id": "c3b15",
+          "text": "اس مہم کا نام تھا Send Your Name to Mars۔ اس کا مقصد بچوں میں space program کے لیے دلچسپی پیدا کرنا تھا۔",
+          "roman": "Is muhim ka naam tha Send Your Name to Mars. Is ka maqsad bachchon mein space program ke liye dilchaspi paida karna tha.",
+          "visual": {
+            "type": "clip",
+            "query": "children classroom science",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c3b16",
+          "text": "یعنی lander صرف سائنس کا آلہ نہیں تھا، وہ ایک million بچوں کے ناموں کا مسافر بھی تھا۔",
+          "roman": "Yani lander sirf science ka aala nahi tha, woh ek million bachchon ke namon ka musafir bhi tha.",
+          "visual": {
+            "type": "clip",
+            "query": "child looking at stars",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c3b17",
+          "text": "تو منزل طے تھی، سوال طے تھے، اور تیاری بھی۔ اب سوال یہ ہے کہ اتنے بڑے اہداف کے لیے یہ مشین اندر سے کیسی تھی؟",
+          "roman": "To manzil tay thi, sawal tay thay, aur tayyari bhi. Ab sawal yeh hai ke itne bare ahdaaf ke liye yeh machine andar se kaisi thi?",
+          "visual": {
+            "type": "clip",
+            "query": "spacecraft engineering workshop",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        }
+      ],
+      "checked": true
+    },
+    {
+      "titleEn": "Inside the Machine",
+      "titleRoman": "Machine ke andar",
+      "covers": "Design: 290 kg, 3.6 m wide, legs with crushable honeycomb, thrusters, Doppler radar, communications via DTE and UHF relay, solar arrays and nickel-hydrogen battery, instruments: MARDI, stereo imager, LIDAR, robotic arm, TEGA, Mars Microphone.",
+      "words": 480,
+      "beats": [
+        {
+          "id": "c4b1",
+          "text": "یہ lander تقریباً 290 kilogram وزنی تھا۔ پھیلی ہوئی legs اور solar arrays کے ساتھ اس کی چوڑائی 3.6 meters اور اونچائی 1.06 meters تھی۔",
+          "roman": "Yeh lander taqreeban 290 kilogram wazni tha. Phaili hui legs aur solar arrays ke saath is ki chorai 3.6 meters aur unchai 1.06 meters thi.",
+          "visual": {
+            "type": "clip",
+            "query": "spacecraft clean room",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "290 KILOGRAMS"
+        },
+        {
+          "id": "c4b2",
+          "text": "اس کی بنیاد aluminum honeycomb deck سے بنی تھی۔ کنارے graphite-epoxy کی composite sheets سے بنائے گئے تھے اور تین aluminum legs لگی تھیں۔",
+          "roman": "Is ki bunyad aluminum honeycomb deck se bani thi. Kinare graphite-epoxy ki composite sheets se banaye gaye thay aur teen aluminum legs lagi thin.",
+          "visual": {
+            "type": "clip",
+            "query": "honeycomb metal structure",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c4b3",
+          "text": "لینڈنگ کے وقت legs کو compression springs کھولتے۔ ہر leg کے اندر crushable aluminum honeycomb inserts تھے، جو زمین سے ٹکرانے کا جھٹکا جذب کرتے۔",
+          "roman": "Landing ke waqt legs ko compression springs kholte. Har leg ke andar crushable aluminum honeycomb inserts thay, jo zameen se takraane ka jhatka jazb karte.",
+          "visual": {
+            "type": "clip",
+            "query": "landing gear shock",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c4b4",
+          "text": "deck پر ایک چھوٹا thermal Faraday cage بنا ہوا تھا۔ اس میں computer، power electronics، batteries اور communication کا سامان رکھا گیا تھا اور redundant units بھی تھیں۔",
+          "roman": "Deck par ek chhota thermal Faraday cage bana hua tha. Is mein computer, power electronics, batteries aur communication ka saman rakha gaya tha aur redundant units bhi thin.",
+          "visual": {
+            "type": "clip",
+            "query": "circuit board electronics",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c4b5",
+          "text": "اترتے وقت کے لیے تین clusters تھے۔ ہر cluster میں چار 266-newton hydrazine thrusters لگے تھے، یعنی کل بارہ engines، جو pulse کی صورت میں چلتے تھے۔",
+          "roman": "Utarte waqt ke liye teen clusters thay. Har cluster mein chaar 266-newton hydrazine thrusters lagay thay, yani kul barah engines, jo pulse ki soorat mein chalte thay.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket thruster firing",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "12 THRUSTER ENGINES"
+        },
+        {
+          "id": "c4b6",
+          "text": "اونچائی ناپنے کے لیے Doppler radar system موجود تھا۔ ایک attitude control subsystem lander کو صحیح سمت میں اتارتا تھا، تاکہ solar power اور communication بہتر رہے۔",
+          "roman": "Unchai napne ke liye Doppler radar system maujood tha. Ek attitude control subsystem lander ko sahi simt mein utarta tha, taake solar power aur communication behtar rahe.",
+          "visual": {
+            "type": "clip",
+            "query": "radar antenna dish",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c4b7",
+          "text": "lander کے پاس دو hydrazine tanks تھے، جن میں 64 kilograms propellant تھا۔ انہیں helium سے pressurize کیا گیا تھا اور وہ cruise اور descent مراحل میں کام آتے۔",
+          "roman": "Lander ke paas do hydrazine tanks thay, jin mein 64 kilograms propellant tha. Unhein helium se pressurize kiya gaya tha aur woh cruise aur descent marahil mein kaam aate.",
+          "visual": {
+            "type": "clip",
+            "query": "fuel tank industrial",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c4b8",
+          "text": "communication کا اصل منصوبہ یہ تھا کہ data Mars Climate Orbiter کے ذریعے UHF antenna سے جائے گا۔ مگر وہ orbiter کھو چکا تھا۔",
+          "roman": "Communication ka asal mansooba yeh tha ke data Mars Climate Orbiter ke zariye UHF antenna se jaye ga. Magar woh orbiter kho chuka tha.",
+          "visual": {
+            "type": "clip",
+            "query": "satellite dish night",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c4b9",
+          "text": "تو متبادل کیا تھا؟ deck پر ایک steerable medium-gain antenna تھا، جو Direct-To-Earth link کے ذریعے سیدھا NASA کے Deep Space Network سے بات کر سکتا تھا۔",
+          "roman": "To mutabadil kya tha? Deck par ek steerable medium-gain antenna tha, jo Direct-To-Earth link ke zariye seedha NASA ke Deep Space Network se baat kar sakta tha.",
+          "visual": {
+            "type": "clip",
+            "query": "radio telescope dish",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "DIRECT-TO-EARTH LINK"
+        },
+        {
+          "id": "c4b10",
+          "text": "دوسرا راستہ Mars Global Surveyor کا UHF relay تھا۔ مگر اس طریقے میں زمین سے lander کو commands نہیں بھیجے جا سکتے تھے، صرف data ملتا۔",
+          "roman": "Doosra rasta Mars Global Surveyor ka UHF relay tha. Magar is tareeqay mein zameen se lander ko commands nahi bheje ja sakte thay, sirf data milta.",
+          "visual": {
+            "type": "clip",
+            "query": "orbiter satellite space",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c4b11",
+          "text": "Direct link کی return speed 12.6 kbit/s تھی اور UHF relay کی 128 kbit/s۔ ہر communication event صرف ایک گھنٹے کا ہوتا، کیونکہ amplifiers میں گرمی جمع ہوتی۔",
+          "roman": "Direct link ki return speed 12.6 kbit/s thi aur UHF relay ki 128 kbit/s. Har communication event sirf ek ghantay ka hota, kyunke amplifiers mein garmi jama hoti.",
+          "visual": {
+            "type": "clip",
+            "query": "data stream screen",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c4b12",
+          "text": "سطح پر دو 3.6-meter gallium arsenide solar arrays کھلنے تھے۔ مجموعی طور پر تقریباً 200 watts کی توقع تھی، اور روزانہ آٹھ سے نو گھنٹے operating time۔",
+          "roman": "Satah par do 3.6-meter gallium arsenide solar arrays khulne thay. Mujmui taur par taqreeban 200 watts ki tawaqqo thi, aur rozana aath se nau ghantay operating time.",
+          "visual": {
+            "type": "clip",
+            "query": "solar panels sunlight",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "200 WATTS"
+        },
+        {
+          "id": "c4b13",
+          "text": "رات کے لیے 16-ampere-hour کی nickel-hydrogen battery تھی، جو دن میں charge ہو کر heater چلاتی۔ مگر یہی نظام lander کی عمر محدود کرتا۔",
+          "roman": "Raat ke liye 16-ampere-hour ki nickel-hydrogen battery thi, jo din mein charge ho kar heater chalati. Magar yahi nizam lander ki umar mehdood karta.",
+          "visual": {
+            "type": "clip",
+            "query": "battery cells closeup",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c4b14",
+          "text": "کیونکہ گرمیوں کے آخر میں دن ٹھنڈے ہوتے جاتے۔ heater کو کم power ملتی، battery جم جاتی، اور وہیں lander کی operating life ختم ہو جاتی۔",
+          "roman": "Kyunke garmiyon ke aakhir mein din thande hote jate. Heater ko kam power milti, battery jam jati, aur wahin lander ki operating life khatam ho jati.",
+          "visual": {
+            "type": "clip",
+            "query": "frozen frost landscape",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c4b15",
+          "text": "اب instruments دیکھیے۔ lander کے نیچے Mars Descent Imager یعنی MARDI لگا تھا، جسے اترتے ہوئے 30 images لینی تھیں تاکہ landing area کا geological context ملے۔",
+          "roman": "Ab instruments dekhiye. Lander ke neeche Mars Descent Imager yani MARDI laga tha, jise utarte hue 30 images leni thin taake landing area ka geological context mile.",
+          "visual": {
+            "type": "clip",
+            "query": "camera lens closeup",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c4b16",
+          "text": "ایک meter اونچے mast پر Surface Stereo Imager تھا، جو robotic arm کے لیے دلچسپ جگہیں چنتا اور فضا میں dust اور water vapor بھی ناپتا۔",
+          "roman": "Ek meter unchay mast par Surface Stereo Imager tha, jo robotic arm ke liye dilchasp jagahein chunta aur fiza mein dust aur water vapor bhi napta.",
+          "visual": {
+            "type": "clip",
+            "query": "panoramic camera mast",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c4b17",
+          "text": "LIDAR lander کے اوپر تین kilometers تک aerosols کو پرکھتا۔ ایک meter لمبے robotic arm کے سرے پر scoop تھا، جو مٹی کھود کر نمونے لیتا۔",
+          "roman": "LIDAR lander ke upar teen kilometers tak aerosols ko parakhta. Ek meter lambay robotic arm ke sire par scoop tha, jo mitti khod kar namoonay leta.",
+          "visual": {
+            "type": "clip",
+            "query": "robotic arm machinery",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c4b18",
+          "text": "پھر TEGA تھا۔ نمونے آٹھ ovens میں سے ایک میں 1,000 °C پر گرم ہوتے، تاکہ پانی، برف اور carbon dioxide کی مقدار معلوم ہو۔",
+          "roman": "Phir TEGA tha. Namoonay aath ovens mein se ek mein 1,000 °C par garam hotay, taake pani, barf aur carbon dioxide ki miqdar maloom ho.",
+          "visual": {
+            "type": "clip",
+            "query": "laboratory furnace heating",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "1,000 °C OVEN"
+        },
+        {
+          "id": "c4b19",
+          "text": "آخر میں Mars Microphone۔ یہ کسی دوسرے سیارے پر آوازیں record کرنے والا پہلا instrument بننا تھا، اور اس میں hearing aids والا microphone لگا تھا۔",
+          "roman": "Aakhir mein Mars Microphone. Yeh kisi doosre sayyare par awazein record karne wala pehla instrument banna tha, aur is mein hearing aids wala microphone laga tha.",
+          "visual": {
+            "type": "clip",
+            "query": "microphone recording studio",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c4b20",
+          "text": "مشین تیار تھی، مگر Mars Polar Lander اکیلا نہیں جا رہا تھا۔ اس کے ساتھ دو بہت چھوٹے مسافر بھی تھے اور ان کا منصوبہ بالکل مختلف تھا۔",
+          "roman": "Machine tayyar thi, magar Mars Polar Lander akela nahi ja raha tha. Is ke saath do bohat chhotay musafir bhi thay aur un ka mansooba bilkul mukhtalif tha.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket payload fairing",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        }
+      ],
+      "checked": true
+    },
+    {
+      "titleEn": "Two Tiny Penetrators",
+      "titleRoman": "Do chhoti probes",
+      "covers": "Deep Space 2 Scott and Amundsen, 2.4 kg each, impact at about 179 m/s, forebody penetrating 0.6 m, Evolved Water Experiment, 80,000 g electronics, US$28 million, New Millennium Program.",
+      "words": 380,
+      "beats": [
+        {
+          "id": "c5b1",
+          "text": "Mars Polar Lander کے ساتھ دو بہت چھوٹے مسافر بھی گئے تھے۔ انہیں Deep Space 2 کہا جاتا تھا، اور ان کے نام تھے Scott اور Amundsen۔",
+          "roman": "Mars Polar Lander ke saath do bohat chhotay musafir bhi gaye thay. Unhein Deep Space 2 kaha jata tha, aur un ke naam thay Scott aur Amundsen.",
+          "visual": {
+            "type": "clip",
+            "query": "small probe spacecraft",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c5b2",
+          "text": "یہ نام Robert Falcon Scott اور Roald Amundsen کے اعزاز میں رکھے گئے تھے، جو زمین کے South Pole تک پہنچنے والے پہلے explorers تھے۔",
+          "roman": "Yeh naam Robert Falcon Scott aur Roald Amundsen ke ezaz mein rakhe gaye thay, jo zameen ke South Pole tak pohanchne wale pehle explorers thay.",
+          "visual": {
+            "type": "clip",
+            "query": "antarctic ice expedition",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c5b3",
+          "text": "Deep Space 2 NASA کے New Millennium Program کا حصہ تھا۔ اس program کا مقصد خطرہ مول لے کر نئی technologies کو آزمانا تھا۔",
+          "roman": "Deep Space 2 NASA ke New Millennium Program ka hissa tha. Is program ka maqsad khatra mol le kar nayi technologies ko azmana tha.",
+          "visual": {
+            "type": "clip",
+            "query": "engineers testing prototype",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c5b4",
+          "text": "اس کا motto تھا: Taking risks to reduce future danger۔ منصوبہ Jet Propulsion Laboratory نے چلایا، جس میں کئی اور ادارے بھی شریک تھے۔",
+          "roman": "Is ka motto tha: Taking risks to reduce future danger. Mansooba Jet Propulsion Laboratory ne chalaya, jis mein kai aur idaray bhi shareek thay.",
+          "visual": {
+            "type": "clip",
+            "query": "laboratory research team",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "TAKING RISKS"
+        },
+        {
+          "id": "c5b5",
+          "text": "ہر probe کا وزن صرف 2.4 kilograms تھا۔ وہ ایک basketball جتنے protective aeroshell میں بند تھا، اور اس میں کوئی parachute نہیں تھا۔",
+          "roman": "Har probe ka wazan sirf 2.4 kilograms tha. Woh ek basketball jitne protective aeroshell mein band tha, aur is mein koi parachute nahi tha.",
+          "visual": {
+            "type": "clip",
+            "query": "basketball closeup",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "2.4 KG EACH"
+        },
+        {
+          "id": "c5b6",
+          "text": "منصوبہ یہ تھا کہ shells الگ ہو کر تقریباً 73°S 210°W کے قریب سطح سے ٹکرائیں۔ رفتار 179 m/s سے زیادہ ہونی تھی۔",
+          "roman": "Mansooba yeh tha ke shells alag ho kar taqreeban 73°S 210°W ke qareeb satah se takraayein. Raftaar 179 m/s se zyada honi thi.",
+          "visual": {
+            "type": "clip",
+            "query": "high speed impact",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c5b7",
+          "text": "ٹکراؤ پر shell ٹوٹتا، اور grapefruit جتنا probe مٹی میں گھس کر دو حصوں میں بٹ جاتا۔ نچلا حصہ forebody 0.6 meters تک اندر جا سکتا تھا۔",
+          "roman": "Takrao par shell tootta, aur grapefruit jitna probe mitti mein ghus kar do hisson mein bat jata. Nichla hissa forebody 0.6 meters tak andar ja sakta tha.",
+          "visual": {
+            "type": "clip",
+            "query": "soil digging closeup",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c5b8",
+          "text": "اوپر کا حصہ aftbody سطح پر رہتا۔ وہ UHF antenna سے Mars Global Surveyor کو data بھیجتا، اور Surveyor اسے relay کر کے زمین تک پہنچاتا۔",
+          "roman": "Oopar ka hissa aftbody satah par rehta. Woh UHF antenna se Mars Global Surveyor ko data bhejta, aur Surveyor use relay kar ke zameen tak pohunchata.",
+          "visual": {
+            "type": "clip",
+            "query": "satellite orbiting planet",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c5b9",
+          "text": "forebody میں سب سے اہم instrument تھا Evolved Water Experiment۔ یہ مٹی کا نمونہ گرم کرتا، اور tunable diode laser سے اس کی بھاپ کی spectroscopy کرتا۔",
+          "roman": "Forebody mein sab se aham instrument tha Evolved Water Experiment. Yeh mitti ka namoona garam karta, aur tunable diode laser se is ki bhaap ki spectroscopy karta.",
+          "visual": {
+            "type": "clip",
+            "query": "laser laboratory beam",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c5b10",
+          "text": "ہر probe میں کل پانچ instruments تھے۔ ان میں دو accelerometers، ایک موسمی sensor، اور مٹی کی thermal conductivity ناپنے والے temperature sensors بھی شامل تھے۔",
+          "roman": "Har probe mein kul paanch instruments thay. In mein do accelerometers, ek mausami sensor, aur mitti ki thermal conductivity napne walay temperature sensors bhi shamil thay.",
+          "visual": {
+            "type": "clip",
+            "query": "scientist measuring instrument",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c5b11",
+          "text": "impact accelerometer کی range ±120,000 g تھی۔ اور electronics کو تقریباً 80,000 g کا جھٹکا اور منفی 80 °C تک کی سردی برداشت کرنی تھی۔",
+          "roman": "Impact accelerometer ki range ±120,000 g thi. Aur electronics ko taqreeban 80,000 g ka jhatka aur minus 80 °C tak ki sardi bardasht karni thi.",
+          "visual": {
+            "type": "clip",
+            "query": "crash test slow",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "80,000 G IMPACT"
+        },
+        {
+          "id": "c5b12",
+          "text": "مزید مشکل یہ تھی کہ forebody اور aftbody کی acceleration میں 30,000 g تک فرق ممکن تھا۔ اس لیے JPL نے نئی packaging techniques اپنائیں۔",
+          "roman": "Mazeed mushkil yeh thi ke forebody aur aftbody ki acceleration mein 30,000 g tak farq mumkin tha. Is liye JPL ne nayi packaging techniques apnayin.",
+          "visual": {
+            "type": "clip",
+            "query": "engineer circuit assembly",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c5b13",
+          "text": "ان میں chip-on-board technology شامل تھی، تاکہ components زیادہ densely pack ہو سکیں۔ اور ایک flexible umbilical cable، 1 meter لمبی، forebody کو جوڑتی تھی۔",
+          "roman": "In mein chip-on-board technology shamil thi, taake components zyada densely pack ho saken. Aur ek flexible umbilical cable, 1 meter lambi, forebody ko jorti thi.",
+          "visual": {
+            "type": "clip",
+            "query": "microchip macro",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c5b14",
+          "text": "Yardney Technical Products کے ساتھ JPL نے lithium-thionyl chloride والی دو non-rechargeable cells بنائیں۔ انہیں impact اور thermal tests سے گزارا گیا۔",
+          "roman": "Yardney Technical Products ke saath JPL ne lithium-thionyl chloride wali do non-rechargeable cells banayin. Unhein impact aur thermal tests se guzara gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "battery testing laboratory",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c5b15",
+          "text": "پورے Deep Space 2 منصوبے کی development cost US$28 million تھی۔ یہ رقم Mars Polar Lander کے US$165 million کے مقابلے میں بہت کم تھی۔",
+          "roman": "Poore Deep Space 2 mansoobay ki development cost US$28 million thi. Yeh raqam Mars Polar Lander ke US$165 million ke muqable mein bohat kam thi.",
+          "visual": {
+            "type": "clip",
+            "query": "budget calculator money",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "US$28 MILLION"
+        },
+        {
+          "id": "c5b16",
+          "text": "اصل مقصد یہ پرکھنا تھا کہ کیا penetrator کم لاگت میں سیارے کی subsurface تک رسائی دے سکتا ہے۔",
+          "roman": "Asal maqsad yeh parakhna tha ke kya penetrator kam laagat mein sayyare ki subsurface tak rasai de sakta hai.",
+          "visual": {
+            "type": "clip",
+            "query": "drilling rig ground",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c5b17",
+          "text": "science goals میں مٹی کے اندر برف کی تلاش بھی تھی۔ مگر کیا یہ چھوٹے مسافر اپنا پیغام زمین تک بھیج پائے؟",
+          "roman": "Science goals mein mitti ke andar barf ki talash bhi thi. Magar kya yeh chhotay musafir apna paigham zameen tak bhej paye?",
+          "visual": {
+            "type": "clip",
+            "query": "dark space stars",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        }
+      ],
+      "checked": true
+    },
+    {
+      "titleEn": "Launch and a Lost Orbiter",
+      "titleRoman": "Launch aur gum hota orbiter",
+      "covers": "Launch January 3, 1999 on Delta II; Mars Climate Orbiter lost September 23, 1999 due to unit mismatch (pound-force seconds vs newton-seconds); loss of the planned relay; lander to use direct-to-Earth link or Mars Global Surveyor.",
+      "words": 420,
+      "beats": [
+        {
+          "id": "c6b1",
+          "text": "3 January 1999۔ Cape Canaveral سے Mars Polar Lander کو لے کر ایک Delta II 7425-9.5 rocket اڑا۔ وقت تھا 20:21:10 UTC۔",
+          "roman": "3 January 1999. Cape Canaveral se Mars Polar Lander ko le kar ek Delta II 7425-9.5 rocket uda. Waqt tha 20:21:10 UTC.",
+          "visual": {
+            "type": "card",
+            "title": "3 JANUARY 1999",
+            "text": "Mars Polar Lander launches on a Delta II"
+          }
+        },
+        {
+          "id": "c6b2",
+          "text": "یہ launch Space Launch Complex 17B سے ہوا۔ ایک ہفتے سے کچھ زیادہ پہلے، Mars Climate Orbiter Space Launch Complex 17A سے روانہ ہوا تھا۔",
+          "roman": "Yeh launch Space Launch Complex 17B se hua. Is se pehle, Mars Climate Orbiter Space Launch Complex 17A se rawana hua tha.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket launch smoke",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "factFix": "The sources do not mention a photo caption or any disagreement. S1 says the lander launched from SLC-17B, and S2 says the Orbiter launched from SLC-17A. These are two different missions, so the claim of a source conflict is invented."
+        },
+        {
+          "id": "c6b3",
+          "text": "Thiokol Star 48B تیسرے stage نے spacecraft کو Mars کی طرف 11 مہینے کے transfer trajectory پر ڈالا۔ پوری burn sequence 47.7 منٹ جاری رہی۔",
+          "roman": "Thiokol Star 48B teesre stage ne spacecraft ko Mars ki taraf 11 mahine ke transfer trajectory par dala. Poori burn sequence 47.7 minute jari rahi.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket engine flames",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "47.7 MINUTE BURN"
+        },
+        {
+          "id": "c6b4",
+          "text": "راستے میں spacecraft ایک aeroshell کے اندر بند تھا اور cruise stage اسے power اور زمین سے communication دیتا رہا۔ final velocity، Mars کے حوالے سے، 6.884 km/s تھی۔",
+          "roman": "Raastay mein spacecraft ek aeroshell ke andar band tha aur cruise stage use power aur zameen se communication deta raha. Final velocity, Mars ke hawale se, 6.884 km/s thi.",
+          "visual": {
+            "type": "clip",
+            "query": "spacecraft deep space",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c6b5",
+          "text": "اس سے چند ہفتے پہلے، 11 December 1998 کو، اس کا ساتھی مشن Mars Climate Orbiter روانہ ہو چکا تھا۔ اس کا وزن 638 kilograms تھا۔",
+          "roman": "Is se chand hafte pehle, 11 December 1998 ko, is ka saathi mission Mars Climate Orbiter rawana ho chuka tha. Is ka wazan 638 kilograms tha.",
+          "visual": {
+            "type": "clip",
+            "query": "satellite assembly workers",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c6b6",
+          "text": "orbiter کا کام صرف Mars کا موسم دیکھنا نہیں تھا۔ اسے lander کے لیے communications relay بھی بننا تھا، یعنی lander کا data پہنچانے والا پل۔",
+          "roman": "Orbiter ka kaam sirf Mars ka mausam dekhna nahi tha. Use lander ke liye communications relay bhi banna tha, yani lander ka data pohunchane wala pul.",
+          "visual": {
+            "type": "clip",
+            "query": "communication satellite orbit",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c6b7",
+          "text": "23 September 1999 کو orbiter نے 09:00:46 UTC پر orbital insertion شروع کیا۔ پھر وہ Mars کے پیچھے گیا، اور 09:04:52 UTC پر رابطہ ٹوٹ گیا۔",
+          "roman": "23 September 1999 ko orbiter ne 09:00:46 UTC par orbital insertion shuru kiya. Phir woh Mars ke peechay gaya, aur 09:04:52 UTC par rabta toot gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "mission control monitors",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "09:04:52 UTC"
+        },
+        {
+          "id": "c6b8",
+          "text": "رابطہ توقع سے 49 سیکنڈ پہلے ٹوٹا، اور دوبارہ کبھی بحال نہیں ہوا۔ spacecraft Mars کے قریب ضرورت سے کہیں کم altitude پر پہنچ چکا تھا۔",
+          "roman": "Rabta tawaqqo se 49 second pehle toota, aur dobara kabhi bahal nahi hua. Spacecraft Mars ke qareeb zaroorat se kahin kam altitude par pohanch chuka tha.",
+          "visual": {
+            "type": "clip",
+            "query": "red planet rotating",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c6b9",
+          "text": "منصوبے کے مطابق insertion کے وقت altitude 226 kilometers ہونی تھی، اور 80 kilometers کم سے کم قابلِ برداشت حد سمجھی جاتی تھی۔",
+          "roman": "Mansoobay ke mutabiq insertion ke waqt altitude 226 kilometers honi thi, aur 80 kilometers kam se kam qabil-e-bardasht had samjhi jati thi.",
+          "visual": {
+            "type": "clip",
+            "query": "computer screen graphs",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c6b10",
+          "text": "مگر بعد کے calculations کے مطابق orbiter سطح سے صرف 57 kilometers اوپر ہوتا۔ وہ فضا میں تباہ ہوا، یا شاید heliocentric space میں نکل گیا۔",
+          "roman": "Magar baad ke calculations ke mutabiq orbiter satah se sirf 57 kilometers oopar hota. Woh fiza mein tabah hua, ya shayad heliocentric space mein nikal gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "meteor burning atmosphere",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "57 KM ONLY"
+        },
+        {
+          "id": "c6b11",
+          "text": "وجہ کیا تھی؟ ایک ground software، جو Lockheed Martin نے فراہم کیا، thruster firings کا total impulse pound-force seconds میں دے رہا تھا۔ جبکہ specification میں newton-seconds لکھا تھا۔",
+          "roman": "Wajah kya thi? Ek ground software, jo Lockheed Martin ne faraham kiya, thruster firings ka total impulse pound-force seconds mein de raha tha. Jabke specification mein newton-seconds likha tha.",
+          "visual": {
+            "type": "clip",
+            "query": "software code screen",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c6b12",
+          "text": "NASA کا trajectory software انہی نتائج کو newton-seconds سمجھ کر spacecraft کی position update کرتا رہا۔ یوں فرق 4.45 کے factor کا بن گیا۔",
+          "roman": "NASA ka trajectory software inhi nataij ko newton-seconds samajh kar spacecraft ki position update karta raha. Yoon farq 4.45 ke factor ka ban gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "calculator mathematics numbers",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "FACTOR OF 4.45"
+        },
+        {
+          "id": "c6b13",
+          "text": "کم از کم دو navigators نے یہ فرق پہلے نوٹ کیا تھا۔ مگر form کے قواعد پر عمل نہ کرنے کی وجہ سے ان کے خدشات رد ہوئے۔",
+          "roman": "Kam az kam do navigators ne yeh farq pehle note kiya tha. Magar form ke qawaid par amal na karne ki wajah se un ke khadshaat radd hue.",
+          "visual": {
+            "type": "clip",
+            "query": "office paperwork forms",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c6b14",
+          "text": "TCM-5 کے لیے meeting بھی ہوئی، اور شرکاء کو یاد ہے کہ اسے کرنے پر اتفاق ہوا تھا۔ لیکن وہ maneuver آخرکار کیا ہی نہیں گیا۔",
+          "roman": "TCM-5 ke liye meeting bhi hui, aur shurka ko yaad hai ke ise karne par ittefaq hua tha. Lekin woh maneuver aakhirkar kiya hi nahi gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "meeting room discussion",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c6b15",
+          "text": "دوستو، NASA نے ذمہ داری Lockheed پر نہیں ڈالی۔ کئی officials کے مطابق checks اور tests نہ کرنے کی غلطی خود NASA کی تھی۔",
+          "roman": "Dosto, NASA ne zimmedari Lockheed par nahi daali. Kai officials ke mutabiq checks aur tests na karne ki ghalti khud NASA ki thi.",
+          "visual": {
+            "type": "clip",
+            "query": "serious engineers discussion",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c6b16",
+          "text": "اب lander کا کیا بنتا؟ orbiter کھو چکا تھا، اس لیے relay کا اصل منصوبہ ختم ہو گیا۔ lander کو اب Direct-To-Earth link پر انحصار کرنا تھا۔",
+          "roman": "Ab lander ka kya banta? Orbiter kho chuka tha, is liye relay ka asal mansooba khatam ho gaya. Lander ko ab Direct-To-Earth link par inhisar karna tha.",
+          "visual": {
+            "type": "clip",
+            "query": "radio antenna sky",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c6b17",
+          "text": "یا پھر Mars Global Surveyor کو relay بنایا جا سکتا تھا، جو دن میں کئی بار UHF سے رابطہ کر سکتا تھا۔ یعنی lander کے پاس دو راستے تھے۔",
+          "roman": "Ya phir Mars Global Surveyor ko relay banaya ja sakta tha, jo din mein kai baar UHF se rabta kar sakta tha. Yani lander ke paas do raastay thay.",
+          "visual": {
+            "type": "clip",
+            "query": "space probe orbit",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c6b18",
+          "text": "اور اب سب کی نظریں 3 December 1999 پر تھیں۔ کیا lander اس دن Mars کی سطح پر safely اتر پائے گا؟",
+          "roman": "Aur ab sab ki nazrein 3 December 1999 par thin. Kya lander us din Mars ki satah par safely utar paye ga?",
+          "visual": {
+            "type": "clip",
+            "query": "countdown clock tense",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        }
+      ],
+      "checked": true
+    },
+    {
+      "titleEn": "The Final Descent Plan",
+      "titleRoman": "Aakhri utarne ka mansooba",
+      "covers": "December 3, 1999 timeline: cruise stage jettison 14:39 UTC, entry at 20:10, heat shield, parachute at 496 m/s, powered descent at 1.3 km, radar off at 40 m, touchdown expected 20:01 UTC, planned 30 images and science from December 7.",
+      "words": 500,
+      "beats": [
+        {
+          "id": "c7b1",
+          "text": "تو دوستو، 3 December 1999 کا دن آ گیا۔ Mars Polar Lander کو اب وہ سفر پورا کرنا تھا جو اس نے 11 مہینے پہلے شروع کیا تھا۔",
+          "roman": "To dosto, 3 December 1999 ka din aa gaya. Mars Polar Lander ko ab woh safar poora karna tha jo us ne 11 mahine pehle shuru kiya tha.",
+          "visual": {
+            "type": "clip",
+            "query": "spacecraft in space",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c7b2",
+          "text": "14:39:00 UTC پر cruise stage الگ کر دیا گیا۔ یہیں سے planned communication dropout شروع ہوا، جو touchdown تک چلنا تھا۔",
+          "roman": "14:39:00 UTC par cruise stage alag kar diya gaya. Yahin se planned communication dropout shuru hua, jo touchdown tak chalna tha.",
+          "visual": {
+            "type": "clip",
+            "query": "control room monitors",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "CRUISE STAGE JETTISONED"
+        },
+        {
+          "id": "c7b3",
+          "text": "یعنی اس لمحے کے بعد زمین پر بیٹھے engineers کچھ نہیں سن سکتے تھے۔ انہیں بس انتظار کرنا تھا، اور امید کرنی تھی کہ سب کچھ منصوبے کے مطابق ہو۔",
+          "roman": "Yaani us lamhe ke baad zameen par baithe engineers kuch nahin sun sakte thay. Unhein bas intezar karna tha, aur umeed karni thi ke sab kuch mansoobay ke mutabiq ho.",
+          "visual": {
+            "type": "clip",
+            "query": "engineers waiting tense",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c7b4",
+          "text": "entry سے چھ منٹ پہلے thrusters نے 80 سیکنڈ تک firing کی۔ اس سے spacecraft صحیح orientation میں آیا، تاکہ heat shield آگے رہے۔",
+          "roman": "entry se chhe minute pehle thrusters ne 80 second tak firing ki. Is se spacecraft sahi orientation mein aaya, taake heat shield aage rahe.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket thrusters firing",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "80 SECOND FIRING"
+        },
+        {
+          "id": "c7b5",
+          "text": "Heat shield کو 1,650 °C تک کی گرمی برداشت کرنی تھی۔ یہ وہ گرمی تھی جو atmosphere سے گزرتے وقت descent capsule پر پیدا ہوتی۔",
+          "roman": "Heat shield ko 1,650 °C tak ki garmi bardasht karni thi. Yeh woh garmi thi jo atmosphere se guzarte waqt descent capsule par paida hoti.",
+          "visual": {
+            "type": "clip",
+            "query": "fireball reentry",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c7b6",
+          "text": "پھر 20:10:00 UTC پر capsule Mars کے atmosphere میں داخل ہوئی۔ رفتار تھی 6.9 کلومیٹر فی سیکنڈ، اور بلندی تقریباً 125 کلومیٹر۔",
+          "roman": "Phir 20:10:00 UTC par capsule Mars ke atmosphere mein dakhil hui. Raftaar thi 6.9 kilometre fi second, aur bulandi taqreeban 125 kilometre.",
+          "visual": {
+            "type": "clip",
+            "query": "planet mars surface",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "6.9 KM PER SECOND"
+        },
+        {
+          "id": "c7b7",
+          "text": "2.4 meter کی ablation heat shield اسے 116 کلومیٹر کے atmosphere میں aerobrake کرتی۔ تین منٹ بعد رفتار گھٹ کر 496 میٹر فی سیکنڈ رہ جاتی۔",
+          "roman": "2.4 meter ki ablation heat shield ise 116 kilometre ke atmosphere mein aerobrake karti. Teen minute baad raftaar ghat kar 496 meter fi second reh jati.",
+          "visual": {
+            "type": "clip",
+            "query": "meteor burning atmosphere",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c7b8",
+          "text": "اسی رفتار پر mortar سے 8.4 meter کا polyester parachute کھلتا۔ فوراً heat shield الگ ہوتی، اور 8.8 کلومیٹر کی بلندی پر MARDI camera آن ہو جاتا۔",
+          "roman": "Usi raftaar par mortar se 8.4 meter ka polyester parachute khulta. Foran heat shield alag hoti, aur 8.8 kilometre ki bulandi par MARDI camera on ho jata.",
+          "visual": {
+            "type": "clip",
+            "query": "parachute descending sky",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "8.4 M PARACHUTE"
+        },
+        {
+          "id": "c7b9",
+          "text": "Parachute رفتار کو 85 میٹر فی سیکنڈ تک لاتا۔ اب Doppler radar سطح کو track کرنا شروع کرتا، تاکہ landing کی بہترین جگہ اور vertical speed معلوم ہو سکے۔",
+          "roman": "Parachute raftaar ko 85 meter fi second tak lata. Ab Doppler radar sath ko track karna shuru karta, taake landing ki behtareen jagah aur vertical speed maloom ho sakay.",
+          "visual": {
+            "type": "clip",
+            "query": "radar screen scanning",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c7b10",
+          "text": "جب رفتار 80 میٹر فی سیکنڈ ہوتی، یعنی parachute کھلنے کے ایک منٹ بعد، lander backshell سے الگ ہو جاتا۔ پھر 1.3 کلومیٹر پر powered descent شروع ہوتا۔",
+          "roman": "Jab raftaar 80 meter fi second hoti, yaani parachute khulne ke ek minute baad, lander backshell se alag ho jata. Phir 1.3 kilometre par powered descent shuru hota.",
+          "visual": {
+            "type": "clip",
+            "query": "parachute falling slowly",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "POWERED DESCENT AT 1.3 KM"
+        },
+        {
+          "id": "c7b11",
+          "text": "اب lander کو thrusters کی مدد سے اترنا تھا۔ 12 میٹر کی بلندی پر vertical speed 2.4 میٹر فی سیکنڈ ہونی تھی، اور touchdown تک یہی رہنی تھی۔",
+          "roman": "Ab lander ko thrusters ki madad se utarna tha. 12 meter ki bulandi par vertical speed 2.4 meter fi second honi thi, aur touchdown tak yahi rehni thi.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket engine flame",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c7b12",
+          "text": "اب سب سے نازک مرحلہ آتا۔ 40 میٹر سے نیچے اٹھتی ہوئی دھول radar کو unreliable بنا دیتی، اس لیے اسے اسی بلندی پر بند کر دیا جاتا۔",
+          "roman": "Ab sab se nazuk marhala aata. 40 meter se neeche uthti hui dhool radar ko unreliable bana deti, is liye ise usi bulandi par band kar diya jata.",
+          "visual": {
+            "type": "clip",
+            "query": "dust cloud desert",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "RADAR OFF AT 40 M"
+        },
+        {
+          "id": "c7b13",
+          "text": "آخری لمحوں میں thrust کو inertial sensors کنٹرول کرتے۔ اور ایک خاص function بھی 40 میٹر پر armed ہو جاتا، جو touchdown کے فوراً بعد thrust بند کر دیتا۔",
+          "roman": "Aakhri lamhon mein thrust ko inertial sensors control karte. Aur ek khaas function bhi 40 meter par armed ho jata, jo touchdown ke foran baad thrust band kar deta.",
+          "visual": {
+            "type": "clip",
+            "query": "circuit board closeup",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c7b14",
+          "text": "ذرا غور کریں، یہ function 40 میٹر پر armed ہو جاتا تھا۔ ابھی صرف یہ بات ذہن میں رکھیں۔ اس کی اہمیت ہم آگے دیکھیں گے۔",
+          "roman": "Zara ghaur karein, yeh function 40 meter par armed ho jata tha. Abhi sirf yeh baat zehan mein rakhein. Is ki ahmiyat hum aage dekhein gay.",
+          "visual": {
+            "type": "clip",
+            "query": "computer code screen",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c7b15",
+          "text": "Touchdown کا متوقع وقت 20:01 UTC دیا گیا تھا۔ اسے 20:15 Earth-received time کے طور پر بھی لکھا گیا۔",
+          "roman": "Touchdown ka mutawaqqa waqt 20:01 UTC diya gaya tha. Ise 20:15 Earth-received time ke taur par bhi likha gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "clock ticking closeup",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c7b16",
+          "text": "لیکن ایک اور بات۔ sources میں entry کا وقت 20:10 UTC لکھا ہے، یعنی ان timings میں آپس میں تضاد نظر آتا ہے۔",
+          "roman": "Lekin ek aur baat. sources mein entry ka waqt 20:10 UTC likha hai, yaani in timings mein aapas mein tazaad nazar aata hai.",
+          "visual": {
+            "type": "clip",
+            "query": "old documents desk",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c7b17",
+          "text": "Landing کے پانچ منٹ بعد lander کو solar arrays کھولنے تھے۔ پھر medium-gain direct-to-Earth antenna کو زمین کی طرف موڑنا تھا۔",
+          "roman": "Landing ke paanch minute baad lander ko solar arrays kholne thay. Phir medium-gain direct-to-Earth antenna ko zameen ki taraf modna tha.",
+          "visual": {
+            "type": "clip",
+            "query": "solar panels unfolding",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c7b18",
+          "text": "اس کے بعد 45 منٹ کی transmission بھیجی جاتی، جس میں MARDI کی 30 landing images ہوتیں۔ یہ images Internet پر بھی جاری ہونی تھیں۔",
+          "roman": "Is ke baad 45 minute ki transmission bheji jati, jis mein MARDI ki 30 landing images hotin. Yeh images Internet par bhi jari honi thin.",
+          "visual": {
+            "type": "clip",
+            "query": "satellite dish antenna",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "30 LANDING IMAGES"
+        },
+        {
+          "id": "c7b19",
+          "text": "کامیاب landing کا یہ signal 20:39 UTC پر زمین تک پہنچنے کی توقع تھی۔ اس کے بعد lander چھ گھنٹے کے لیے power down ہوتا تاکہ batteries charge ہو سکیں۔",
+          "roman": "Kamyab landing ka yeh signal 20:39 UTC par zameen tak pahunchne ki tawaqqo thi. Is ke baad lander chhe ghante ke liye power down hota taake batteries charge ho sakein.",
+          "visual": {
+            "type": "clip",
+            "query": "battery charging lights",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c7b20",
+          "text": "پھر آنے والے دنوں میں instruments چیک ہوتے۔ سائنسی تجربات 7 December سے شروع ہونے تھے اور کم از کم 90 Martian sols تک چلنے تھے۔",
+          "roman": "Phir aane wale dinon mein instruments check hotay. Scientific tajurbaat 7 December se shuru honay thay aur kam az kam 90 Martian sols tak chalnay thay.",
+          "visual": {
+            "type": "clip",
+            "query": "scientist laboratory",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "SCIENCE FROM 7 DECEMBER"
+        },
+        {
+          "id": "c7b21",
+          "text": "کاغذ پر ہر قدم واضح تھا۔ مگر کاغذ اور Mars کی سطح کے درمیان بہت فاصلہ ہوتا ہے۔",
+          "roman": "Kaghaz par har qadam wazeh tha. Magar kaghaz aur Mars ki sath ke darmiyan bohat fasla hota hai.",
+          "visual": {
+            "type": "clip",
+            "query": "blank paper pen",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c7b22",
+          "text": "تو 20:39 UTC کا وقت آیا۔ اسی وقت lander کے کامیاب landing signal کی توقع تھی۔ کیا پہلا signal آ جائے گا؟",
+          "roman": "To 20:39 UTC ka waqt aaya. Isi waqt lander ke kamyab landing signal ki tawaqqo thi. Kya pehla signal aa jaye ga?",
+          "visual": {
+            "type": "clip",
+            "query": "people watching screens",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "factFix": "The scene in mission control, with eyes fixed on screens, is an invented detail that the sources do not support."
+        }
+      ],
+      "checked": true
+    },
+    {
+      "titleEn": "The Search for Answers",
+      "titleRoman": "Jawabaat ki talash",
+      "covers": "No signal, probes silent, Mars Global Surveyor images January 2000 later ruled out in September 2005, Failure Review Board conclusion about leg-deployment vibration misread as touchdown and engine shutdown near 40 m, other possible causes, DS2 failure possibilities, March 13, 2000 declaration.",
+      "words": 560,
+      "beats": [
+        {
+          "id": "c8b1",
+          "text": "20:39 UTC گزر گیا، مگر کوئی signal نہیں آیا۔ Lander نے زمین سے رابطہ دوبارہ قائم نہیں کیا، اور اسے lost declare کر دیا گیا۔",
+          "roman": "20:39 UTC guzar gaya, magar koi signal nahin aaya. Lander ne zameen se rabta dobara qaim nahin kiya, aur ise lost declare kar diya gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "empty control room",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c8b2",
+          "text": "حقیقت یہ ہے کہ آخری telemetry 14:39:00 UTC پر آئی تھی، یعنی cruise stage الگ ہونے سے ذرا پہلے۔ اس کے بعد spacecraft سے کچھ بھی موصول نہیں ہوا۔",
+          "roman": "Haqeeqat yeh hai ke aakhri telemetry 14:39:00 UTC par aayi thi, yaani cruise stage alag hone se zara pehle. Is ke baad spacecraft se kuch bhi mausool nahin hua.",
+          "visual": {
+            "type": "clip",
+            "query": "data signal waveform",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "LAST TELEMETRY 14:39 UTC"
+        },
+        {
+          "id": "c8b3",
+          "text": "ادھر Deep Space 2 کی دونوں probes بھی خاموش رہیں۔ Mars کے atmosphere میں داخل ہونے کے بعد ان سے رابطے کی تمام کوششیں ناکام ہو گئیں۔",
+          "roman": "Udhar Deep Space 2 ki dono probes bhi khamosh rahin. Mars ke atmosphere mein dakhil hone ke baad un se rabte ki tamam koshishein nakaam ho gayin.",
+          "visual": {
+            "type": "clip",
+            "query": "dark space stars",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c8b4",
+          "text": "تو lander کہاں گیا؟ ٹیم نے Mars Global Surveyor کو استعمال کیا، تاکہ اس علاقے کی تصویر لی جا سکے جہاں lander کے ہونے کا گمان تھا۔",
+          "roman": "To lander kahan gaya? Team ne Mars Global Surveyor ko istemal kiya, taake us ilaqay ki tasveer li ja sakay jahan lander ke honay ka guman tha.",
+          "visual": {
+            "type": "clip",
+            "query": "orbiting satellite earth",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c8b5",
+          "text": "January 2000 میں ایک تصویر ملی جس میں دو نظر آنے والی چیزیں تھیں۔ خیال کیا گیا کہ یہ lander اور اس کا parachute ہو سکتے ہیں۔",
+          "roman": "January 2000 mein ek tasveer mili jis mein do nazar aane wali cheezein thin. Khayal kiya gaya ke yeh lander aur us ka parachute ho sakte hain.",
+          "visual": {
+            "type": "clip",
+            "query": "aerial desert photograph",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "TWO OBJECTS SPOTTED"
+        },
+        {
+          "id": "c8b6",
+          "text": "لیکن September 2005 کی نئی imaging نے ان چیزوں کو رد کر دیا۔ یعنی وہ lander تھا ہی نہیں۔ Mars Polar Lander آج بھی lost ہے۔",
+          "roman": "Lekin September 2005 ki nayi imaging ne in cheezon ko radd kar diya. Yaani woh lander tha hi nahin. Mars Polar Lander aaj bhi lost hai.",
+          "visual": {
+            "type": "clip",
+            "query": "telescope observatory night",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c8b7",
+          "text": "تو وجہ کیا تھی؟ سچ یہ ہے کہ communication loss کی اصل وجہ آج بھی معلوم نہیں۔ لیکن Failure Review Board نے ایک most likely cause بتائی۔",
+          "roman": "To wajah kya thi? Sach yeh hai ke communication loss ki asal wajah aaj bhi maloom nahin. Lekin Failure Review Board ne ek most likely cause batayi.",
+          "visual": {
+            "type": "clip",
+            "query": "investigation meeting table",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c8b8",
+          "text": "Board کے مطابق ایک software error نے legs کھلنے سے پیدا ہونے والی vibrations کو غلطی سے surface touchdown سمجھ لیا۔",
+          "roman": "Board ke mutabiq ek software error ne legs khulne se paida honay wali vibrations ko ghalti se surface touchdown samajh liya.",
+          "visual": {
+            "type": "clip",
+            "query": "programmer typing code",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "VIBRATIONS MISREAD AS TOUCHDOWN"
+        },
+        {
+          "id": "c8b9",
+          "text": "نتیجہ؟ spacecraft نے descent engines بند کر دیے، جبکہ وہ غالباً ابھی بھی سطح سے تقریباً 40 میٹر اوپر تھا۔",
+          "roman": "Nateeja? spacecraft ne descent engines band kar diye, jabke woh ghaliban abhi bhi sath se taqreeban 40 meter upar tha.",
+          "visual": {
+            "type": "clip",
+            "query": "descending spacecraft",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c8b10",
+          "text": "یاد ہے وہ function جو 40 میٹر پر armed ہوتا تھا؟ اگر engines اتنی بلندی پر بند ہوں تو lander بہت تیز رفتار سے سطح سے ٹکراتا۔",
+          "roman": "Yaad hai woh function jo 40 meter par armed hota tha? Agar engines itni bulandi par band hon to lander bohat tez raftaar se sath se takrata.",
+          "visual": {
+            "type": "clip",
+            "query": "crash impact dust",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c8b11",
+          "text": "سب سے حیران کن بات یہ تھی کہ یہ مسئلہ پہلے سے معلوم تھا۔ Legs کھلنے سے ایسا false indication بن سکتا ہے، یہ بات جانی جاتی تھی۔",
+          "roman": "Sab se hairan kun baat yeh thi ke yeh masla pehle se maloom tha. Legs khulne se aisa false indication ban sakta hai, yeh baat jani jati thi.",
+          "visual": {
+            "type": "clip",
+            "query": "landing gear legs",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c8b12",
+          "text": "مگر software کی design instructions میں اس امکان کو شامل ہی نہیں کیا گیا تھا۔ یعنی خطرہ معلوم تھا، لیکن code اس کے لیے تیار نہیں تھا۔",
+          "roman": "Magar software ki design instructions mein is imkaan ko shamil hi nahin kiya gaya tha. Yaani khatra maloom tha, lekin code is ke liye taiyar nahin tha.",
+          "visual": {
+            "type": "clip",
+            "query": "software developers office",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c8b13",
+          "text": "لیکن board نے صرف ایک امکان پر بھروسہ نہیں کیا۔ ٹھوس ثبوت کی کمی کی وجہ سے کچھ اور وجوہات کو رد نہیں کیا جا سکا۔",
+          "roman": "Lekin board ne sirf ek imkaan par bharosa nahin kiya. Thos saboot ki kami ki wajah se kuch aur wajuhat ko radd nahin kiya ja saka.",
+          "visual": {
+            "type": "clip",
+            "query": "documents report pages",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c8b14",
+          "text": "ان میں شامل تھا کہ surface conditions landing design کی حدوں سے زیادہ سخت ہوں۔ یا dynamic effects کی وجہ سے control ختم ہو گیا ہو۔",
+          "roman": "In mein shamil tha ke surface conditions landing design ki hadon se ziyada sakht hon. Ya dynamic effects ki wajah se control khatam ho gaya ho.",
+          "visual": {
+            "type": "clip",
+            "query": "rocky desert terrain",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c8b15",
+          "text": "یا landing site survive کرنے کے قابل ہی نہ ہو۔ یا backshell اور parachute lander سے ٹکرا گئے ہوں۔",
+          "roman": "Ya landing site survive karne ke qabil hi na ho. Ya backshell aur parachute lander se takra gaye hon.",
+          "visual": {
+            "type": "clip",
+            "query": "frozen landscape snow",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c8b16",
+          "text": "center-of-mass offset کی وجہ سے control کھونا بھی ایک امکان تھا۔ اور آخری امکان یہ کہ micrometeoroid impact سے heat shield ناکام ہو گئی ہو۔",
+          "roman": "center-of-mass offset ki wajah se control khona bhi ek imkaan tha. Aur aakhri imkaan yeh ke micrometeoroid impact se heat shield nakaam ho gayi ho.",
+          "visual": {
+            "type": "clip",
+            "query": "meteor shower night",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c8b17",
+          "text": "اب Deep Space 2 کی طرف آئیں۔ ظاہری طور پر دونوں probes Mars تک بغیر کسی مسئلے کے پہنچیں، لیکن impact کے بعد communication کبھی قائم نہیں ہوا۔",
+          "roman": "Ab Deep Space 2 ki taraf aayein. Zaahiri taur par dono probes Mars tak baghair kisi masle ke pahunchin, lekin impact ke baad communication kabhi qaim nahin hua.",
+          "visual": {
+            "type": "clip",
+            "query": "red desert dunes",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c8b18",
+          "text": "Review board ان کی ناکامی کی کوئی ایک probable cause نہیں بتا سکا۔ البتہ اس نے کئی ممکنہ وجوہات سامنے رکھیں۔",
+          "roman": "Review board in ki nakaami ki koi aik probable cause nahin bata saka. Albatta us ne kai mumkina wajuhat samne rakhin.",
+          "visual": {
+            "type": "clip",
+            "query": "committee panel discussion",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c8b19",
+          "text": "ہو سکتا ہے probes کا radio equipment impact میں بچ نہ پایا ہو۔ یا batteries impact پر ناکام ہو گئی ہوں۔",
+          "roman": "Ho sakta hai probes ka radio equipment impact mein bach na paya ho. Ya batteries impact par nakaam ho gayi hon.",
+          "visual": {
+            "type": "clip",
+            "query": "battery electronics lab",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c8b20",
+          "text": "یا probes سطح سے اچھل گئی ہوں، یا اپنے پہلو پر گری ہوں جس سے antenna کی کارکردگی خراب ہوئی ہو۔ یا زمین ہی بہت پتھریلی ہو۔",
+          "roman": "Ya probes sath se uchhal gayi hon, ya apne pehlu par giri hon jis se antenna ki karkardagi kharab hui ho. Ya zameen hi bohat pathreeli ho.",
+          "visual": {
+            "type": "clip",
+            "query": "rocks gravel ground",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c8b21",
+          "text": "Board کا یہ بھی کہنا تھا کہ probes اور ان کے components launch سے پہلے مناسب طریقے سے test نہیں کیے گئے تھے۔",
+          "roman": "Board ka yeh bhi kehna tha ke probes aur un ke components launch se pehle munasib tareeqay se test nahin kiye gaye thay.",
+          "visual": {
+            "type": "clip",
+            "query": "testing laboratory engineers",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "NOT TESTED ADEQUATELY"
+        },
+        {
+          "id": "c8b22",
+          "text": "آخرکار 13 March 2000 کو Deep Space 2 mission کو ناکام قرار دے دیا گیا۔ ہر کوشش کے باوجود probes کی طرف سے کوئی جواب نہیں آیا۔",
+          "roman": "Aakhirkar 13 March 2000 ko Deep Space 2 mission ko nakaam qarar de diya gaya. Har koshish ke bawajood probes ki taraf se koi jawab nahin aaya.",
+          "visual": {
+            "type": "card",
+            "title": "13 MARCH 2000",
+            "text": "Deep Space 2 mission declared a failure"
+          }
+        },
+        {
+          "id": "c8b23",
+          "text": "یہ سب Mars Climate Orbiter کے کھونے کے صرف ڈھائی مہینے بعد ہوا۔ ایک ہی program پر دو بڑے جھٹکے۔ تو سوال یہ تھا کہ اصل مسئلہ کیا تھا؟",
+          "roman": "Yeh sab Mars Climate Orbiter ke khonay ke sirf dhai mahine baad hua. Ek hi program par do bare jhatkay. To sawal yeh tha ke asal masla kya tha?",
+          "visual": {
+            "type": "clip",
+            "query": "mission control screens",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        }
+      ],
+      "checked": true
+    },
+    {
+      "titleEn": "Lessons and Open Questions",
+      "titleRoman": "Sabaq aur adhoore sawal",
+      "covers": "Underfunding by at least 30% per Thomas Young, poor management, inadequate testing, lander remains lost, MARSIS later finding water beneath Planum Australe, closing reflection, like and subscribe request.",
+      "words": 280,
+      "beats": [
+        {
+          "id": "c9b1",
+          "text": "Mars Surveyor '98 program کے پیچھے ایک بڑی وجہ فنڈنگ بھی بتائی جاتی ہے۔ Thomas Young کے مطابق یہ program کم از کم 30 فیصد کم فنڈ ہوا تھا۔",
+          "roman": "Mars Surveyor '98 program ke peeche ek bari wajah funding bhi batayi jati hai. Thomas Young ke mutabiq yeh program kam az kam 30 feesad kam fund hua tha.",
+          "visual": {
+            "type": "clip",
+            "query": "calculator budget papers",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "UNDERFUNDED BY 30%"
+        },
+        {
+          "id": "c9b2",
+          "text": "وہ Mars Program Independent Assessment Team کے chairman تھے۔ Inadequate funding اور poor management کو دونوں ناکامیوں کی بنیادی وجوہات کے طور پر پیش کیا گیا ہے۔",
+          "roman": "Woh Mars Program Independent Assessment Team ke chairman thay. Inadequate funding aur poor management ko dono nakaamiyon ki bunyadi wajuhat ke taur par pesh kiya gaya hai.",
+          "visual": {
+            "type": "clip",
+            "query": "business meeting manager",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c9b3",
+          "text": "Mars Climate Orbiter اور Mars Polar Lander دونوں ڈھائی مہینے کے فرق سے کھوئے۔ اور دونوں کے پیچھے ایک ہی program کی کمزوریاں بتائی جاتی ہیں۔",
+          "roman": "Mars Climate Orbiter aur Mars Polar Lander donon dhai mahine ke farq se khoye. Aur donon ke peeche ek hi program ki kamzoriyan batayi jati hain.",
+          "visual": {
+            "type": "clip",
+            "query": "calendar months passing",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c9b4",
+          "text": "پھر testing کا مسئلہ بھی تھا۔ Deep Space 2 جیسے high-risk تجربے کے components کو launch سے پہلے مناسب طریقے سے test نہیں کیا گیا تھا۔",
+          "roman": "Phir testing ka masla bhi tha. Deep Space 2 jaise high-risk tajurbe ke components ko launch se pehle munasib tareeqay se test nahin kiya gaya tha.",
+          "visual": {
+            "type": "clip",
+            "query": "quality inspection lab",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c9b5",
+          "text": "اور Polar Lander؟ اس کی کل لاگت US$165 million تھی، اور Deep Space 2 پر مزید US$28 million خرچ ہوئے۔ مگر mission سے کوئی science data نہیں ملا۔",
+          "roman": "Aur Polar Lander? Is ki kul laagat US$165 million thi, aur Deep Space 2 par mazeed US$28 million kharch hue. Magar mission se koi science data nahin mila.",
+          "visual": {
+            "type": "clip",
+            "query": "money coins counting",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "US$165 MILLION COST"
+        },
+        {
+          "id": "c9b6",
+          "text": "Mars Polar Lander آج بھی lost ہے۔ Failure Review Board کی most likely وضاحت software error ہے، مگر اصل وجہ یقینی طور پر معلوم نہیں۔",
+          "roman": "Mars Polar Lander aaj bhi lost hai. Failure Review Board ki most likely wazahat software error hai, magar asal wajah yaqeeni taur par maloom nahin.",
+          "visual": {
+            "type": "clip",
+            "query": "empty desert horizon",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c9b7",
+          "text": "ایک دلچسپ بات اور۔ جس Planum Australe کو lander اور probes نے explore کرنا تھا، اسے بعد میں European Space Agency کے MARSIS radar نے مدار سے دیکھا۔",
+          "roman": "Ek dilchasp baat aur. Jis Planum Australe ko lander aur probes ne explore karna tha, ise baad mein European Space Agency ke MARSIS radar ne madaar se dekha.",
+          "visual": {
+            "type": "clip",
+            "query": "radar antenna satellite",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c9b8",
+          "text": "اور اس radar نے پتا لگایا کہ اس علاقے کی برف کے نیچے پانی موجود ہے۔ ایک source کے مطابق یہ saltwater تھا۔",
+          "roman": "Aur is radar ne pata lagaya ke is ilaqay ki barf ke neeche pani mojood hai. Ek source ke mutabiq yeh saltwater tha.",
+          "visual": {
+            "type": "clip",
+            "query": "ice glacier frozen",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "highlight": "WATER BENEATH THE ICE"
+        },
+        {
+          "id": "c9b9",
+          "text": "یعنی جس علاقے کو lander کا ہدف بنایا گیا تھا، بعد میں وہاں MARSIS نے برف کے نیچے پانی کی نشاندہی کی۔ افسوس کہ lander یہ کہانی خود نہیں سنا سکا۔",
+          "roman": "Yaani jis ilaqay ko lander ka hadaf banaya gaya tha, baad mein wahan MARSIS ne barf ke neeche pani ki nishandahi ki. Afsos ke lander yeh kahani khud nahin suna saka.",
+          "visual": {
+            "type": "clip",
+            "query": "water ice melting",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          },
+          "factFix": "Overstated. The lander was sent to look for near-surface ground ice. MARSIS later detected water beneath the ice of Planum Australe, which is not the same thing. The line also implies the lander's search was confirmed."
+        },
+        {
+          "id": "c9b10",
+          "text": "اس کہانی کا سبق سادہ ہے۔ کم budget، ادھوری testing اور نظر انداز ہونے والے خطرے مل کر بڑے mission کو خاموش کر سکتے ہیں۔",
+          "roman": "Is kahani ka sabaq saada hai. Kam budget, adhoori testing aur nazar andaz honay wale khatray mil kar bare mission ko khamosh kar saktay hain.",
+          "visual": {
+            "type": "clip",
+            "query": "engineer notes whiteboard",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c9b11",
+          "text": "دوستو، آپ کے خیال میں کیا ایک چھوٹا سا software check اس mission کو بچا سکتا تھا؟ Comments میں اپنی رائے ضرور بتائیں۔",
+          "roman": "Dosto, aap ke khayal mein kya ek chhota sa software check is mission ko bacha sakta tha? Comments mein apni raye zaroor bataein.",
+          "visual": {
+            "type": "clip",
+            "query": "person thinking window",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        },
+        {
+          "id": "c9b12",
+          "text": "اگر یہ video پسند آئی ہو تو like کریں، channel کو subscribe کریں، اور اگلی کہانی کے لیے ہمارے ساتھ رہیں۔",
+          "roman": "Agar yeh video pasand aayi ho to like karein, channel ko subscribe karein, aur agli kahani ke liye hamare sath rahein.",
+          "visual": {
+            "type": "clip",
+            "query": "sunset space earth",
+            "prompt": "Mars Polar Lander: a 3.6 m wide, three-legged silver and gold spacecraft with dark gold-colored solar arrays and a short robotic arm, shown in 1999 style engineering realism. Mars south pole terrain (Planum Australe): rust-orange dusty plains with white frost and layered ice scarps. NASA mission control, 1999: a dim room with rows of computer screens, engineers in casual shirts and badges, men and women aged 30-55, waiting tensely. Deep Space 2 probes: two tiny basketball-sized round aeroshells. Mars Global Surveyor: boxy orbiter with two wing-like solar panels circling Mars."
+          }
+        }
+      ],
+      "checked": true
+    }
+  ],
+  "shorts": [
+    {
+      "id": "s1",
+      "chapter": 0,
+      "titleEn": "The Mars Lander That Never Called Home",
+      "hook": "Signal kabhi nahin aaya",
+      "text": "ایک spacecraft Mars پر اترنے والا تھا، مگر پھر کبھی نہیں بولا۔ کیوں؟ 3 December 1999 کو Mars Polar Lander، جس کا وزن 290 kilograms تھا، Mars کے south pole کے قریب اتر رہا تھا۔ Engineers 20:39 UTC پر signal کا انتظار کر رہے تھے۔ مگر کوئی signal نہیں آیا۔ آخری telemetry 14:39:00 UTC پر ملی تھی، جب cruise stage الگ ہوا۔ پھر lander کو lost declare کر دیا گیا۔ Failure Review Board کے مطابق سب سے ممکنہ وجہ ایک software error تھی۔ کچھ ایسا ہوا کہ legs کھلنے کی vibrations کو software نے touchdown سمجھ لیا اور engines بند کر دیے، تقریباً 40 meters کی بلندی پر۔ مگر کیا یہی پوری سچائی ہے؟ پوری کہانی ہمارے channel پر دیکھیں۔",
+      "roman": "Ek spacecraft Mars par utarne wala tha, magar phir kabhi nahin bola. Kyun? 3 December 1999 ko Mars Polar Lander, jis ka wazan 290 kilograms tha, Mars ke south pole ke qareeb utar raha tha. Engineers 20:39 UTC par signal ka intezar kar rahe thay. Magar koi signal nahin aaya. Aakhri telemetry 14:39:00 UTC par mili thi, jab cruise stage alag hua. Phir lander ko lost declare kar diya gaya. Failure Review Board ke mutabiq sab se mumkina wajah ek software error thi. Kuch aisa hua ke legs khulne ki vibrations ko software ne touchdown samajh liya aur engines band kar diye, taqriban 40 meters ki bulandi par. Magar kya yehi poori sachai hai? Poori kahani hamare channel par dekhein.",
+      "descriptionEn": "Mars Polar Lander fell silent on 3 December 1999 and was declared lost. The Failure Review Board named a software error as the most likely cause.",
+      "tags": [
+        "Mars Polar Lander",
+        "NASA",
+        "Mars",
+        "space mystery",
+        "lost spacecraft",
+        "1999",
+        "south pole",
+        "space documentary",
+        "Urdu explainer",
+        "space history"
+      ]
+    },
+    {
+      "id": "s2",
+      "chapter": 4,
+      "titleEn": "Two Tiny Probes Dropped on Mars With No Parachute",
+      "hook": "Bina parachute Mars par",
+      "text": "ایک basketball جتنا shell، بغیر parachute کے Mars پر گرایا جانا تھا۔ کیا کوئی probe یہ جھٹکا سہہ سکتی تھی؟ Deep Space 2 کی دو probes کے نام Scott اور Amundsen تھے۔ ہر probe کا وزن صرف 2.4 kg تھا۔ وہ 179 m/s سے زیادہ رفتار سے سطح سے ٹکرانے والی تھیں۔ Forebody کو 0.6 meters تک مٹی کے اندر جانا تھا۔ دوستو، یہ ایک high-risk technology test تھا۔ مگر Mars پر پہنچنے کے بعد کوئی رابطہ نہیں ہوا۔ 13 March 2000 کو mission failure declare کر دیا گیا۔ Review board کوئی یقینی وجہ نہ بتا سکا، صرف امکانات بتائے، جیسے batteries کا fail ہونا یا probes کا bounce کرنا۔ تو اصل میں کیا ہوا؟ پوری کہانی ہمارے channel پر دیکھیں۔",
+      "roman": "Ek basketball jitna shell, bagair parachute ke Mars par girAya jana tha. Kya koi probe yeh jhatka saha sakti thi? Deep Space 2 ki do probes ke naam Scott aur Amundsen thay. Har probe ka wazan sirf 2.4 kg tha. Woh 179 m/s se zyada raftar se satah se takrane wali thin. Forebody ko 0.6 meters tak mitti ke andar jana tha. Dosto, yeh ek high-risk technology test tha. Magar Mars par pohanchne ke baad koi rabta nahin hua. 13 March 2000 ko mission failure declare kar diya gaya. Review board koi yaqeeni wajah na bata saka, sirf imkanat bataye, jaise batteries ka fail hona ya probes ka bounce karna. To asal mein kya hua? Poori kahani hamare channel par dekhein.",
+      "descriptionEn": "Deep Space 2 sent two 2.4 kg probes, Scott and Amundsen, to hit Mars at over 179 m/s with no parachute. No contact was ever made, and the mission was declared a failure on 13 March 2000.",
+      "tags": [
+        "Deep Space 2",
+        "Mars",
+        "NASA",
+        "Scott and Amundsen",
+        "New Millennium Program",
+        "penetrator probe",
+        "space mystery",
+        "space documentary",
+        "Urdu explainer",
+        "Mars Polar Lander"
+      ]
+    },
+    {
+      "id": "s3",
+      "chapter": 5,
+      "titleEn": "One Unit Mistake Destroyed a Mars Mission",
+      "hook": "Ek ghalti, poora mission",
+      "text": "ایک چھوٹی سی unit کی غلطی نے Mars کا پورا mission ختم کر دیا۔ Mars Climate Orbiter کا وزن 638 kg تھا۔ 23 September 1999 کو اسے Mars کے گرد orbit میں داخل ہونا تھا۔ مگر 09:04:52 UTC پر وہ Mars کے پیچھے گیا اور رابطہ ٹوٹ گیا، توقع سے 49 seconds پہلے۔ بعد کے calculations کے مطابق وہ سطح سے صرف 57 km کے فاصلے پر پہنچ گیا تھا، جبکہ کم از کم 80 km کی بلندی کو survivable سمجھا جاتا تھا۔ ایک ground software pound-force seconds میں نتیجہ دے رہا تھا، جبکہ دوسرا newton-seconds کی توقع رکھتا تھا۔ فرق 4.45 گنا تھا۔ مگر کیا کسی نے پہلے خبردار نہیں کیا تھا؟ پوری کہانی ہمارے channel پر دیکھیں۔",
+      "roman": "Ek chhoti si unit ki ghalti ne Mars ka poora mission khatam kar diya. Mars Climate Orbiter ka wazan 638 kg tha. 23 September 1999 ko use Mars ke gird orbit mein dakhil hona tha. Magar 09:04:52 UTC par woh Mars ke peechhe gaya aur rabta toot gaya, tawaqqo se 49 seconds pehle. Baad ke calculations ke mutabiq woh satah se sirf 57 km ke faasle par pohanch gaya tha, jabke kam az kam 80 km ki bulandi ko survivable samjha jata tha. Ek ground software pound-force seconds mein nateeja de raha tha, jabke doosra newton-seconds ki tawaqqo rakhta tha. Farq 4.45 guna tha. Magar kya kisi ne pehle khabardar nahin kiya tha? Poori kahani hamare channel par dekhein.",
+      "descriptionEn": "Mars Climate Orbiter lost contact on 23 September 1999 after a mismatch between pound-force seconds and newton-seconds. A 4.45 factor led it far closer to Mars than planned.",
+      "tags": [
+        "Mars Climate Orbiter",
+        "NASA",
+        "unit mismatch",
+        "Lockheed Martin",
+        "Mars",
+        "space mystery",
+        "1999",
+        "space documentary",
+        "Urdu explainer",
+        "space failures"
+      ]
+    }
+  ],
+  "metaChecked": true,
+  "wordCount": 3884
+}
