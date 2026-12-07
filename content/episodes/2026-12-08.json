@@ -1,0 +1,2142 @@
+{
+  "date": "2026-12-08",
+  "stage": "outlined",
+  "generatedAt": "2026-12-07T01:46:33.702Z",
+  "language": "ur",
+  "topic": {
+    "name": "SpaceX Dragon's First Orbital Flight 2010: The Private Spacecraft That Came Back",
+    "category": "science",
+    "angle": "A small private company with a rocket that had flown once tries to orbit and recover a capsule, a feat only governments had managed.",
+    "why": "Anniversary today: December 8, 2010, the first Dragon launch and recovery.",
+    "wikiTitles": [
+      "SpaceX COTS Demo Flight 1",
+      "SpaceX Dragon",
+      "Falcon 9",
+      "Commercial Orbital Transportation Services"
+    ]
+  },
+  "sources": [
+    {
+      "title": "SpaceX COTS Demo Flight 1",
+      "url": "https://en.wikipedia.org/wiki/SpaceX_COTS_Demo_Flight_1"
+    },
+    {
+      "title": "SpaceX Dragon",
+      "url": "https://en.wikipedia.org/wiki/SpaceX_Dragon"
+    },
+    {
+      "title": "Falcon 9",
+      "url": "https://en.wikipedia.org/wiki/Falcon_9"
+    },
+    {
+      "title": "Commercial Orbital Transportation Services",
+      "url": "https://en.wikipedia.org/wiki/Commercial_Orbital_Transportation_Services"
+    }
+  ],
+  "photos": [
+    {
+      "id": "p1",
+      "title": "SpaceX’s Falcon 9 Rocket & Dragon Spacecraft Lift Off (crop)",
+      "description": "SpaceX’s Falcon 9 rocket and Dragon spacecraft lift off from Launch Complex-40 at Cape Canaveral Air Force Station, Fla., at 10:43 a.m. EST, Wednesday, Dec. 8, 2010.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/SpaceX%E2%80%99s_Falcon_9_Rocket_%26_Dragon_Spacecraft_Lift_Off_%28crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX%E2%80%99s_Falcon_9_Rocket_%26_Dragon_Spacecraft_Lift_Off_(crop).jpg",
+      "width": 1920,
+      "height": 1279,
+      "artist": "NASA/Tony Gray and Kevin O'Connell",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p2",
+      "title": "Crew Dragon at the ISS for Demo Mission 1 (cropped)",
+      "description": "The uncrewed SpaceX Crew Dragon spacecraft is the first Commercial Crew vehicle to visit the International Space Station. Here it is pictured with its nose cone open revealing its docking mechanism wh",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Crew_Dragon_at_the_ISS_for_Demo_Mission_1_%28cropped%29.jpg/1920px-Crew_Dragon_at_the_ISS_for_Demo_Mission_1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Crew_Dragon_at_the_ISS_for_Demo_Mission_1_(cropped).jpg",
+      "width": 1920,
+      "height": 1440,
+      "artist": "NASA",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p3",
+      "title": "COTS 1 Dragon recovery",
+      "description": "CAPE CANAVERAL, Fla. -- The Dragon capsule that launched from Launch Complex-40 at Cape Canaveral Air Force Station aboard a SpaceX Falcon 9 rocket is recovered in the Pacific Ocean about 500 miles we",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/COTS_1_Dragon_recovery.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:COTS_1_Dragon_recovery.jpg",
+      "width": 1920,
+      "height": 1280,
+      "artist": "NASA",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p4",
+      "title": "COTS2Dragon.6",
+      "description": "ISS031-E-071134 (25 May 2012) --- The SpaceX Dragon commercial cargo craft approaches the International Space Station on May 25, 2012 for grapple and berthing. Expedition 31 Flight Engineers Don Petti",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/COTS2Dragon.6.jpg/1920px-COTS2Dragon.6.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:COTS2Dragon.6.jpg",
+      "width": 1920,
+      "height": 1737,
+      "artist": "NASA",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p5",
+      "title": "COTS-1 Dragon After Return from Orbit (crop)",
+      "description": "On December 8, 2010, the Dragon spacecraft landed safely in the Pacific Ocean, making it the first commercial spacecraft to successfully return from orbit. Dragon rests on a barge as it makes the trip",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/COTS-1_Dragon_After_Return_from_Orbit_%28crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:COTS-1_Dragon_After_Return_from_Orbit_(crop).jpg",
+      "width": 1920,
+      "height": 1535,
+      "artist": "SpaceX",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "p6",
+      "title": "SpaceX Dragon XL logistics module (2)",
+      "description": "SpaceX LM Hero Illustration_8",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/SpaceX_Dragon_XL_logistics_module_%282%29.jpg/1920px-SpaceX_Dragon_XL_logistics_module_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Dragon_XL_logistics_module_(2).jpg",
+      "width": 1920,
+      "height": 1080,
+      "artist": "NASA",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p7",
+      "title": "Progress M-52",
+      "description": "The unmanned Progress M-52 (ISS-17P) spacecraft photographed by the crew of Expedition 11 following its undocking from the International Space Station at 15:16 CDT on 15 June 2005. The spacecraft had ",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Progress_M-52.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Progress_M-52.jpg",
+      "width": 1920,
+      "height": 1374,
+      "artist": "Crew of Expedition 11.(Original uploader was Colds7ream at en.wikipedia)",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p8",
+      "title": "Northrop Grumman's Cygnus XL cargo craft approaches the International Space Station (ISS073E0703405) (cropped2)",
+      "description": "Northrop Grumman's Cygnus XL cargo craft, carrying over 11,000 pounds of new science and supplies for the Expedition 73 crew, approaches the International Space Station during orbital nighttime as bot",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Northrop_Grumman%27s_Cygnus_XL_cargo_craft_approaches_the_International_Space_Station_%28ISS073E0703405%29_%28cropped2%29.jpg/1920px-Northrop_Grumman%27s_Cygnus_XL_cargo_craft_approaches_the_International_Space_Station_%28ISS073E0703405%29_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Northrop_Grumman%27s_Cygnus_XL_cargo_craft_approaches_the_International_Space_Station_(ISS073E0703405)_(cropped2).jpg",
+      "width": 1920,
+      "height": 1441,
+      "artist": "NASA/Expedition 73",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p9",
+      "title": "Iss073e1045697-cropped",
+      "description": "\"The new HTV-X1 cargo spacecraft from JAXA (Japan Aerospace Exploration Agency) approaches the International Space Station carrying approximately 12,800 pounds of science, supplies, and hardware for t",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Iss073e1045697-cropped.jpg/1920px-Iss073e1045697-cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Iss073e1045697-cropped.jpg",
+      "width": 1920,
+      "height": 1082,
+      "artist": "NASA JSC // JONNY KIM",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p10",
+      "title": "ISS Blowout Updated View 2023",
+      "description": "Drawing of the International Space Station with all of the elements labeled. An international partnership of five space agencies from 15 countries operates the International Space Station. Learn more ",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/ISS_Blowout_Updated_View_2023.png/1920px-ISS_Blowout_Updated_View_2023.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:ISS_Blowout_Updated_View_2023.png",
+      "width": 1920,
+      "height": 1200,
+      "artist": "NASA",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p11",
+      "title": "Crew Dragon Endurance at the ISS",
+      "description": "Crew Dragon Endurance at the ISS GMT104_09_07_For ESA_Matthias Maurer_1055_COL-PPSB",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Crew_Dragon_Endurance_at_the_ISS.jpg/1920px-Crew_Dragon_Endurance_at_the_ISS.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Crew_Dragon_Endurance_at_the_ISS.jpg",
+      "width": 1920,
+      "height": 1280,
+      "artist": "NASA",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p12",
+      "title": "CRS-20 Dragon–Enhanced",
+      "description": "SpaceX CRS-20 mission. The SpaceX Dragon resupply ship is pictured approaching the International Space Station as both spacecraft were soaring 267 miles above the African nation of Namibia.",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/CRS-20_Dragon%E2%80%93Enhanced.jpg/1920px-CRS-20_Dragon%E2%80%93Enhanced.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:CRS-20_Dragon%E2%80%93Enhanced.jpg",
+      "width": 1920,
+      "height": 1280,
+      "artist": "Original: NASA Johnson Space Center Derivative work: Nythar",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p13",
+      "title": "SpaceX Transporter-15 Rideshare Mission",
+      "description": "Teams encapsulate NASA's R5-S7 (Realizing Rapid, Reduced-cost high-Risk Research project Spacecraft 7) CubeSat inside a SpaceX Falcon 9 payload fairing along with several other satellites at Vandenber",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/SpaceX_Transporter-15_Rideshare_Mission.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Transporter-15_Rideshare_Mission.jpg",
+      "width": 1920,
+      "height": 2723,
+      "artist": "SpaceX",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "p14",
+      "title": "SpaceX Demo-2 Launch (NHQ202005300044) (cropped)",
+      "description": "A SpaceX Falcon 9 rocket carrying the company's Crew Dragon spacecraft is launched from Launch Complex 39A on NASA’s SpaceX Demo-2 mission to the International Space Station with NASA astronauts Rober",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/SpaceX_Demo-2_Launch_%28NHQ202005300044%29_%28cropped%29.jpg/1920px-SpaceX_Demo-2_Launch_%28NHQ202005300044%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Demo-2_Launch_(NHQ202005300044)_(cropped).jpg",
+      "width": 1920,
+      "height": 2294,
+      "artist": "Joel Kowsky",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p15",
+      "title": "SpX CRS-2 launch - further - cropped",
+      "description": "CAPE CANAVERAL, Fla. -- A Space Exploration Technologies, or SpaceX, Falcon 9 rocket lifts off Space Launch Complex 40 on Cape Canaveral Air Force Station in Florida at 10:10 a.m. EST, carrying a Drag",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/SpX_CRS-2_launch_-_further_-_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:SpX_CRS-2_launch_-_further_-_cropped.jpg",
+      "width": 1920,
+      "height": 2412,
+      "artist": "Tony Gray and Robert Murray",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p16",
+      "title": "Second-generation titanium grid fins, Iridium-2 Mission (35533873795)",
+      "description": "Closeup of SpaceX second-generation grid fins--now larger, made of forged titanium, and not coated with any thermal ablative coating that had been used on the earlier aluminum grid fins--first test fl",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Second-generation_titanium_grid_fins%2C_Iridium-2_Mission_%2835533873795%29.jpg/1920px-Second-generation_titanium_grid_fins%2C_Iridium-2_Mission_%2835533873795%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Second-generation_titanium_grid_fins,_Iridium-2_Mission_(35533873795).jpg",
+      "width": 1920,
+      "height": 1280,
+      "artist": "SpaceX",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "p17",
+      "title": "SES-10 Launch - world's first reflight of an orbital class rocket (32915200224)",
+      "description": "TO ABETER TASKE OF THESE MUST NOT BE LOOKM AT THE CLIUD OF DEBREE AN TO PERFECTED BEEETER LOOK AT THE LEETERS PAIN MEAND A BVEETER AND NOT A DEBREE THAT CAN AFFECT THE TSAKE POF OF ANY SPACE IN FUTE A",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_%2832915200224%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:SES-10_Launch_-_world%27s_first_reflight_of_an_orbital_class_rocket_(32915200224).jpg",
+      "width": 1920,
+      "height": 2880,
+      "artist": "SpaceX",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "p18",
+      "title": "ORBCOMM-2 First-Stage Landing (23271687254)",
+      "description": "ORBCOMM-2 First-Stage Landing",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/ORBCOMM-2_First-Stage_Landing_%2823271687254%29.jpg/1920px-ORBCOMM-2_First-Stage_Landing_%2823271687254%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:ORBCOMM-2_First-Stage_Landing_(23271687254).jpg",
+      "width": 1920,
+      "height": 1280,
+      "artist": "SpaceX",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "p19",
+      "title": "Launch of Falcon 9 carrying CASSIOPE (130929-F-ET475-012)",
+      "description": "VANDENBERG AIR FORCE BASE, Calif. – Team Vandenberg launches its first-ever SpaceX launch from Space Launch Complex-4 here Sunday, Sept. 29, 2013. 30th Space Wing's 1st Air and Space Test Squadron was",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Launch_of_Falcon_9_carrying_CASSIOPE_%28130929-F-ET475-012%29.jpg/1920px-Launch_of_Falcon_9_carrying_CASSIOPE_%28130929-F-ET475-012%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Launch_of_Falcon_9_carrying_CASSIOPE_(130929-F-ET475-012).jpg",
+      "width": 1920,
+      "height": 1280,
+      "artist": "U.S. Air Force",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p20",
+      "title": "Falcon 9 version comparison",
+      "description": "F9 Rocket family png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Falcon_9_version_comparison.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Falcon_9_version_comparison.png",
+      "width": 1920,
+      "height": 1218,
+      "artist": "Avialuh (based on work of Lucabon)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "p21",
+      "title": "Falcon 9 booster B1035 in Space Center Houston 06",
+      "description": "Falcon 9 booster B1035 in Space Center Houston",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Falcon_9_booster_B1035_in_Space_Center_Houston_06.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Falcon_9_booster_B1035_in_Space_Center_Houston_06.jpg",
+      "width": 1920,
+      "height": 2560,
+      "artist": "Shujianyang",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "id": "p22",
+      "title": "Falcon 9 First Stage Reusability Graphic",
+      "description": "Wondering how Falcon 9's first stage will attempt to fly back to Earth on our next launch? The next attempt to land will take place during the launch of Cargo Dragon's CRS-7 mission to the Internation",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Falcon_9_First_Stage_Reusability_Graphic.jpg/1920px-Falcon_9_First_Stage_Reusability_Graphic.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Falcon_9_First_Stage_Reusability_Graphic.jpg",
+      "width": 1920,
+      "height": 1093,
+      "artist": "SpaceX Photos",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "id": "p23",
+      "title": "CYGNUS NG-24 Launches from Cape Canaveral Space Force Station (9617819)",
+      "description": "A Falcon 9 rocket carrying the CYGNUS NG-24 mission successfully launches from Space Launch Complex 40 at Cape Canaveral Space Force Station, Florida, on April 11, 2026. The first-stage booster from F",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/CYGNUS_NG-24_Launches_from_Cape_Canaveral_Space_Force_Station_%289617819%29.jpg/1920px-CYGNUS_NG-24_Launches_from_Cape_Canaveral_Space_Force_Station_%289617819%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:CYGNUS_NG-24_Launches_from_Cape_Canaveral_Space_Force_Station_(9617819).jpg",
+      "width": 1920,
+      "height": 1204,
+      "artist": "U.S. Space Force SLD45 by Gwendolyn Kurzen",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p24",
+      "title": "CRS-8 first stage landing (26366878046)",
+      "description": "First stage of the SpaceX Falcon 9 rocket successfully landing on the commissioned Autonomous Spaceport Drone Ship for the first time on April 9. The mission, CRS-8, also launched the Dragon spacecraf",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/CRS-8_first_stage_landing_%2826366878046%29.jpg/1920px-CRS-8_first_stage_landing_%2826366878046%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:CRS-8_first_stage_landing_(26366878046).jpg",
+      "width": 1920,
+      "height": 2880,
+      "artist": "SpaceX Photos",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  ],
+  "youtube": {},
+  "meta": {
+    "youtubeTitle": "The Capsule That Came Back | SpaceX Dragon 2010 True Story",
+    "slug": "2026-12-08-spacex-dragons-first-orbital-flight-2010-the-private-spacecraft-that-c",
+    "thumbnailText": "IT CAME BACK?",
+    "thumbnailPrompt": "A lone white Dragon capsule floating on the calm Pacific Ocean at sunset, three orange-and-white parachutes draped on the water beside it, a small recovery boat in the distance, dramatic orange sky, high contrast, empty dark space on the left for text",
+    "characters": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft.",
+    "descriptionEn": "December 2010. A small private company with a rocket that had flown only once tries something only governments had ever done: put a capsule into orbit and bring it back. Engines fail static fire tests. A crack appears in the second stage nozzle days before launch. A launch attempt is aborted with minutes to go. Then, on the second try, Falcon 9 lifts off carrying Dragon. Three hours later, somewhere over the Pacific, the whole bet comes down to three parachutes. Discover the full story of SpaceX COTS Demo Flight 1, the nozzle that was cut, the strange secret cargo hidden inside, and how this one flight changed the path to the International Space Station.",
+    "descriptionUr": "December 2010 mein ek chhoti private company ne wo kaam karne ki koshish ki jo ab tak sirf hukumatein kar saki thin: capsule ko orbit mein bhejna aur wapas zameen par lana. Static fire fail hui, nozzle mein crack aa gaya, aur launch beech mein abort hua. Phir Falcon 9 ne Dragon ko uthaya. Teen ghante baad sab kuch teen parachutes par tha. Poori kahani Urdu mein dekhein, saath mein wo ajeeb khufiya cargo bhi jo capsule ke andar tha.",
+    "tags": [
+      "spacex dragon documentary",
+      "spacex dragon 2010",
+      "cots demo flight 1",
+      "falcon 9 second flight",
+      "spacex in urdu",
+      "spacex history urdu",
+      "dragon capsule splashdown",
+      "first private spacecraft recovered",
+      "elon musk spacex urdu",
+      "nasa cots program",
+      "commercial resupply services",
+      "spacex documentary urdu",
+      "falcon 9 nozzle crack",
+      "dragon capsule pacific splashdown",
+      "spacex cheese in space",
+      "space documentary urdu",
+      "spacex kahani",
+      "private space company history",
+      "spacex first orbital flight",
+      "dragon spacecraft true story"
+    ],
+    "searchNames": [
+      "spacex dragon 2010",
+      "cots demo flight 1",
+      "spacex first dragon"
+    ],
+    "hashtags": [
+      "#SpaceX",
+      "#Dragon",
+      "#SpaceDocumentary"
+    ],
+    "metaDescription": "In December 2010 SpaceX launched Falcon 9 and Dragon, orbited twice and splashed down in the Pacific, a feat only governments had managed. The full true story."
+  },
+  "chapters": [
+    {
+      "titleEn": "Three Parachutes Over the Pacific",
+      "titleRoman": "Pacific Ke Upar Teen Parachutes",
+      "covers": "Cold open: splashdown on 8 December 2010 at 19:02 UTC about 800 km west of Baja California, all three parachutes deployed, recovery craft within 20 minutes, landing within 800 m of target. Questions: how did a small company with one prior rocket flight do it, what nearly stopped it, and what was hidden inside Dragon.",
+      "words": 220,
+      "beats": [
+        {
+          "id": "c1b1",
+          "text": "8 December 2010 کو 19:02 UTC پر Dragon capsule Pacific Ocean میں اترنے والی تھی۔",
+          "roman": "8 December 2010 ko 19:02 UTC par Dragon capsule Pacific Ocean mein utarne wali thi.",
+          "visual": {
+            "type": "clip",
+            "query": "parachute descending sky",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "factFix": "The sources never say the capsule was white or that it was descending 'quickly'. This is an invented visual detail. Only the splashdown time and date are supported."
+        },
+        {
+          "id": "c1b2",
+          "text": "یہ جگہ Baja California سے تقریباً 800 km مغرب میں تھی۔ تینوں parachutes کامیابی سے کھل گئے، اور capsule سمندر میں اتر گئی۔",
+          "roman": "Yeh jagah Baja California se taqriban 800 km maghrib mein thi. Teenon parachutes kamyabi se khul gaye, aur capsule samundar mein utar gayi.",
+          "visual": {
+            "type": "map",
+            "place": "Pacific Ocean west of Baja California",
+            "lat": 28,
+            "lon": -122,
+            "zoom": "region",
+            "label": "800 km west of Baja California"
+          },
+          "highlight": "3 PARACHUTES DEPLOYED"
+        },
+        {
+          "id": "c1b3",
+          "text": "20 منٹ کے اندر recovery craft وہاں پہنچ گئی، یعنی کوئی لمبا انتظار نہیں کرنا پڑا۔ Capsule اپنے target سے صرف 800 meters دور اتری تھی۔",
+          "roman": "20 minute ke andar recovery craft wahan pahunch gayi, yaani koi lamba intezar nahin karna pada. Capsule apne target se sirf 800 meters door utri thi.",
+          "visual": {
+            "type": "clip",
+            "query": "rescue boat ocean",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c1b4",
+          "text": "اور یہ جگہ 60 by 20 kilometer کے recovery zone کے بالکل اندر تھی۔ یعنی capsule مقررہ علاقے میں ہی اتری تھی۔",
+          "roman": "Aur yeh jagah 60 by 20 kilometer ke recovery zone ke bilkul andar thi. Yaani capsule muqarrara ilaqe mein hi utri thi.",
+          "visual": {
+            "type": "clip",
+            "query": "calm ocean surface",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "60 BY 20 KM RECOVERY ZONE",
+          "factFix": "The highlight '800 METERS FROM TARGET' does not match this beat, which is about the 60 by 20 km recovery zone. Also, 'nishana taqriban perfect' is the narrator's exaggeration; the source only says it landed well within the zone."
+        },
+        {
+          "id": "c1b5",
+          "text": "اس capsule کا نام Dragon تھا، اور یہ SpaceX کی بنائی ہوئی پہلی Dragon تھی جو orbit میں گئی۔ لیکن اس کامیابی کے پیچھے کہانی آسان نہیں تھی۔",
+          "roman": "Is capsule ka naam Dragon tha, aur yeh SpaceX ki banayi hui pehli Dragon thi jo orbit mein gayi. Lekin is kamyabi ke peechay kahani aasan nahin thi.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket launch smoke",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c1b6",
+          "text": "Launch سے splashdown تک پورا سفر صرف 3 hours، 19 minutes اور 52 seconds کا تھا۔ اتنے کم وقت میں اتنا کچھ ہو گیا۔",
+          "roman": "Launch se splashdown tak poora safar sirf 3 hours, 19 minutes aur 52 seconds ka tha. Itne kam waqt mein itna kuch ho gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "clock ticking close",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "3 HOURS 19 MINUTES"
+        },
+        {
+          "id": "c1b7",
+          "text": "دوستو، سوال یہ ہے کہ ایک چھوٹی company نے، جس کا Falcon 9 ابھی صرف ایک بار اڑا تھا، یہ سب کیسے کر دکھایا؟",
+          "roman": "Dosto, sawal yeh hai ke ek chhoti company ne, jis ka Falcon 9 abhi sirf ek baar uda tha, yeh sab kaise kar dikhaya?",
+          "visual": {
+            "type": "clip",
+            "query": "engineers working computers",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c1b8",
+          "text": "وہ کون سی مشکل تھی جس نے launch سے چند دن پہلے پورا mission خطرے میں ڈال دیا تھا؟",
+          "roman": "Woh kaun si mushkil thi jis ne launch se chand din pehle poora mission khatre mein daal diya tha?",
+          "visual": {
+            "type": "clip",
+            "query": "technician inspecting engine",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c1b9",
+          "text": "اور سب سے دلچسپ سوال، Dragon کے اندر ballast کے طور پر آخر کیا چھپا ہوا تھا؟ یہ جواب آپ کو حیران کر دے گا۔",
+          "roman": "Aur sab se dilchasp sawal, Dragon ke andar ballast ke taur par aakhir kya chhupa hua tha? Yeh jawab aap ko hairan kar dega.",
+          "visual": {
+            "type": "clip",
+            "query": "mystery wooden barrel",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c1b10",
+          "text": "آئیے، شروع سے چلتے ہیں، اس دن سے بہت پہلے، جب یہ پورا خواب صرف کاغذوں پر موجود تھا۔",
+          "roman": "Aaiye, shuru se chalte hain, is din se bohat pehle, jab yeh poora khwab sirf kaghazon par maujood tha.",
+          "visual": {
+            "type": "clip",
+            "query": "old documents desk",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "On 8 December 2010 at 19:02 UTC, a Dragon capsule was due to come down in the Pacific Ocean, about 800 km west of Baja California. All three parachutes opened successfully and the capsule settled into the sea. A recovery craft reached it within 20 minutes, so there was no long wait. The capsule landed just 800 meters from its target, well inside the 60 by 20 kilometer recovery zone. In other words, it came down exactly where it was meant to.",
+        "The capsule was called Dragon, and it was the first Dragon built by SpaceX to go into orbit. The whole trip, from launch to splashdown, lasted only 3 hours, 19 minutes and 52 seconds. A great deal happened in that short time. But the story behind this success was not easy.",
+        "So how did a small company, whose Falcon 9 had flown only once before, pull this off? What problem, just days before launch, put the whole mission at risk? And what was hidden inside Dragon as ballast? The answer may surprise you. Let's begin at the start, long before this day, when the whole dream existed only on paper."
+      ]
+    },
+    {
+      "titleEn": "The Seed Money Bet",
+      "titleRoman": "Seed Money Ka Jua",
+      "covers": "COTS program: NASA's rationale, Griffin's quote, 18 August 2006 award to SpaceX of $278 million (later $396 million), Rocketplane Kistler's failure, three demo flights, original 2008 date slipping to 2010.",
+      "words": 420,
+      "beats": [
+        {
+          "id": "c2b1",
+          "text": "2006 میں NASA ایک بڑا فیصلہ کر چکا تھا۔ برسوں تک انسانی orbital transport اپنے ہاتھ میں رکھنے کے بعد اب وہ private companies پر بھروسہ کرنا چاہتا تھا۔",
+          "roman": "2006 mein NASA ek bara faisla kar chuka tha. Barson tak insani orbital transport apne hath mein rakhne ke baad ab woh private companies par bharosa karna chahta tha.",
+          "visual": {
+            "type": "clip",
+            "query": "space center aerial",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c2b2",
+          "text": "اس پروگرام کا نام تھا Commercial Orbital Transportation Services، یعنی COTS۔ مقصد تھا کہ private spacecraft اور rockets ISS تک cargo پہنچائیں۔",
+          "roman": "Is program ka naam tha Commercial Orbital Transportation Services, yaani COTS. Maqsad tha ke private spacecraft aur rockets ISS tak cargo pohanchayen.",
+          "visual": {
+            "type": "clip",
+            "query": "earth orbit space",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c2b3",
+          "text": "اس وقت کے NASA Administrator Michael Griffin کا کہنا تھا کہ اگر یہ services سستی نہ ہوئیں تو Vision for Space Exploration کے لیے پیسے ہی نہیں بچیں گے۔",
+          "roman": "Us waqt ke NASA Administrator Michael Griffin ka kehna tha ke agar yeh services sasti na hui to Vision for Space Exploration ke liye paise hi nahin bachenge.",
+          "visual": {
+            "type": "clip",
+            "query": "budget calculator desk",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c2b4",
+          "text": "November 2005 میں Griffin نے کہا کہ جب government خود یہ کام کرتی ہے اس کے مقابلے میں competition سے یہ services زیادہ cost-effective طریقے سے ملیں گی۔",
+          "roman": "November 2005 mein Griffin ne kaha ke jab government khud yeh kaam karti hai us ke muqable mein competition se yeh services ziyada cost-effective tareeqe se milengi.",
+          "visual": {
+            "type": "clip",
+            "query": "business meeting handshake",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c2b5",
+          "text": "اس فیصلے کی جڑیں 2004 میں ملتی ہیں۔ تب NASA نے Kistler Aerospace کو $227 million کا contract دیا تھا، حالانکہ وہ ایک سال پہلے bankruptcy file کر چکی تھی۔",
+          "roman": "Is faisle ki jarein 2004 mein milti hain. Tab NASA ne Kistler Aerospace ko $227 million ka contract diya tha, halanke woh aik saal pehle bankruptcy file kar chuki thi.",
+          "visual": {
+            "type": "clip",
+            "query": "contract signing pen",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c2b6",
+          "text": "Elon Musk اس پر ناراض ہوئے، کیونکہ کوئی competition ہوا ہی نہیں تھا۔ انہوں نے protest کیا، اور NASA نے وہ contract واپس لے لیا۔ آخرکار یہی COTS competition بنا۔",
+          "roman": "Elon Musk is par naraz hue, kyunke koi competition hua hi nahin tha. Unhon ne protest kiya, aur NASA ne woh contract wapas le liya. Akhirkar yahi COTS competition bana.",
+          "visual": {
+            "type": "clip",
+            "query": "lawyer reading papers",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c2b7",
+          "text": "تو NASA نے seed money کا جوا کھیلا۔ 18 August 2006 کو اعلان ہوا کہ SpaceX اور Rocketplane Kistler نے COTS کا Phase I جیت لیا ہے۔",
+          "roman": "To NASA ne seed money ka jua khela. 18 August 2006 ko elan hua ke SpaceX aur Rocketplane Kistler ne COTS ka Phase I jeet liya hai.",
+          "visual": {
+            "type": "card",
+            "title": "18 AUGUST 2006",
+            "text": "SpaceX and Rocketplane Kistler win COTS Phase I"
+          }
+        },
+        {
+          "id": "c2b8",
+          "text": "SpaceX کو $278 million ملنے تھے، تاکہ وہ Falcon 9 develop کرے۔ یہ پیسے milestones کے مطابق incentive payments کی شکل میں دیے جانے تھے۔",
+          "roman": "SpaceX ko $278 million milne thay, taake woh Falcon 9 develop kare. Yeh paise milestones ke mutabiq incentive payments ki shakal mein diye jane thay.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket factory interior",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "$278 MILLION"
+        },
+        {
+          "id": "c2b9",
+          "text": "معاہدے کے آخر میں تین demonstration launches تھے۔ COTS Demo Flight 1 ان میں پہلی flight تھی، اور Dragon capsule کو اسی rocket پر اڑنا تھا۔",
+          "roman": "Muahide ke aakhir mein teen demonstration launches thay. COTS Demo Flight 1 un mein pehli flight thi, aur Dragon capsule ko isi rocket par urna tha.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket pad sunrise",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c2b10",
+          "text": "بعد میں 2011 میں مزید milestones جوڑے گئے، اور contract کی کُل value بڑھ کر $396 million ہو گئی۔ Dragon کی design کا خرچ بھی اسی سے آیا۔",
+          "roman": "Baad mein 2011 mein mazeed milestones jore gaye, aur contract ki kul value barh kar $396 million ho gayi. Dragon ki design ka kharch bhi isi se aaya.",
+          "visual": {
+            "type": "clip",
+            "query": "engineers blueprint",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "$278M TO $396M"
+        },
+        {
+          "id": "c2b11",
+          "text": "دوسری طرف Rocketplane Kistler کی کہانی الگ نکلی۔ NASA نے September 2007 میں اس کا agreement ختم کر دیا۔",
+          "roman": "Doosri taraf Rocketplane Kistler ki kahani alag nikli. NASA ne September 2007 mein is ka agreement khatam kar diya.",
+          "visual": {
+            "type": "clip",
+            "query": "empty hangar",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c2b12",
+          "text": "وجہ یہ تھی کہ وہ 31 July 2007 کی deadline تک کافی private funding جمع نہیں کر سکی تھی۔",
+          "roman": "Wajah yeh thi ke woh 31 July 2007 ki deadline tak kafi private funding jama nahin kar saki thi.",
+          "visual": {
+            "type": "clip",
+            "query": "calendar pages flipping",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c2b13",
+          "text": "اس company کو صرف $32.1 million ملے تھے۔ اس کے نکلنے سے $175 million آزاد ہوئے، اور February 2008 میں Orbital Sciences کو چنا گیا۔",
+          "roman": "Is company ko sirf $32.1 million milay thay. Is ke nikalne se $175 million azad hue, aur February 2008 mein Orbital Sciences ko chuna gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "office meeting table",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c2b14",
+          "text": "اب سب سے بڑا امتحان وقت کا تھا۔ SpaceX نے October 2005 میں اعلان کیا تھا کہ Falcon 9 2007 کی پہلی ششماہی میں launch ہو گا۔",
+          "roman": "Ab sab se bara imtihan waqt ka tha. SpaceX ne October 2005 mein elan kiya tha ke Falcon 9 2007 ki pehli shashmahi mein launch ho ga.",
+          "visual": {
+            "type": "clip",
+            "query": "wall calendar date",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c2b15",
+          "text": "ایک source کے مطابق اصل agreement میں یہ flight 2008 کی دوسری quarter میں ہونی تھی، لیکن اس میں کئی بار تاخیر ہوئی۔",
+          "roman": "Ek source ke mutabiq asal agreement mein yeh flight 2008 ki doosri quarter mein honi thi, lekin is mein kayi baar takheer hui.",
+          "visual": {
+            "type": "clip",
+            "query": "airport departure board",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c2b16",
+          "text": "دوسرے source کے مطابق original COTS contract میں پہلی demo flight September 2008 میں اور تینوں demos September 2009 تک مکمل ہونی تھیں۔",
+          "roman": "Doosre source ke mutabiq original COTS contract mein pehli demo flight September 2008 mein aur tinon demos September 2009 tak mukammal honi thin.",
+          "visual": {
+            "type": "clip",
+            "query": "stopwatch timer",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c2b17",
+          "text": "February 2008 میں تاریخ پھسل کر 2009 کی پہلی quarter میں چلی گئی۔ Musk کے مطابق complexity اور Cape Canaveral کے regulatory requirements اس کی وجہ تھے۔",
+          "roman": "February 2008 mein tareekh phisal kar 2009 ki pehli quarter mein chali gayi. Musk ke mutabiq complexity aur Cape Canaveral ke regulatory requirements is ki wajah thay.",
+          "visual": {
+            "type": "clip",
+            "query": "cape coast launch",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c2b18",
+          "text": "آخرکار flight 8 December 2010 کو ہوئی۔ تو سوال یہ ہے کہ ان برسوں میں Falcon 9 نے اڑنا کیسے سیکھا؟",
+          "roman": "Aakhirkar flight 8 December 2010 ko hui. To sawal yeh hai ke in barson mein Falcon 9 ne urna kaise seekha?",
+          "visual": {
+            "type": "clip",
+            "query": "rocket engine ignition",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "In 2006 NASA had made a big decision. After holding human orbital transport in its own hands for years, it now wanted to rely on private companies. The program was called Commercial Orbital Transportation Services, or COTS. Its aim was for private spacecraft and rockets to carry cargo to the ISS. NASA Administrator Michael Griffin said that if these services were not cheap, there would be no money left for the Vision for Space Exploration. In November 2005 he said that competition would deliver these services more cost-effectively than the government doing the job itself.",
+        "The roots of the decision go back to 2004. NASA gave Kistler Aerospace a $227 million contract even though the company had filed for bankruptcy a year earlier. Elon Musk was angry because there had been no competition. He protested, and NASA withdrew the contract. That eventually became the COTS competition, and NASA was placing a seed-money bet.",
+        "On 18 August 2006 it was announced that SpaceX and Rocketplane Kistler had won Phase I of COTS. SpaceX was to receive $278 million to develop Falcon 9. The money came as incentive payments tied to milestones. The agreement ended with three demonstration launches, and COTS Demo Flight 1 was the first of them. Dragon was to fly on that rocket. In 2011 more milestones were added and the total contract value rose to $396 million. Dragon's design costs were covered by this money too.",
+        "Rocketplane Kistler's story went differently. NASA ended its agreement in September 2007 because the company had not raised enough private funding by the 31 July 2007 deadline. It had received only $32.1 million. Ending the agreement freed up $175 million, and in February 2008 Orbital Sciences was chosen.",
+        "The biggest test was time. In October 2005 SpaceX had announced that Falcon 9 would launch in the first half of 2007. According to one source, the original agreement had the flight in the second quarter of 2008, but it slipped several times. According to another source, the original COTS contract had the first demo flight in September 2008 and all three demos done by September 2009. In February 2008 the date moved to the first quarter of 2009. Musk said the causes were complexity and Cape Canaveral's regulatory requirements. The flight finally happened on 8 December 2010. So how did Falcon 9 learn to fly in those years?"
+      ]
+    },
+    {
+      "titleEn": "Falcon 9 Learns to Fly",
+      "titleRoman": "Falcon 9 Udna Seekhta Hai",
+      "covers": "Falcon 9 development, Flight 1 on 4 June 2010 with the unplanned first-stage roll, plans to fix it, Hawthorne manufacturing, hardware delivered to Cape Canaveral in July-August 2010, wet dress rehearsal 15 September.",
+      "words": 420,
+      "beats": [
+        {
+          "id": "c3b1",
+          "text": "Dragon کو اڑانے کے لیے ایک rocket چاہیے تھا، اور وہ rocket تھا Falcon 9۔ اس کا نام Star Wars کے خیالی starship Millennium Falcon پر رکھا گیا۔",
+          "roman": "Dragon ko urane ke liye ek rocket chahiye tha, aur woh rocket tha Falcon 9. Is ka naam Star Wars ke khayali starship Millennium Falcon par rakha gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "starry night sky",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c3b2",
+          "text": "SpaceX پہلے Falcon 5 نام کی درمیانی صلاحیت والی گاڑی بنانا چاہتی تھی۔ پھر 2005 میں اس نے اعلان کیا کہ وہ Falcon 9 کی طرف جا رہی ہے۔",
+          "roman": "SpaceX pehle Falcon 5 naam ki darmiyani salahiyat wali gaari banana chahti thi. Phir 2005 mein us ne elan kiya ke woh Falcon 9 ki taraf ja rahi hai.",
+          "visual": {
+            "type": "clip",
+            "query": "engineers whiteboard design",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c3b3",
+          "text": "اس وقت Falcon 9 کو تقریباً 9,500 kg low Earth orbit تک لے جانے والا rocket بتایا گیا تھا۔ ایک flight کی قیمت US$27 million رکھی گئی تھی۔",
+          "roman": "Us waqt Falcon 9 ko taqriban 9,500 kg low Earth orbit tak le jane wala rocket bataya gaya tha. Ek flight ki qeemat US$27 million rakhi gayi thi.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket launch ascent",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c3b4",
+          "text": "SpaceX نے Falcon 1 اپنے سرمائے سے بنایا تھا۔ Falcon 9 بھی private capital سے بنا، مگر NASA نے کچھ operational flights خریدنے کا وعدہ کر رکھا تھا۔",
+          "roman": "SpaceX ne Falcon 1 apne sarmaye se banaya tha. Falcon 9 bhi private capital se bana, magar NASA ne kuch operational flights khareedne ka wada kar rakha tha.",
+          "visual": {
+            "type": "clip",
+            "query": "business investment",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c3b5",
+          "text": "2011 میں SpaceX نے Falcon 9 v1.0 کا development خرچ تقریباً US$300 million بتایا۔ NASA کا اندازہ تھا کہ روایتی cost-plus طریقے سے یہ US$3.6 billion ہوتا۔",
+          "roman": "2011 mein SpaceX ne Falcon 9 v1.0 ka development kharch taqriban US$300 million bataya. NASA ka andaza tha ke rawayati cost-plus tareeqe se yeh US$3.6 billion hota.",
+          "visual": {
+            "type": "clip",
+            "query": "financial charts screen",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "US$300 MILLION"
+        },
+        {
+          "id": "c3b6",
+          "text": "ٹیسٹ آہستہ آہستہ آگے بڑھے۔ January 2008 میں پہلا multi-engine test ہوا، اور November 2008 میں نو engines کی 178 seconds کی test-fire مکمل ہوئی۔",
+          "roman": "Test aahista aahista aage barhe. January 2008 mein pehla multi-engine test hua, aur November 2008 mein nau engines ki 178 seconds ki test-fire mukammal hui.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket engine fire test",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c3b7",
+          "text": "October 2009 میں McGregor، Texas میں پہلی flight-ready all-engine test fire ہوئی۔ January 2010 میں second stage کی 329 seconds کی orbit-insertion firing بھی کی گئی۔",
+          "roman": "October 2009 mein McGregor, Texas mein pehli flight-ready all-engine test fire hui. January 2010 mein second stage ki 329 seconds ki orbit-insertion firing bhi ki gayi.",
+          "visual": {
+            "type": "clip",
+            "query": "desert testing facility",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c3b8",
+          "text": "February 2010 کے شروع میں پہلی Falcon 9 کا stack Cape Canaveral پہنچا اور Space Launch Complex 40 پر کھڑا کیا گیا۔",
+          "roman": "February 2010 ke shuru mein pehli Falcon 9 ka stack Cape Canaveral pahuncha aur Space Launch Complex 40 par khara kiya gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket vertical launch pad",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c3b9",
+          "text": "March میں static fire test T-2 پر abort ہو گیا، کیونکہ high-pressure helium pump میں خرابی تھی۔ دوسرے test میں engines 3.5 seconds چلیں۔",
+          "roman": "March mein static fire test T-2 par abort ho gaya, kyunke high-pressure helium pump mein kharabi thi. Doosre test mein engines 3.5 seconds chaleen.",
+          "visual": {
+            "type": "clip",
+            "query": "technician control panel",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c3b10",
+          "text": "پھر آیا 4 June 2010۔ Cape Canaveral سے Falcon 9 کی پہلی launch ہوئی، جس میں Dragon spacecraft کا qualification unit بھی شامل تھا۔",
+          "roman": "Phir aaya 4 June 2010. Cape Canaveral se Falcon 9 ki pehli launch hui, jis mein Dragon spacecraft ka qualification unit bhi shamil tha.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket liftoff clouds",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "FIRST FALCON 9 LAUNCH"
+        },
+        {
+          "id": "c3b11",
+          "text": "پہلی flight میں first stage کا ایک unplanned roll ہوا تھا۔ اسی لیے دوسری flight کا ایک مقصد اس کے fixes کو test کرنا تھا۔",
+          "roman": "Pehli flight mein first stage ka ek unplanned roll hua tha. Isi liye doosri flight ka ek maqsad is ke fixes ko test karna tha.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket ascending sky",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c3b12",
+          "text": "انجینئرز کے لیے سوال سادہ تھا: کیا دوسری flight میں rocket بالکل ٹھیک چلے گا، اور اس بار Dragon بھی ساتھ ہوگا؟",
+          "roman": "Engineers ke liye sawal sada tha: kya doosri flight mein rocket bilkul theek chalega, aur is baar Dragon bhi sath hoga?",
+          "visual": {
+            "type": "clip",
+            "query": "engineers monitors worried",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c3b13",
+          "text": "ان دنوں SpaceX کی production line تقریباً ہر تین مہینے میں ایک Falcon 9 اور ایک Dragon spacecraft بنا رہی تھی۔",
+          "roman": "In dinon SpaceX ki production line taqriban har teen mahine mein ek Falcon 9 aur ek Dragon spacecraft bana rahi thi.",
+          "visual": {
+            "type": "clip",
+            "query": "factory assembly line",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c3b14",
+          "text": "دوسرے Falcon 9 کے دونوں stages اور Dragon capsule Hawthorne، California میں SpaceX کی manufacturing facility پر تیار ہوئے تھے۔",
+          "roman": "Doosre Falcon 9 ke dono stages aur Dragon capsule Hawthorne, California mein SpaceX ki manufacturing facility par tayyar hue thay.",
+          "visual": {
+            "type": "clip",
+            "query": "aerospace factory workers",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "HAWTHORNE, CALIFORNIA"
+        },
+        {
+          "id": "c3b15",
+          "text": "پھر یہ hardware Cape Canaveral میں SpaceX کی facilities تک پہنچایا گیا۔ July اور August 2010 میں یہ سب وہاں delivered ہو چکا تھا۔",
+          "roman": "Phir yeh hardware Cape Canaveral mein SpaceX ki facilities tak pahunchaya gaya. July aur August 2010 mein yeh sab wahan delivered ho chuka tha.",
+          "visual": {
+            "type": "map",
+            "place": "Cape Canaveral",
+            "lat": 28.49,
+            "lon": -80.58,
+            "zoom": "region",
+            "label": "Cape Canaveral, Florida"
+          }
+        },
+        {
+          "id": "c3b16",
+          "text": "اصل 2008 کی تاریخ اب 2010 کے آخر پر آ گئی تھی، اور COTS Demo 2 اور 3 کو 2011 کے لیے rescheduled کر دیا گیا تھا۔",
+          "roman": "Asal 2008 ki tareekh ab 2010 ke aakhir par aa gayi thi, aur COTS Demo 2 aur 3 ko 2011 ke liye rescheduled kar diya gaya tha.",
+          "visual": {
+            "type": "clip",
+            "query": "calendar close up",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c3b17",
+          "text": "15 September 2010 کو full wet dress rehearsal ہوا۔ اس کے بعد launch کا target 7 December 2010 سے پہلے کا نہیں رکھا گیا تھا۔",
+          "roman": "15 September 2010 ko full wet dress rehearsal hua. Is ke baad launch ka target 7 December 2010 se pehle ka nahin rakha gaya tha.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket night floodlights",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "15 SEPTEMBER 2010"
+        },
+        {
+          "id": "c3b18",
+          "text": "اس flight کی کامیابی کے بعد SpaceX نے NASA سے کیا مانگا، یہ بات ہم آخر میں دیکھیں گے۔",
+          "roman": "Is flight ki kamyabi ke baad SpaceX ne NASA se kya manga, yeh baat hum aakhir mein dekhenge.",
+          "visual": {
+            "type": "clip",
+            "query": "computer screen data",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c3b19",
+          "text": "لیکن پہلے ایک re-entry license چاہیے تھا، ایسا license جو اس سے پہلے کسی private company کو نہیں ملا تھا۔ وہ کیا تھا؟",
+          "roman": "Lekin pehle ek re-entry license chahiye tha, aisa license jo is se pehle kisi private company ko nahin mila tha. Woh kya tha?",
+          "visual": {
+            "type": "clip",
+            "query": "official signing document",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "factFix": "The sources say only that this was the first such re-entry license issued to a private enterprise. 'Until today, no private company has received one' overstates this, since the source does not cover later licenses."
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "To launch Dragon you needed a rocket, and that rocket was Falcon 9. It was named after the Millennium Falcon, the imaginary starship from Star Wars. SpaceX first wanted to build a mid-sized vehicle called Falcon 5. Then in 2005 it announced it was moving to Falcon 9. At that time Falcon 9 was described as carrying about 9,500 kg to low Earth orbit, with a price of US$27 million per flight.",
+        "SpaceX built Falcon 1 with its own capital. Falcon 9 was also built with private capital, though NASA had promised to buy some operational flights. In 2011 SpaceX put the development cost of Falcon 9 v1.0 at about US$300 million. NASA estimated that the traditional cost-plus approach would have cost US$3.6 billion.",
+        "Testing moved forward step by step. The first multi-engine test took place in January 2008, and in November 2008 a nine-engine, 178-second test-fire was completed. In October 2009 the first flight-ready all-engine test fire was held in McGregor, Texas. In January 2010 a 329-second orbit-insertion firing of the second stage was also carried out. In early February 2010 the first Falcon 9 stack reached Cape Canaveral and was raised at Space Launch Complex 40. In March a static fire test aborted at T-2 because of a fault in a high-pressure helium pump. In the second test the engines ran for 3.5 seconds.",
+        "Then came 4 June 2010, when Falcon 9 launched for the first time from Cape Canaveral, carrying a qualification unit of the Dragon spacecraft. On that first flight the first stage had an unplanned roll. So one aim of the second flight was to test the fixes. The question for the engineers was always whether the rocket would run perfectly on the second flight, this time with Dragon along.",
+        "In those days SpaceX's production line was building about one Falcon 9 and one Dragon spacecraft every three months. Both stages of the second Falcon 9 and the Dragon capsule were made at SpaceX's factory in Hawthorne, California. The hardware was then shipped to SpaceX's facilities at Cape Canaveral, and all of it had been delivered there by July and August 2010. The original 2008 date had now moved to late 2010, and COTS Demos 2 and 3 had been rescheduled to 2011. A full wet dress rehearsal took place on 15 September 2010, and the launch target was no earlier than 7 December 2010.",
+        "What SpaceX asked NASA for after this flight succeeded, we will see at the end. But first a re-entry license was needed, one that no private company had ever received. What was it?"
+      ]
+    },
+    {
+      "titleEn": "A License No Private Company Had Ever Held",
+      "titleRoman": "Wo License Jo Kisi Private Company Ke Paas Nahi Tha",
+      "covers": "FAA re-entry license of 22 November 2010, the first for a private enterprise, mission objectives of orbital maneuvering and reentry, the stakes for the program.",
+      "words": 330,
+      "beats": [
+        {
+          "id": "c4b1",
+          "text": "22 November 2010 کو SpaceX نے بتایا کہ اسے FAA کے Office of Commercial Space Transportation سے اس flight کے لیے spacecraft re-entry کا license مل گیا ہے۔",
+          "roman": "22 November 2010 ko SpaceX ne bataya ke use FAA ke Office of Commercial Space Transportation se is flight ke liye spacecraft re-entry ka license mil gaya hai.",
+          "visual": {
+            "type": "card",
+            "title": "22 NOVEMBER 2010",
+            "text": "First re-entry license issued to a private enterprise"
+          }
+        },
+        {
+          "id": "c4b2",
+          "text": "یہ کسی private enterprise کو جاری ہونے والا پہلا ایسا license تھا۔ یعنی ایک private company کو اپنی spacecraft re-entry کرانے کی اجازت مل گئی تھی۔",
+          "roman": "Yeh kisi private enterprise ko jari hone wala pehla aisa license tha. Yaani ek private company ko apni spacecraft re-entry karane ki ijazat mil gayi thi.",
+          "visual": {
+            "type": "clip",
+            "query": "government office building",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "FIRST PRIVATE LICENSE"
+        },
+        {
+          "id": "c4b3",
+          "text": "لیکن license کیوں ضروری تھا؟ کیونکہ اس mission کے primary objectives میں Dragon کی orbital maneuvering اور re-entry کا test شامل تھا۔",
+          "roman": "Lekin license kyun zaroori tha? Kyunke is mission ke primary objectives mein Dragon ki orbital maneuvering aur re-entry ka test shamil tha.",
+          "visual": {
+            "type": "clip",
+            "query": "spacecraft orbit earth",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c4b4",
+          "text": "یہ Dragon cargo spacecraft کی پہلی orbital spaceflight تھی۔ یعنی اس capsule کو پہلی بار orbit میں جانا تھا، اور پھر safely واپس بھی آنا تھا۔",
+          "roman": "Yeh Dragon cargo spacecraft ki pehli orbital spaceflight thi. Yaani is capsule ko pehli baar orbit mein jana tha, aur phir safely wapas bhi aana tha.",
+          "visual": {
+            "type": "clip",
+            "query": "space capsule earth orbit",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c4b5",
+          "text": "اس flight کا ایک اور مقصد Falcon 9 کے وہ fixes test کرنا تھا جو پہلی flight کے unplanned first stage roll کے بعد کیے گئے تھے۔",
+          "roman": "Is flight ka ek aur maqsad Falcon 9 ke woh fixes test karna tha jo pehli flight ke unplanned first stage roll ke baad kiye gaye thay.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket engine test",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c4b6",
+          "text": "یعنی ایک ہی flight میں دو امتحان تھے۔ Falcon 9 کو اپنی fixes ثابت کرنی تھیں، اور Dragon کو orbit سے واپسی۔",
+          "roman": "Yaani ek hi flight mein do imtihan thay. Falcon 9 ko apni fixes sabit karni thin, aur Dragon ko orbit se wapsi.",
+          "visual": {
+            "type": "clip",
+            "query": "engineers computer screens",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "TWO TESTS, ONE FLIGHT"
+        },
+        {
+          "id": "c4b7",
+          "text": "یاد کریں، COTS contract کی رقم $278 million تھی، اور incentive payments milestones پر ملتی تھیں۔ ان milestones کی آخری منزل تین demonstration launches تھیں۔",
+          "roman": "Yaad karein, COTS contract ki raqam $278 million thi, aur incentive payments milestones par milti thin. In milestones ki aakhri manzil teen demonstration launches thin.",
+          "visual": {
+            "type": "clip",
+            "query": "business contract signing",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c4b8",
+          "text": "COTS Demo Flight 1 ان تین launches میں سے پہلی تھی۔ آگے چل کر اسی کی کامیابی نے SpaceX کو باقی منصوبے بدلنے کا موقع دیا۔",
+          "roman": "COTS Demo Flight 1 in teen launches mein se pehli thi. Aage chal kar isi ki kamyabi ne SpaceX ko baaki mansoobe badalne ka mauqa diya.",
+          "visual": {
+            "type": "clip",
+            "query": "calendar pages flipping",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c4b9",
+          "text": "NASA کے لیے بھی داؤ بڑا تھا۔ اگر 2010 کے آخر تک ایسی services نہ ملتیں، تو foreign spacecraft جیسے Soyuz، Progress، ATV یا HTV خریدنے پڑتے۔",
+          "roman": "NASA ke liye bhi daon bara tha. Agar 2010 ke aakhir tak aisi services na milti, to foreign spacecraft jaise Soyuz, Progress, ATV ya HTV kharidne parte.",
+          "visual": {
+            "type": "clip",
+            "query": "space station orbit earth",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c4b10",
+          "text": "اسی لیے یہ license صرف ایک کاغذ نہیں تھا۔ یہ اس بات کی علامت تھی کہ ایک private company اب orbit سے واپسی کے مرحلے تک پہنچ چکی ہے۔",
+          "roman": "Isi liye yeh license sirf ek kaghaz nahin tha. Yeh is baat ki alamat thi ke ek private company ab orbit se wapsi ke marhale tak pahunch chuki hai.",
+          "visual": {
+            "type": "clip",
+            "query": "official document stamp",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c4b11",
+          "text": "Dragon کو Pacific Ocean میں 60 by 20 کلومیٹر کے ایک recovery zone میں اترنا تھا۔ حقیقت میں وہ Baja California کے مغرب میں تقریباً 800 km دور اترا۔",
+          "roman": "Dragon ko Pacific Ocean mein 60 by 20 kilometre ke ek recovery zone mein utarna tha. Haqeeqat mein woh Baja California ke maghrib mein taqriban 800 km door utra.",
+          "visual": {
+            "type": "clip",
+            "query": "pacific ocean waves",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "60 BY 20 KM ZONE",
+          "factFix": "The sources do not say where the planned 60 by 20 km recovery zone was. They only say the actual splashdown was about 800 km west of Baja California, within that zone."
+        },
+        {
+          "id": "c4b12",
+          "text": "Hawthorne میں بنے stages اور Dragon Cape Canaveral پہنچ چکے تھے، 15 September کو wet dress rehearsal ہو چکی تھی، اور اب license بھی ہاتھ میں تھا۔",
+          "roman": "Hawthorne mein bane stages aur Dragon Cape Canaveral pahunch chuke thay, 15 September ko wet dress rehearsal ho chuki thi, aur ab license bhi hath mein tha.",
+          "visual": {
+            "type": "clip",
+            "query": "aerospace manufacturing factory",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c4b13",
+          "text": "کیا اب سب کچھ تیار تھا؟ نہیں۔ launch سے پہلے ایک اور ضروری test باقی تھا، جسے static fire کہتے ہیں۔ اور اسی test میں مسئلے آنے والے تھے۔",
+          "roman": "Kya ab sab kuch tayyar tha? Nahin. Launch se pehle ek aur zaroori test baqi tha, jise static fire kehte hain. Aur isi test mein masle aane wale thay.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket launch pad night",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "On 22 November 2010 SpaceX announced it had received a spacecraft re-entry license for this flight from the FAA's Office of Commercial Space Transportation. It was the first such license issued to a private enterprise. A private company had been given permission to bring its own spacecraft back through re-entry.",
+        "Why was a license needed? Because the primary objectives of this mission included testing Dragon's orbital maneuvering and re-entry. This was the first orbital spaceflight of the Dragon cargo spacecraft. The capsule had to go into orbit for the first time and then come back safely. Another aim of the flight was to test the fixes made to Falcon 9 after the unplanned first stage roll on the first flight. So there were two tests in one flight: Falcon 9 had to prove its fixes, and Dragon had to prove its return from orbit.",
+        "Recall that the COTS contract was worth $278 million, with incentive payments tied to milestones. The final goal of those milestones was three demonstration launches, and COTS Demo Flight 1 was the first of the three. Later, its success gave SpaceX the chance to change the remaining plans.",
+        "The stakes were high for NASA too. If such services were not available by the end of 2010, it would have had to buy foreign spacecraft such as Soyuz, Progress, ATV or HTV. That is why the license was not just a piece of paper. It was a sign that a private company had now reached the stage of returning from orbit.",
+        "Dragon was to land in a 60 by 20 kilometer recovery zone in the Pacific Ocean. In reality it came down about 800 km west of Baja California. The stages and Dragon built in Hawthorne had reached Cape Canaveral, the wet dress rehearsal had been done on 15 September, and now the license was in hand. Was everything ready? No. One more important test remained before launch, called a static fire. And that was where the trouble was to appear."
+      ]
+    },
+    {
+      "titleEn": "Two Aborted Engines and a Cracked Nozzle",
+      "titleRoman": "Do Abort Aur Toota Hua Nozzle",
+      "covers": "Static fire attempts on 3 and 4 December with high pressure readings in a Merlin engine, success on 4 December, discovery of the 7.6 cm crack in the niobium nozzle extension, decision to cut 38 cm, non-critical performance loss.",
+      "words": 500,
+      "beats": [
+        {
+          "id": "c5b1",
+          "text": "static fire کیا ہوتا ہے؟ یہ launch vehicle systems کا ایک test ہے، جس میں countdown اور engine ignition sequence کی rehearsal کی جاتی ہے، مگر rocket اڑتا نہیں۔",
+          "roman": "Static fire kya hota hai? Yeh launch vehicle systems ka ek test hai, jis mein countdown aur engine ignition sequence ki rehearsal ki jati hai, magar rocket udta nahin.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket engine test fire",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c5b2",
+          "text": "Falcon 9 کا static fire پہلے بھی آسان نہیں رہا۔ مارچ 2010 میں ایک test T-2 پر abort ہوا، کیونکہ high-pressure helium pump میں failure آئی تھی۔",
+          "roman": "Falcon 9 ka static fire pehle bhi aasan nahin raha. March 2010 mein ek test T-2 par abort hua, kyunke high-pressure helium pump mein failure aayi thi.",
+          "visual": {
+            "type": "clip",
+            "query": "countdown clock launch",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c5b3",
+          "text": "اب دسمبر 2010 تھا۔ پہلی کوشش 3 December کو ہوئی، اور تقریباً ایک second کے بعد ہی scrub ہو گئی۔ وجہ تھی ایک Merlin engine میں high pressure reading۔",
+          "roman": "Ab December 2010 tha. Pehli koshish 3 December ko hui, aur taqriban ek second ke baad hi scrub ho gayi. Wajah thi ek Merlin engine mein high pressure reading.",
+          "visual": {
+            "type": "clip",
+            "query": "engine flame smoke",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "SCRUBBED AFTER ONE SECOND"
+        },
+        {
+          "id": "c5b4",
+          "text": "اس reading نے launch computer کو مجبور کر دیا کہ وہ ignition sequence روک دے۔ یعنی فیصلہ کسی انسان کا نہیں، launch computer کا تھا۔",
+          "roman": "Is reading ne launch computer ko majboor kar diya ke woh ignition sequence rok de. Yaani faisla kisi insan ka nahin, launch computer ka tha.",
+          "visual": {
+            "type": "clip",
+            "query": "computer screen warning",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c5b5",
+          "text": "SpaceX نے ہمت نہیں ہاری۔ اگلے دن، 4 December کو، test پھر ہوا۔ پہلی کوشش میں وہی high pressure readings آئیں اور abort خود بخود ہو گیا۔",
+          "roman": "SpaceX ne himmat nahin hari. Agle din, 4 December ko, test phir hua. Pehli koshish mein wohi high pressure readings aayin aur abort khudba khud ho gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "engineers monitoring data",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c5b6",
+          "text": "اسی دن دوسری کوشش ہوئی، اور 4 December 2010 کو SpaceX نے successful static test fire مکمل کر لی۔ ایسا لگتا تھا کہ راستہ صاف ہو گیا ہے۔",
+          "roman": "Isi din doosri koshish hui, aur 4 December 2010 ko SpaceX ne successful static test fire mukammal kar li. Aisa lagta tha ke rasta saaf ho gaya hai.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket engine ignition smoke",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "STATIC FIRE SUCCESS"
+        },
+        {
+          "id": "c5b7",
+          "text": "اس کے بعد SpaceX نے 7 December 2010 کو launch کی planning شروع کی۔ مگر static fire کے بعد engine inspection ہوئی، اور اسی میں ایک بری خبر نکلی۔",
+          "roman": "Is ke baad SpaceX ne 7 December 2010 ko launch ki planning shuru ki. Magar static fire ke baad engine inspection hui, aur isi mein ek buri khabar nikli.",
+          "visual": {
+            "type": "clip",
+            "query": "engineers inspecting rocket",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c5b8",
+          "text": "Engineers کو second stage کے Merlin vacuum nozzle کے niobium extension کے باہری حصے پر 7.6 cm، یعنی 3 inches کی crack ملی۔",
+          "roman": "Engineers ko second stage ke Merlin vacuum nozzle ke niobium extension ke bahri hisse par 7.6 cm, yaani 3 inches ki crack mili.",
+          "visual": {
+            "type": "clip",
+            "query": "metal crack closeup",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "7.6 CM CRACK"
+        },
+        {
+          "id": "c5b9",
+          "text": "یہ crack اس لیے اہم تھی کہ rocket کا second stage ہی payload کو اس کے target orbit تک تیز کر کے پہنچاتا ہے۔",
+          "roman": "Yeh crack is liye ahem thi ke rocket ka second stage hi payload ko us ke target orbit tak tez kar ke pahunchata hai.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket stage separation",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c5b10",
+          "text": "پہلا stage اسے ایک طے شدہ speed اور altitude تک لاتا ہے، پھر second stage کا کام شروع ہوتا ہے۔ اس لیے اس کے nozzle کی ہر خرابی اہم تھی۔",
+          "roman": "Pehla stage use ek tay shuda speed aur altitude tak lata hai, phir second stage ka kaam shuru hota hai. Is liye us ke nozzle ki har kharabi ahem thi.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket ascent blue sky",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c5b11",
+          "text": "سوال یہ تھا کہ اب کیا کیا جائے؟ launch آگے بڑھایا جائے، یا کوئی ایسا حل نکالا جائے جس سے crack ہی ختم ہو جائے؟",
+          "roman": "Sawal yeh tha ke ab kya kiya jaye? Launch aage barhaya jaye, ya koi aisa hal nikala jaye jis se crack hi khatam ho jaye?",
+          "visual": {
+            "type": "clip",
+            "query": "engineers discussing meeting",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c5b12",
+          "text": "SpaceX نے nozzle کا 38 cm، یعنی 15 inches کا غیر ضروری حصہ کاٹنے کا فیصلہ کیا۔ اس سے crack ختم ہو گئی، اور مسئلہ پوری طرح mitigate ہو گیا۔",
+          "roman": "SpaceX ne nozzle ka 38 cm, yaani 15 inches ka ghair zaroori hissa katne ka faisla kiya. Is se crack khatam ho gayi, aur masla poori tarah mitigate ho gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "metal cutting sparks",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "38 CM CUT OFF"
+        },
+        {
+          "id": "c5b13",
+          "text": "ہر فیصلے کی ایک قیمت ہوتی ہے۔ nozzle چھوٹا ہوا تو engine کی performance میں کمی آئی۔ لیکن sources اسے non-critical loss بتاتے ہیں، یعنی launch آگے بڑھ سکتا تھا۔",
+          "roman": "Har faisle ki ek qeemat hoti hai. Nozzle chota hua to engine ki performance mein kami aayi. Lekin sources ise non-critical loss batate hain, yaani launch aage barh sakta tha.",
+          "visual": {
+            "type": "clip",
+            "query": "engineer technician workshop",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c5b14",
+          "text": "یہاں sources میں ایک چھوٹا فرق ہے۔ ایک بیان میں 7.6 cm کی ایک crack ہے، جبکہ دوسرے میں launch سے چند دن پہلے دو cracks کا ذکر ملتا ہے۔",
+          "roman": "Yahan sources mein ek chota farq hai. Ek bayan mein 7.6 cm ki ek crack hai, jabke doosre mein launch se chand din pehle do cracks ka zikr milta hai.",
+          "visual": {
+            "type": "clip",
+            "query": "old documents desk",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c5b15",
+          "text": "اس لیے نتیجہ ایک ہی ہے: nozzle کو کافی حد تک trim کیا گیا، اور اس کے بعد launch اگلے دن کے لیے ممکن ہو گیا۔",
+          "roman": "Is liye nateeja ek hi hai: nozzle ko kafi had tak trim kiya gaya, aur is ke baad launch agle din ke liye mumkin ho gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket on launch pad",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c5b16",
+          "text": "Falcon 9 کی launch sequence میں hold-down feature ہوتا ہے۔ first stage engines start ہونے کے بعد rocket اس وقت تک نہیں چھوڑا جاتا جب تک systems نارمل نہ ہوں۔",
+          "roman": "Falcon 9 ki launch sequence mein hold-down feature hota hai. First stage engines start hone ke baad rocket us waqt tak nahin chhora jata jab tak systems normal na hon.",
+          "visual": {
+            "type": "clip",
+            "query": "control room monitors",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c5b17",
+          "text": "اور اگر کوئی abnormal condition ملے تو automatic safe shut-down اور propellant unloading ہو جاتی ہے۔ یعنی مسئلہ زمین پر پکڑنا ہی مقصد ہوتا ہے۔",
+          "roman": "Aur agar koi abnormal condition mile to automatic safe shut-down aur propellant unloading ho jati hai. Yaani masla zameen par pakarna hi maqsad hota hai.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket fueling vapor",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c5b18",
+          "text": "تو یہ دونوں aborts ناکامی کے بجائے احتیاط کا حصہ بھی کہے جا سکتے ہیں۔ مگر کیا trimmed nozzle والا second stage واقعی کام کرے گا؟",
+          "roman": "To yeh dono aborts nakami ke bajaye ehtiyat ka hissa bhi kahe ja sakte hain. Magar kya trimmed nozzle wala second stage waqai kaam karega?",
+          "visual": {
+            "type": "clip",
+            "query": "rocket engine nozzle closeup",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c5b19",
+          "text": "اس کا جواب 8 December کو ملنا تھا۔ لیکن launch day پر بھی ایک اور countdown abort انتظار کر رہا تھا۔ اگلے حصے میں دیکھتے ہیں۔",
+          "roman": "Is ka jawab 8 December ko milna tha. Lekin launch day par bhi ek aur countdown abort intezar kar raha tha. Agle hisse mein dekhte hain.",
+          "visual": {
+            "type": "clip",
+            "query": "sunrise launch site",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "What is a static fire? It is a test of launch vehicle systems in which the countdown and engine ignition sequence are rehearsed, but the rocket does not fly. Falcon 9's static fire had not been easy before. In March 2010 one test aborted at T-2 because of a failure in a high-pressure helium pump. Now it was December 2010. The first attempt came on 3 December and was scrubbed after about a second. The cause was a high pressure reading in one Merlin engine, which forced the launch computer to stop the ignition sequence. So the decision was made not by a person but by the launch computer.",
+        "SpaceX did not give up. The next day, 4 December, the test was tried again. On the first attempt the same high pressure readings appeared and it aborted automatically. A second attempt was made the same day, and on 4 December 2010 SpaceX completed a successful static test fire. It seemed the road was clear. SpaceX then began planning for a launch on 7 December 2010.",
+        "But an engine inspection after the static fire turned up bad news. Engineers found a 7.6 cm (3 inch) crack on the outer part of the niobium extension of the second stage's Merlin vacuum nozzle. The crack mattered because the second stage is what accelerates the payload to its target orbit. The first stage carries it to a set speed and altitude, and then the second stage takes over. So any flaw in its nozzle was important.",
+        "What should be done? Push the launch back, or find a fix that would remove the crack altogether? SpaceX decided to cut off 38 cm (15 inches) of unneeded nozzle. That removed the crack, and the problem was fully mitigated.",
+        "Every decision has a price. With a shorter nozzle, engine performance dropped. But the sources describe it as a non-critical loss, so the launch could go ahead. There is a small difference between the sources here. One account has a single 7.6 cm crack, while another mentions two cracks a few days before launch. Either way the result is the same: the nozzle was trimmed considerably, and after that a launch the next day became possible.",
+        "Falcon 9's launch sequence has a hold-down feature. After the first stage engines start, the rocket is not released until systems are normal. If any abnormal condition is found, there is an automatic safe shut-down and propellant unloading. The point is to catch problems on the ground. So the two aborts can be seen as part of caution rather than failure.",
+        "But would a second stage with a trimmed nozzle really work? The answer would come on 8 December. Yet another countdown abort was waiting on launch day. We'll look at that in the next part."
+      ]
+    },
+    {
+      "titleEn": "Launch Day: The Window Closes",
+      "titleRoman": "Launch Ka Din: Window Band Hone Wali Hai",
+      "covers": "8 December windows tied to TDRS, first attempt moved to 14:06 UTC, abort at T-02:48 from false Ordnance Interrupter feedback in the FTS, retarget to 15:43, liftoff, stage cutoffs at T+02:56 and T+08:56, Dragon separation at T+09:30, orbit of 288 by 301 km at 34.53°.",
+      "words": 520,
+      "beats": [
+        {
+          "id": "c6b1",
+          "text": "8 December 2010۔ launch کے لیے تین windows تھیں، جو NASA کے tracking and data relay satellite، یعنی TDRS network کی availability پر منحصر تھیں۔",
+          "roman": "8 December 2010. Launch ke liye teen windows thin, jo NASA ke tracking and data relay satellite, yaani TDRS network ki availability par munhasir thin.",
+          "visual": {
+            "type": "clip",
+            "query": "satellite dish antenna",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c6b2",
+          "text": "یہ network spacecraft کو track کرنے اور اس سے communicate کرنے کے لیے استعمال ہوتا تھا۔ اس لیے launch کا وقت اسی کی availability سے جڑا تھا۔",
+          "roman": "Yeh network spacecraft ko track karne aur us se communicate karne ke liye istemal hota tha. Is liye launch ka waqt isi ki availability se jura tha.",
+          "visual": {
+            "type": "clip",
+            "query": "satellite orbiting earth",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c6b3",
+          "text": "یہ windows تھیں: 14:00 سے 14:06، 15:38 سے 15:43، اور 17:16 سے 17:24 UTC۔ تینوں صرف چند منٹ کی تھیں۔",
+          "roman": "Yeh windows thin: 14:00 se 14:06, 15:38 se 15:43, aur 17:16 se 17:24 UTC. Teenon sirf chand minute ki thin.",
+          "visual": {
+            "type": "clip",
+            "query": "clock ticking close",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "THREE SHORT WINDOWS"
+        },
+        {
+          "id": "c6b4",
+          "text": "پہلی کوشش پہلی window کے بیچ میں، 14:03 UTC پر طے تھی۔ پھر اسے window کے آخر میں، 14:06 UTC پر منتقل کر دیا گیا۔",
+          "roman": "Pehli koshish pehli window ke beech mein, 14:03 UTC par tay thi. Phir use window ke aakhir mein, 14:06 UTC par muntaqil kar diya gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "launch control team",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c6b5",
+          "text": "Countdown آگے بڑھا، مگر T-02:48 پر اسے abort کرنا پڑا۔ یعنی liftoff میں صرف 2 منٹ 48 seconds باقی تھے۔",
+          "roman": "Countdown aage barha, magar T-02:48 par use abort karna para. Yaani liftoff mein sirf 2 minute 48 seconds baqi thay.",
+          "visual": {
+            "type": "clip",
+            "query": "countdown timer screen",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "ABORT AT T-02:48"
+        },
+        {
+          "id": "c6b6",
+          "text": "وجہ کیا تھی؟ Flight Termination System، یعنی FTS، کے Ordnance Interrupter ground feedback پر ایک false abort آیا تھا۔ یعنی countdown ایک غلط signal کی وجہ سے رک گیا۔",
+          "roman": "Wajah kya thi? Flight Termination System, yaani FTS, ke Ordnance Interrupter ground feedback par ek false abort aaya tha. Yaani countdown ek ghalat signal ki wajah se ruk gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "control room monitors",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c6b7",
+          "text": "اب پہلی window ختم ہو چکی تھی۔ launch کو دوبارہ 15:43 UTC پر target کیا گیا، یعنی دوسری window کے بالکل آخری منٹ پر۔",
+          "roman": "Ab pehli window khatam ho chuki thi. Launch ko dobara 15:43 UTC par target kiya gaya, yaani doosri window ke bilkul aakhri minute par.",
+          "visual": {
+            "type": "clip",
+            "query": "engineers waiting tense",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c6b8",
+          "text": "اور پھر 15:43 UTC پر Falcon 9 نے اڑان بھری۔ یہ launch کامیاب رہا۔",
+          "roman": "Aur phir 15:43 UTC par Falcon 9 ne udaan bhari. Yeh launch kamyab raha.",
+          "visual": {
+            "type": "card",
+            "title": "8 DECEMBER 2010 · 15:43 UTC",
+            "text": "Falcon 9 and Dragon lift off from Cape Canaveral"
+          },
+          "highlight": "15:43 UTC LIFTOFF",
+          "factFix": "The sources never say Launch Complex 40 was the pad for this flight. They only say SpaceX's Cape Canaveral facilities received the hardware. SLC-40 is listed in general as a Falcon 9 site used since 2010."
+        },
+        {
+          "id": "c6b9",
+          "text": "15:43 UTC وہ وقت تھا جس پر launch کو دوسری window کے آخر میں target کیا گیا تھا۔ اسی وقت Falcon 9 آسمان کی طرف بڑھا۔",
+          "roman": "15:43 UTC woh waqt tha jis par launch ko doosri window ke aakhir mein target kiya gaya tha. Isi waqt Falcon 9 aasman ki taraf barha.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket launch smoke",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "factFix": "The EST conversion (10:43 a.m. in Florida) and the daylight claim are not in the sources. They are added details."
+        },
+        {
+          "id": "c6b10",
+          "text": "یہ وہی launch تھی جسے پہلے 2008 کی دوسری quarter میں ہونا تھا۔ دو سال سے زیادہ کی تاخیر کے بعد آخرکار یہ 8 December 2010 کو ہوئی۔",
+          "roman": "Yeh wohi launch thi jise pehle 2008 ki doosri quarter mein hona tha. Do saal se zyada ki takheer ke baad aakhirkar yeh 8 December 2010 ko hui.",
+          "visual": {
+            "type": "clip",
+            "query": "calendar pages flipping",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c6b11",
+          "text": "یاد رکھیں، اس rocket کا second stage trimmed nozzle کے ساتھ اڑ رہا تھا۔ ہر مرحلہ اپنے planned وقت پر ہونا تھا۔",
+          "roman": "Yaad rakhein, is rocket ka second stage trimmed nozzle ke sath ud raha tha. Har marhala apne planned waqt par hona tha.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket ascent clouds",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c6b12",
+          "text": "T+02:56 پر first stage engines cut off ہوئے، بالکل plan کے مطابق۔ یعنی liftoff کے تقریباً تین منٹ سے پہلے booster نے اپنا کام پورا کر لیا۔",
+          "roman": "T+02:56 par first stage engines cut off hue, bilkul plan ke mutabiq. Yaani liftoff ke taqriban teen minute se pehle booster ne apna kaam poora kar liya.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket stage separation",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "T+02:56 FIRST CUTOFF"
+        },
+        {
+          "id": "c6b13",
+          "text": "اس کے بعد second stage کی باری تھی۔ T+08:56 پر second stage engines بھی cut off ہوئے، اور یہ بھی سب planned کے مطابق ہوا۔",
+          "roman": "Is ke baad second stage ki bari thi. T+08:56 par second stage engines bhi cut off hue, aur yeh bhi sab planned ke mutabiq hua.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket engine space",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c6b14",
+          "text": "یعنی countdown کی رکاوٹ کے بعد ascent میں دونوں stages کے cutoffs planned کے مطابق ہوئے۔ مسئلہ زمین پر آیا تھا، آسمان میں نہیں۔",
+          "roman": "Yaani countdown ki rukawat ke baad ascent mein dono stages ke cutoffs planned ke mutabiq hue. Masla zameen par aaya tha, aasman mein nahin.",
+          "visual": {
+            "type": "clip",
+            "query": "mission control applause",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c6b15",
+          "text": "پھر T+09:30 پر Dragon second stage سے الگ ہو گیا۔ اب capsule اپنے طور پر orbit میں تھا۔ یعنی liftoff کے تقریباً ساڑھے نو منٹ بعد۔",
+          "roman": "Phir T+09:30 par Dragon second stage se alag ho gaya. Ab capsule apne taur par orbit mein tha. Yaani liftoff ke taqriban sarhe nau minute baad.",
+          "visual": {
+            "type": "clip",
+            "query": "spacecraft separation space",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c6b16",
+          "text": "اب سوال orbit کا تھا۔ Dragon کا target تقریباً 300 km کا circular orbit تھا، اور inclination 34.5° رکھنا تھا۔ کیا نشانہ ٹھیک لگا؟",
+          "roman": "Ab sawal orbit ka tha. Dragon ka target taqriban 300 km ka circular orbit tha, aur inclination 34.5° rakhna tha. Kya nishana theek laga?",
+          "visual": {
+            "type": "clip",
+            "query": "earth from orbit",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c6b17",
+          "text": "جواب ہاں تھا۔ Dragon نے near circular orbit حاصل کیا، جس کا perigee 288 km، apogee 301 km، اور inclination 34.53° تھا۔",
+          "roman": "Jawab haan tha. Dragon ne near circular orbit hasil kiya, jis ka perigee 288 km, apogee 301 km, aur inclination 34.53° tha.",
+          "visual": {
+            "type": "clip",
+            "query": "earth orbit planet curve",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "288 BY 301 KM"
+        },
+        {
+          "id": "c6b18",
+          "text": "target 300 km کے مقابلے میں perigee صرف 12 km کم تھا اور apogee صرف 1 km زیادہ، جبکہ inclination کا فرق صرف 0.03° تھا۔",
+          "roman": "Target 300 km ke muqable mein perigee sirf 12 km kam tha aur apogee sirf 1 km zyada, jabke inclination ka farq sirf 0.03° tha.",
+          "visual": {
+            "type": "clip",
+            "query": "data graphs screen",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c6b19",
+          "text": "یہ اعداد targeted marks کے بہت قریب تھے۔ یعنی nozzle trim ہونے، static fire aborts اور countdown abort کے باوجود rocket نے Dragon کو تقریباً ٹھیک جگہ پہنچا دیا۔",
+          "roman": "Yeh adaad targeted marks ke bohat qareeb thay. Yaani nozzle trim hone, static fire aborts aur countdown abort ke bawajood rocket ne Dragon ko taqriban theek jagah pahuncha diya.",
+          "visual": {
+            "type": "clip",
+            "query": "engineers celebrating control room",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c6b20",
+          "text": "دوستو، یہ Falcon 9 کی صرف دوسری flight تھی، اور اسی flight میں پہلی flight کے unplanned roll والے fixes test ہو رہے تھے۔",
+          "roman": "Dosto, yeh Falcon 9 ki sirf doosri flight thi, aur isi flight mein pehli flight ke unplanned roll wale fixes test ho rahe thay.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket launch night",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c6b21",
+          "text": "Source میں ان دونوں Falcon 9 launches کو back-to-back near-perfect کہا گیا ہے۔ اور یہی بات آگے چل کر SpaceX کے فیصلوں پر اثر ڈالنے والی تھی۔",
+          "roman": "Source mein in dono Falcon 9 launches ko back-to-back near-perfect kaha gaya hai. Aur yahi baat aage chal kar SpaceX ke faislon par asar dalne wali thi.",
+          "visual": {
+            "type": "clip",
+            "query": "business meeting handshake",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c6b22",
+          "text": "تو Dragon orbit میں پہنچ چکا تھا۔ مگر اصل امتحان باقی تھا، اور اندر ایک ایسا ballast بھی تھا جسے Musk نے news conference میں ظاہر نہیں کیا۔",
+          "roman": "To Dragon orbit mein pahunch chuka tha. Magar asal imtihan baqi tha, aur andar ek aisa ballast bhi tha jise Musk ne news conference mein zahir nahin kiya.",
+          "visual": {
+            "type": "clip",
+            "query": "press conference microphones",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "It was 8 December 2010. There were three launch windows, depending on the availability of NASA's tracking and data relay satellite network, TDRS. This network was used to track and communicate with spacecraft, so the launch time was tied to it. The windows were 14:00 to 14:06, 15:38 to 15:43, and 17:16 to 17:24 UTC. All three lasted only a few minutes.",
+        "The first attempt was set for 14:03 UTC, in the middle of the first window. It was then moved to the end of the window, 14:06 UTC. The countdown went on but had to be aborted at T-02:48, with just 2 minutes 48 seconds left to liftoff. The reason was a false abort on the ground feedback of the Ordnance Interrupter of the Flight Termination System, or FTS. The countdown had stopped because of a wrong signal. The first window had now passed.",
+        "The launch was retargeted for 15:43 UTC, the very last minute of the second window. And at 15:43 UTC Falcon 9 lifted off. The launch was successful. This had originally been planned for the second quarter of 2008, and after a delay of more than two years it finally happened on 8 December 2010. The rocket's second stage was flying with a trimmed nozzle.",
+        "Each stage had to happen on time. At T+02:56 the first stage engines cut off, exactly as planned. At T+08:56 the second stage engines also cut off, again as planned. After the countdown hold, both stage cutoffs during ascent went as planned. The trouble had been on the ground, not in the sky. Then at T+09:30 Dragon separated from the second stage. The capsule was now in orbit on its own, about nine and a half minutes after liftoff.",
+        "Now the question was the orbit. Dragon's target was a circular orbit of about 300 km at an inclination of 34.5°. Was the aim good? Yes. Dragon reached a near-circular orbit with a perigee of 288 km, an apogee of 301 km and an inclination of 34.53°. Against the 300 km target, the perigee was just 12 km low and the apogee only 1 km high, while the inclination differed by only 0.03°. The numbers were very close to the targeted marks. Despite the trimmed nozzle, the static fire aborts and the countdown abort, the rocket put Dragon almost exactly in the right place.",
+        "Friends, this was only the second flight of Falcon 9, and it was testing the fixes for the unplanned roll on the first flight. The source calls the two Falcon 9 launches back-to-back near-perfect, and that would go on to influence SpaceX's decisions. So Dragon had reached orbit. But the real test remained, and inside was a ballast that Musk did not reveal at the news conference."
+      ]
+    },
+    {
+      "titleEn": "Two Orbits and a Secret Cargo",
+      "titleRoman": "Do Orbits Aur Khufiya Cargo",
+      "covers": "Contact at 16:15 UTC via TDRS, thermal and attitude tests, second stage relight and altitude of 11,000 km despite the trimmed nozzle, eight cubesats including SMDC-ONE and NRO QbX, the Le Brouère cheese ballast and Musk's choice to keep it quiet.",
+      "words": 560,
+      "beats": [
+        {
+          "id": "c7b1",
+          "text": "Dragon کے orbit میں پہنچنے کے بعد سب کی نظریں ایک ہی چیز پر تھیں۔ کیا capsule سے رابطہ قائم ہو گا، اور کیا وہ ٹھیک کام کرے گی؟",
+          "roman": "Dragon ke orbit mein pahunchne ke baad sab ki nazrein aik hi cheez par thin. Kya capsule se rabta qaim ho ga, aur kya woh theek kaam kare gi?",
+          "visual": {
+            "type": "clip",
+            "query": "earth orbit space view",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c7b2",
+          "text": "اس کے لیے NASA کا tracking اور data relay satellite network، یعنی TDRS، استعمال ہو رہا تھا۔ launch windows بھی اسی کی availability کے مطابق تھیں۔",
+          "roman": "Is ke liye NASA ka tracking aur data relay satellite network, yaani TDRS, istemal ho raha tha. Launch windows bhi isi ki availability ke mutabiq thin.",
+          "visual": {
+            "type": "clip",
+            "query": "satellite dish antenna",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "TDRS NETWORK"
+        },
+        {
+          "id": "c7b3",
+          "text": "16:15 UTC پر SpaceX نے اعلان کیا کہ TDRS system کے ذریعے Dragon module سے contact ہو گیا ہے۔ یوں capsule سے رابطہ قائم ہو چکا تھا۔",
+          "roman": "16:15 UTC par SpaceX ne elan kiya ke TDRS system ke zariye Dragon module se contact ho gaya hai. Yun capsule se rabta qaim ho chuka tha.",
+          "visual": {
+            "type": "clip",
+            "query": "control room monitors",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "factFix": "The sources do not call this the 'first confirmation' of contact. They say only that SpaceX announced contact at 16:15 UTC via TDRS."
+        },
+        {
+          "id": "c7b4",
+          "text": "orbit میں automated tests کی پوری battery چل رہی تھی۔ ان میں thermal control اور attitude control شامل تھے، تاکہ TDRS کے ساتھ data link بغیر رکاوٹ کے قائم رہے۔",
+          "roman": "Orbit mein automated tests ki poori battery chal rahi thi. In mein thermal control aur attitude control shamil thay, taake TDRS ke sath data link baghair rukawat ke qaim rahe.",
+          "visual": {
+            "type": "clip",
+            "query": "engineers computer screens",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c7b5",
+          "text": "Thermal control کا مطلب ہے درجہ حرارت قابو میں رکھنا۔ Attitude control کا مطلب ہے capsule کی سمت درست رکھنا۔ دونوں کام خود بخود ہو رہے تھے۔",
+          "roman": "Thermal control ka matlab hai darja hararat qabu mein rakhna. Attitude control ka matlab hai capsule ki simt durust rakhna. Dono kaam khud ba khud ho rahe thay.",
+          "visual": {
+            "type": "clip",
+            "query": "spacecraft rotating orbit",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c7b6",
+          "text": "اب ایک دوسری کہانی دیکھیے۔ Dragon کے الگ ہونے کے بعد Falcon 9 کا second stage بھی خاموش نہیں بیٹھا۔",
+          "roman": "Ab aik dosri kahani dekhiye. Dragon ke alag hone ke baad Falcon 9 ka second stage bhi khamosh nahi baitha.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket stage separation",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c7b7",
+          "text": "orbit میں separation کے بعد اس کا engine دوبارہ ignite کیا گیا۔ یہ SpaceX کا ایک secondary mission objective تھا، یعنی launch capability کا دائرہ بڑھانا۔",
+          "roman": "Orbit mein separation ke baad us ka engine dobara ignite kiya gaya. Yeh SpaceX ka aik secondary mission objective tha, yaani launch capability ka daira barhana.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket engine firing",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "SECOND STAGE RELIGHT"
+        },
+        {
+          "id": "c7b8",
+          "text": "اس تجربے میں in-space engine reignition کو test کیا گیا، اور یہ بھی دیکھا گیا کہ vehicle low Earth orbit سے آگے جانے کی صلاحیت رکھتا ہے یا نہیں۔",
+          "roman": "Is tajurbe mein in-space engine reignition ko test kiya gaya, aur yeh bhi dekha gaya ke vehicle low Earth orbit se aage jane ki salahiyat rakhta hai ya nahi.",
+          "visual": {
+            "type": "clip",
+            "query": "deep space stars",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c7b9",
+          "text": "مگر مسئلہ یہ تھا کہ Merlin Vacuum engine کا nozzle launch سے چند دن پہلے کافی کاٹا جا چکا تھا۔ Source کے مطابق وجہ دو cracks تھیں۔",
+          "roman": "Magar masla yeh tha ke Merlin Vacuum engine ka nozzle launch se chand din pehle kafi kata ja chuka tha. Source ke mutabiq wajah do cracks thin.",
+          "visual": {
+            "type": "clip",
+            "query": "metal welding sparks",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c7b10",
+          "text": "پچھلے حصے میں 7.6 سینٹی میٹر کی ایک crack کا ذکر تھا۔ Source کا ایک حصہ ایک crack بتاتا ہے، دوسرا دو۔ یعنی تفصیل میں فرق ہے۔",
+          "roman": "Pichle hisse mein 7.6 centimeter ki aik crack ka zikr tha. Source ka aik hissa aik crack batata hai, dosra do. Yaani tafseel mein farq hai.",
+          "visual": {
+            "type": "clip",
+            "query": "engineer inspecting engine",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c7b11",
+          "text": "اس کے باوجود نتیجہ حیران کن تھا۔ trimmed nozzle والا second stage 11,000 کلومیٹر، یعنی تقریباً 6,800 miles کی altitude تک پہنچ گیا۔",
+          "roman": "Is ke bawajood nateeja hairan kun tha. Trimmed nozzle wala second stage 11,000 kilometer, yaani taqriban 6,800 miles ki altitude tak pahunch gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "earth curvature from space",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "11,000 KM ALTITUDE"
+        },
+        {
+          "id": "c7b12",
+          "text": "ذرا سوچیں۔ ایک حصہ کٹا ہوا تھا، engine کی performance میں non-critical کمی تھی، پھر بھی rocket Dragon کے orbit سے بہت اوپر گیا۔",
+          "roman": "Zara sochein. Aik hissa kata hua tha, engine ki performance mein non-critical kami thi, phir bhi rocket Dragon ke orbit se bohat upar gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket ascending clouds",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c7b13",
+          "text": "اب آتے ہیں چھوٹے مسافروں پر۔ Falcon 9 اکیلا Dragon نہیں لایا تھا۔ اس کے ساتھ کل آٹھ cubesats بھی orbit میں بھیجے گئے۔",
+          "roman": "Ab aate hain chote musafiron par. Falcon 9 akela Dragon nahi laya tha. Is ke sath kul aath cubesats bhi orbit mein bheje gaye.",
+          "visual": {
+            "type": "clip",
+            "query": "small satellite deployment",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "8 CUBESATS"
+        },
+        {
+          "id": "c7b14",
+          "text": "ان میں پہلا U.S. Army nanosatellite تھا، جس کا نام SMDC-ONE ہے۔ پورا نام Space and Missile Defense Command Operational Nanosatellite Effect ہے، اور مشن 30 دن کا تھا۔",
+          "roman": "In mein pehla U.S. Army nanosatellite tha, jis ka naam SMDC-ONE hai. Poora naam Space and Missile Defense Command Operational Nanosatellite Effect hai, aur mission 30 din ka tha.",
+          "visual": {
+            "type": "clip",
+            "query": "satellite assembly clean room",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c7b15",
+          "text": "دو 3U buses تھے، جنہیں QbX یعنی CubeSat Experiment کہا گیا۔ انہیں U.S. National Reconnaissance Office نے فراہم کیا، اور وہ بھی صرف 30 دن orbit میں رہنے والے تھے۔",
+          "roman": "Do 3U buses thay, jinhein QbX yaani CubeSat Experiment kaha gaya. Inhein U.S. National Reconnaissance Office ne faraham kiya, aur woh bhi sirf 30 din orbit mein rehne wale thay.",
+          "visual": {
+            "type": "clip",
+            "query": "small satellite earth orbit",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c7b16",
+          "text": "اب سب سے دلچسپ حصہ۔ Dragon کے اندر کچھ weight ballasts رکھے گئے تھے، اور ان میں سے ایک دھاتی barrel تھا۔",
+          "roman": "Ab sab se dilchasp hissa. Dragon ke andar kuch weight ballasts rakhe gaye thay, aur in mein se aik dhaati barrel tha.",
+          "visual": {
+            "type": "clip",
+            "query": "metal barrel closeup",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c7b17",
+          "text": "اس barrel کے اندر فرانس کی Le Brouère cheese کا ایک پورا wheel تھا۔ یہ cheese Vosges علاقے کے Bulgnéville میں بنتی ہے۔",
+          "roman": "Is barrel ke andar France ki Le Brouère cheese ka aik poora wheel tha. Yeh cheese Vosges ilaqe ke Bulgnéville mein banti hai.",
+          "visual": {
+            "type": "clip",
+            "query": "cheese wheel cellar",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "A WHEEL OF CHEESE"
+        },
+        {
+          "id": "c7b18",
+          "text": "اسے مذاق کے طور پر پیک کیا گیا تھا۔ یہ Monty Python's Flying Circus کے مشہور Cheese Shop sketch کی طرف اشارہ تھا۔",
+          "roman": "Ise mazaq ke taur par pack kiya gaya tha. Yeh Monty Python's Flying Circus ke mashhoor Cheese Shop sketch ki taraf ishara tha.",
+          "visual": {
+            "type": "clip",
+            "query": "cheese shop counter",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c7b19",
+          "text": "barrel کے ڈھکن پر 1984 کی spoof فلم Top Secret! کے poster کی تصویر بھی چپکائی گئی تھی۔ یعنی یہ مذاق تفصیل کے ساتھ کیا گیا تھا۔",
+          "roman": "Barrel ke dhakkan par 1984 ki spoof film Top Secret! ke poster ki tasveer bhi chipkai gayi thi. Yaani yeh mazaq tafseel ke sath kiya gaya tha.",
+          "visual": {
+            "type": "clip",
+            "query": "vintage movie poster",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c7b20",
+          "text": "مگر splashdown کے بعد news conference میں Elon Musk نے اس cargo کی identity نہیں بتائی۔ سوال یہ ہے کہ انہوں نے ایسا کیوں کیا؟",
+          "roman": "Magar splashdown ke baad news conference mein Elon Musk ne is cargo ki identity nahi batayi. Sawal yeh hai ke unhon ne aisa kyun kiya?",
+          "visual": {
+            "type": "clip",
+            "query": "press conference microphones",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c7b21",
+          "text": "Source کے مطابق انہیں ڈر تھا کہ یہ joke کمپنی کی اصل کامیابی پر چھا جائے گا۔ یعنی توجہ capsule کے بجائے cheese پر چلی جاتی۔",
+          "roman": "Source ke mutabiq unhein dar tha ke yeh joke company ki asal kamyabi par chha jaye ga. Yaani tawajjo capsule ke bajaye cheese par chali jati.",
+          "visual": {
+            "type": "clip",
+            "query": "journalists taking notes",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c7b22",
+          "text": "اور سچ یہ ہے کہ کامیابی واقعی بڑی تھی۔ یہ پہلی بار تھا کہ SpaceX کا Dragon capsule orbit میں گیا، اور اسے واپس بھی آنا تھا۔",
+          "roman": "Aur sach yeh hai ke kamyabi waqai bari thi. Yeh pehli baar tha ke SpaceX ka Dragon capsule orbit mein gaya, aur use wapas bhi aana tha.",
+          "visual": {
+            "type": "clip",
+            "query": "spacecraft orbiting earth",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c7b23",
+          "text": "منصوبہ صرف دو orbits کا تھا۔ ان دو چکروں کے بعد capsule کو خود بخود نہیں، بلکہ manual command کے ذریعے deorbit burn شروع کرنا تھا۔",
+          "roman": "Mansooba sirf do orbits ka tha. In do chakkron ke baad capsule ko khud ba khud nahi, balke manual command ke zariye deorbit burn shuru karna tha.",
+          "visual": {
+            "type": "clip",
+            "query": "operator pressing button",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "TWO PLANNED ORBITS"
+        },
+        {
+          "id": "c7b24",
+          "text": "تو cheese اور cubesats کے بعد اب اصل لمحہ آ چکا تھا۔ کیا Dragon زمین پر لوٹ سکے گا؟",
+          "roman": "To cheese aur cubesats ke baad ab asal lamha aa chuka tha. Kya Dragon zameen par laut sake ga?",
+          "visual": {
+            "type": "clip",
+            "query": "clock countdown timer",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "After Dragon reached orbit, all eyes were on one thing: would contact with the capsule be made, and would it work properly? NASA's tracking and data relay satellite network, TDRS, was used for this, and the launch windows had been set by its availability. At 16:15 UTC SpaceX announced that contact with the Dragon module had been made through the TDRS system. In orbit a whole battery of automated tests was running, including thermal control and attitude control, so that the data link with TDRS stayed unbroken. Thermal control means keeping temperature in check, and attitude control means keeping the capsule pointed correctly. Both were happening automatically.",
+        "Now look at another story. After Dragon separated, the Falcon 9 second stage did not sit idle. After separation in orbit its engine was lit again. This was a secondary SpaceX mission objective, to expand launch capability. The experiment tested in-space engine reignition and also checked whether the vehicle could go beyond low Earth orbit. The problem was that the Merlin Vacuum engine's nozzle had been cut down quite a lot a few days before launch. According to the source the reason was two cracks, though earlier we mentioned a single 7.6 centimeter crack. One part of the source says one crack and another says two, so the details differ.",
+        "Even so, the result was surprising. The second stage with the trimmed nozzle reached an altitude of 11,000 kilometers, about 6,800 miles. Think about it: part of the nozzle was cut off, engine performance had a non-critical loss, and still the rocket went far above Dragon's orbit.",
+        "Now to the small passengers. Falcon 9 did not carry Dragon alone. Eight CubeSats in total were sent into orbit with it. The first was a U.S. Army nanosatellite called SMDC-ONE, short for Space and Missile Defense Command Operational Nanosatellite Effect, on a 30-day mission. There were two 3U buses called QbX, for CubeSat Experiment. They were provided by the U.S. National Reconnaissance Office and were also to stay in orbit for only 30 days.",
+        "Now the most interesting part. Some weight ballasts had been placed inside Dragon, and one of them was a metal barrel. Inside that barrel was a whole wheel of French Le Brouère cheese, made in Bulgnéville in the Vosges region. It was packed as a joke, a nod to the famous Cheese Shop sketch from Monty Python's Flying Circus. A picture of the poster for the 1984 spoof film Top Secret! was also stuck on the lid of the barrel. So the joke was made with real attention to detail.",
+        "But at the news conference after splashdown, Elon Musk did not say what this cargo was. Why not? According to the source, he feared the joke would overshadow the company's real achievement. Attention would have gone to the cheese rather than the capsule. And the truth is that the achievement was indeed big. It was the first time a SpaceX Dragon capsule had gone into orbit, and it had to come back too.",
+        "The plan was for only two orbits. After these two circuits, the capsule was to begin its deorbit burn not on its own but by a manual command. So after the cheese and the CubeSats, the real moment had come. Would Dragon be able to return to Earth?"
+      ]
+    },
+    {
+      "titleEn": "The Burn, the Fall, the Splash",
+      "titleRoman": "Burn, Girna Aur Splashdown",
+      "covers": "Manual deorbit command, reentry, splashdown at 19:02 UTC, all objectives completed, total flight time 3 hours 19 minutes 52 seconds, recovery within the 60 by 20 km zone.",
+      "words": 330,
+      "beats": [
+        {
+          "id": "c8b1",
+          "text": "دو planned orbits مکمل ہوئیں۔ اب Dragon کو manually command دی گئی کہ وہ deorbit burn شروع کرے۔ یہی وہ لمحہ تھا جب واپسی کا سفر شروع ہوا۔",
+          "roman": "Do planned orbits mukammal huin. Ab Dragon ko manually command di gayi ke woh deorbit burn shuru kare. Yehi woh lamha tha jab wapsi ka safar shuru hua.",
+          "visual": {
+            "type": "clip",
+            "query": "spacecraft thrusters firing",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c8b2",
+          "text": "burn کا مقصد capsule کی رفتار کم کرنا تھا تاکہ وہ زمین کی فضا میں داخل ہو سکے۔ یہی reentry تھی، اور یہی primary objectives میں شامل تھی۔",
+          "roman": "Burn ka maqsad capsule ki raftar kam karna tha taake woh zameen ki fiza mein dakhil ho sake. Yehi reentry thi, aur yehi primary objectives mein shamil thi.",
+          "visual": {
+            "type": "clip",
+            "query": "atmosphere reentry fire",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c8b3",
+          "text": "یاد کریں کہ FAA نے reentry license 22 نومبر کو دیا تھا، اور یہ کسی private کمپنی کو ملنے والا پہلا ایسا license تھا۔ اب اس کا عملی امتحان تھا۔",
+          "roman": "Yaad karein ke FAA ne reentry license 22 November ko diya tha, aur yeh kisi private company ko milne wala pehla aisa license tha. Ab is ka amali imtehan tha.",
+          "visual": {
+            "type": "clip",
+            "query": "official documents stamp",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c8b4",
+          "text": "یہاں ایک بات یاد رکھنے کی ہے۔ واپسی کے آخری مرحلے میں تینوں parachutes کا کھلنا بہت اہم تھا۔",
+          "roman": "Yahan aik baat yaad rakhne ki hai. Wapsi ke aakhri marhale mein teenon parachutes ka khulna bohat aham tha.",
+          "visual": {
+            "type": "clip",
+            "query": "parachute descending sky",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "factFix": "The sources never mention a heat shield. Only the three parachutes deploying successfully is supported."
+        },
+        {
+          "id": "c8b5",
+          "text": "پھر parachutes کی باری آئی۔ capsule کے تینوں parachutes کامیابی سے کھل گئے، اور Dragon آہستہ آہستہ سمندر کی طرف اترنے لگا۔",
+          "roman": "Phir parachutes ki baari aayi. Capsule ke teenon parachutes kamyabi se khul gaye, aur Dragon aahista aahista samandar ki taraf utarne laga.",
+          "visual": {
+            "type": "clip",
+            "query": "three parachutes descent",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "ALL 3 PARACHUTES OPENED"
+        },
+        {
+          "id": "c8b6",
+          "text": "19:02 UTC پر Dragon نے Pacific Ocean میں splashdown کیا۔ یہ جگہ Baja California سے تقریباً 800 کلومیٹر، یعنی 500 miles مغرب میں تھی۔",
+          "roman": "19:02 UTC par Dragon ne Pacific Ocean mein splashdown kiya. Yeh jagah Baja California se taqriban 800 kilometer, yaani 500 miles maghrib mein thi.",
+          "visual": {
+            "type": "map",
+            "place": "Pacific Ocean west of Baja California",
+            "lat": 28,
+            "lon": -120,
+            "zoom": "region",
+            "label": "Splashdown zone"
+          }
+        },
+        {
+          "id": "c8b7",
+          "text": "SpaceX نے بتایا کہ تمام test objectives مکمل ہو گئے۔ یعنی orbital maneuvering بھی، اور reentry بھی، جو اس flight کے بنیادی مقاصد تھے۔",
+          "roman": "SpaceX ne bataya ke tamam test objectives mukammal ho gaye. Yaani orbital maneuvering bhi, aur reentry bhi, jo is flight ke bunyadi maqasid thay.",
+          "visual": {
+            "type": "clip",
+            "query": "engineers celebrating success",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c8b8",
+          "text": "اب recovery کا مرحلہ تھا۔ Splashdown کے صرف 20 منٹ کے اندر recovery craft capsule تک پہنچ چکا تھا۔",
+          "roman": "Ab recovery ka marhala tha. Splashdown ke sirf 20 minute ke andar recovery craft capsule tak pahunch chuka tha.",
+          "visual": {
+            "type": "clip",
+            "query": "recovery boat ocean",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "RECOVERY IN 20 MINUTES"
+        },
+        {
+          "id": "c8b9",
+          "text": "اور landing کتنی درست تھی؟ Dragon اپنے target سے صرف 800 میٹر، یعنی 2,600 feet کے فاصلے پر اترا۔",
+          "roman": "Aur landing kitni durust thi? Dragon apne target se sirf 800 meter, yaani 2,600 feet ke faasle par utra.",
+          "visual": {
+            "type": "clip",
+            "query": "calm blue ocean waves",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c8b10",
+          "text": "یہ فاصلہ 60 by 20 کلومیٹر کے recovery zone کے اندر تھا، بلکہ اس سے کہیں بہتر۔ ایک نئی کمپنی کے لیے یہ precision غیر معمولی تھی۔",
+          "roman": "Yeh faasla 60 by 20 kilometer ke recovery zone ke andar tha, balke is se kahin behtar. Aik nayi company ke liye yeh precision ghair mamooli thi.",
+          "visual": {
+            "type": "clip",
+            "query": "ship sailing open sea",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c8b11",
+          "text": "launch سے splashdown تک پوری demonstration flight 3 گھنٹے، 19 منٹ اور 52 سیکنڈ چلی۔ اتنے مختصر وقت میں launch، orbit اور واپسی سب مکمل ہو گئے۔",
+          "roman": "Launch se splashdown tak poori demonstration flight 3 ghantay, 19 minute aur 52 second chali. Itne mukhtasar waqt mein launch, orbit aur wapsi sab mukammal ho gaye.",
+          "visual": {
+            "type": "card",
+            "title": "3H 19M 52S",
+            "text": "Launch to splashdown, 8 December 2010"
+          }
+        },
+        {
+          "id": "c8b12",
+          "text": "کیلنڈر پر یہ 8 December 2010 تھا۔ یہ Dragon capsule کی پہلی orbital spaceflight تھی، اور وہ کامیابی سے Pacific Ocean میں اتری۔",
+          "roman": "Calendar par yeh 8 December 2010 tha. Yeh Dragon capsule ki pehli orbital spaceflight thi, aur woh kamyabi se Pacific Ocean mein utri.",
+          "visual": {
+            "type": "clip",
+            "query": "capsule on barge ocean",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "factFix": "The 'photo caption' claim that Dragon was the first commercial spacecraft to return successfully from orbit does not appear in any source. The sources say only that this was Dragon's first orbital flight and that the mission was completed on 8 December 2010."
+        },
+        {
+          "id": "c8b13",
+          "text": "تو بڑے سوال کا جواب مل گیا۔ جس کمپنی کی Falcon 9 کی یہ صرف دوسری flight تھی، اس نے capsule کو orbit میں بھیجا اور واپس بلا لیا۔",
+          "roman": "To bare sawal ka jawab mil gaya. Jis company ki Falcon 9 ki yeh sirf doosri flight thi, us ne capsule ko orbit mein bheja aur wapas bula liya.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket launch smoke",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c8b14",
+          "text": "مگر کہانی یہاں ختم نہیں ہوئی۔ اس کامیابی نے SpaceX کو اپنا plan آگے بڑھانے کا موقع دیا، اور اگلا قدم بڑا تھا۔",
+          "roman": "Magar kahani yahan khatam nahi hui. Is kamyabi ne SpaceX ko apna plan aage barhane ka mauqa diya, aur agla qadam bara tha.",
+          "visual": {
+            "type": "clip",
+            "query": "sunrise over horizon",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "The two planned orbits were completed. Dragon was now given a manual command to begin its deorbit burn. This was the moment the journey home began. The purpose of the burn was to slow the capsule so that it could enter Earth's atmosphere. That was reentry, and it was among the primary objectives. Recall that the FAA gave the reentry license on 22 November, the first such license for a private company. Now it was being put to the practical test.",
+        "One thing to remember is that in the final phase of the return, the opening of all three parachutes was very important. Then came the parachutes' turn. All three of the capsule's parachutes opened successfully, and Dragon slowly descended toward the sea. At 19:02 UTC Dragon splashed down in the Pacific Ocean, about 800 kilometers, or 500 miles, west of Baja California. SpaceX said all test objectives had been completed. That meant both the orbital maneuvering and the reentry, the flight's basic goals, were done.",
+        "Now came recovery. Within just 20 minutes of splashdown, the recovery craft had reached the capsule. And how accurate was the landing? Dragon landed only 800 meters, or 2,600 feet, from its target. That was inside the 60 by 20 kilometer recovery zone, and far better than that. For a new company, this precision was extraordinary.",
+        "The whole demonstration flight, from launch to splashdown, took 3 hours, 19 minutes and 52 seconds. In that short time the launch, the orbit and the return were all completed. On the calendar it was 8 December 2010. It was the first orbital spaceflight of the Dragon capsule, and it landed successfully in the Pacific Ocean.",
+        "So the big question has an answer. The company whose Falcon 9 was on only its second flight sent the capsule to orbit and brought it back. But the story did not end there. This success gave SpaceX the chance to push its plan forward, and the next step was a big one."
+      ]
+    },
+    {
+      "titleEn": "What Changed: From One Capsule to Space Station Cargo",
+      "titleRoman": "Kya Badla: Ek Capsule Se Space Station Tak",
+      "covers": "SpaceX asked NASA to combine remaining demos, COTS Demo 2 in May 2012 with Pettit grappling Dragon on 25 May and entering on 26 May, CRS-1 in October 2012 under the $1.6 billion contract, COTS concluding in 2013, lessons on fixed-price contracts, open questions, request to like and subscribe.",
+      "words": 300,
+      "beats": [
+        {
+          "id": "c9b1",
+          "text": "Demo Flight 1 کی کامیابی کے بعد SpaceX کے پاس ایک جرات مندانہ تجویز تھی۔ Source کے مطابق دو back-to-back near-perfect Falcon 9 launches ہو چکی تھیں۔",
+          "roman": "Demo Flight 1 ki kamyabi ke baad SpaceX ke paas aik jurrat mandana tajweez thi. Source ke mutabiq do back-to-back near-perfect Falcon 9 launches ho chuki thin.",
+          "visual": {
+            "type": "clip",
+            "query": "engineers planning meeting",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c9b2",
+          "text": "ان کامیابیوں اور پہلے Dragon کے satisfactory tests کے بعد SpaceX نے NASA سے کہا کہ باقی دو COTS missions کے objectives کو ملا دیا جائے۔",
+          "roman": "In kamyabiyon aur pehle Dragon ke satisfactory tests ke baad SpaceX ne NASA se kaha ke baqi do COTS missions ke objectives ko mila diya jaye.",
+          "visual": {
+            "type": "clip",
+            "query": "business handshake office",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c9b3",
+          "text": "ساتھ یہ بھی مانگا گیا کہ اگلی flight میں ہی Dragon کو International Space Station سے berth کرنے کی اجازت ملے۔ یعنی دو قدم ایک ساتھ۔",
+          "roman": "Sath yeh bhi manga gaya ke agli flight mein hi Dragon ko International Space Station se berth karne ki ijazat mile. Yaani do qadam aik sath.",
+          "visual": {
+            "type": "clip",
+            "query": "space station orbit earth",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c9b4",
+          "text": "یہ combined mission مئی 2012 میں مکمل ہوئی۔ 25 مئی کو NASA astronaut Don Pettit نے Canadarm2 چلا کر Dragon کو grapple کیا اور Harmony module سے berth کر دیا۔",
+          "roman": "Yeh combined mission May 2012 mein mukammal hui. 25 May ko NASA astronaut Don Pettit ne Canadarm2 chala kar Dragon ko grapple kiya aur Harmony module se berth kar diya.",
+          "visual": {
+            "type": "clip",
+            "query": "robotic arm space station",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "25 MAY 2012"
+        },
+        {
+          "id": "c9b5",
+          "text": "یہ پہلا موقع تھا کہ کسی private spacecraft نے ISS سے rendezvous کیا۔ Pettit کے الفاظ تھے: Houston, Station, we've got us a dragon by the tail.",
+          "roman": "Yeh pehla mauqa tha ke kisi private spacecraft ne ISS se rendezvous kiya. Pettit ke alfaz thay: Houston, Station, we've got us a dragon by the tail.",
+          "visual": {
+            "type": "clip",
+            "query": "astronaut floating spacecraft",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c9b6",
+          "text": "اگلے دن، 26 مئی کو، Pettit اس uncrewed ship کے اندر داخل ہوئے۔ وہ کسی commercially-built اور operated spacecraft میں orbit کے اندر جانے والے پہلے astronaut بنے۔",
+          "roman": "Agle din, 26 May ko, Pettit us uncrewed ship ke andar dakhil huay. Woh kisi commercially-built aur operated spacecraft mein orbit ke andar jane wale pehle astronaut bane.",
+          "visual": {
+            "type": "clip",
+            "query": "astronaut inside space module",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c9b7",
+          "text": "پھر 8 October 2012 کو CRS-1 launch ہوئی، جو پہلا operational ISS cargo mission تھا۔ یہ NASA کے 1.6 billion dollar والے contract کے تحت تھا۔",
+          "roman": "Phir 8 October 2012 ko CRS-1 launch hui, jo pehla operational ISS cargo mission tha. Yeh NASA ke 1.6 billion dollar wale contract ke tahat tha.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket night launch",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          },
+          "highlight": "$1.6 BILLION CONTRACT"
+        },
+        {
+          "id": "c9b8",
+          "text": "COTS program نومبر 2013 میں کامیابی سے مکمل ہوا، جب SpaceX اور Orbital Sciences دونوں نے اپنے نئے rockets اور spacecraft بنا کر launch کر لیے۔",
+          "roman": "COTS program November 2013 mein kamyabi se mukammal hua, jab SpaceX aur Orbital Sciences dono ne apne naye rockets aur spacecraft bana kar launch kar liye.",
+          "visual": {
+            "type": "clip",
+            "query": "rocket factory assembly",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c9b9",
+          "text": "NASA کی final report کے مطابق 800 million dollar کی COTS investment سے دو نئے medium-class launch vehicles اور دو automated cargo spacecraft ملے۔",
+          "roman": "NASA ki final report ke mutabiq 800 million dollar ki COTS investment se do naye medium-class launch vehicles aur do automated cargo spacecraft mile.",
+          "visual": {
+            "type": "clip",
+            "query": "financial charts report",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c9b10",
+          "text": "موازنے کے لیے، traditional cost-plus طریقے سے بننے والے Orion spacecraft کا contract 12 billion dollar کا تھا۔ اس کے بعد NASA fixed-price contracts کی طرف گیا۔",
+          "roman": "Muazne ke liye, traditional cost-plus tareeqe se banne wale Orion spacecraft ka contract 12 billion dollar ka tha. Is ke baad NASA fixed-price contracts ki taraf gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "signing contract pen",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c9b11",
+          "text": "مگر سوال باقی ہیں۔ fixed-price نظام سے NASA کے اخراجات کافی کم ہوئے، لیکن SpaceX کے علاوہ دوسری کمپنیوں کو مشکل پیش آئی؛ کچھ نے bid ہی نہیں کی۔",
+          "roman": "Magar sawal baqi hain. Fixed-price nizam se NASA ke akhrajat kafi kam huay, lekin SpaceX ke ilawa doosri companies ko mushkil pesh aayi; kuch ne bid hi nahi ki.",
+          "visual": {
+            "type": "clip",
+            "query": "empty boardroom table",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        },
+        {
+          "id": "c9b12",
+          "text": "کیا یہ ماڈل ہر کمپنی کے لیے چل سکتا ہے؟ comments میں بتائیں، video پسند آئی ہو تو like کریں، اور channel کو subscribe ضرور کریں۔",
+          "roman": "Kya yeh model har company ke liye chal sakta hai? Comments mein batayein, video pasand aayi ho to like karein, aur channel ko subscribe zaroor karein.",
+          "visual": {
+            "type": "clip",
+            "query": "earth from space sunrise",
+            "prompt": "Elon Musk: man in his late 30s, short dark hair, dark suit, press conference in December 2010. Dragon capsule: gumdrop-shaped white spacecraft with heat shield, three parachutes. Falcon 9: slim white two-stage rocket on Cape Canaveral pad SLC-40. Mission control engineers: young men and women in SpaceX polo shirts, Hawthorne, California, 2010. Pacific Ocean recovery zone: calm blue water west of Baja California with a recovery craft."
+          }
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "After Demo Flight 1's success, SpaceX had a bold proposal. According to the source, two back-to-back near-perfect Falcon 9 launches had taken place. After these successes and the satisfactory tests of the first Dragon, SpaceX asked NASA to merge the objectives of the remaining two COTS missions. It also asked that on the very next flight Dragon be permitted to berth with the International Space Station. Two steps at once.",
+        "This combined mission was completed in May 2012. On 25 May NASA astronaut Don Pettit operated Canadarm2 to grapple Dragon and berth it to the Harmony module. It was the first time a private spacecraft had rendezvoused with the ISS. Pettit's words were: \"Houston, Station, we've got us a dragon by the tail.\" The next day, 26 May, Pettit entered the uncrewed ship. He became the first astronaut to enter a commercially built and operated spacecraft in orbit.",
+        "Then on 8 October 2012 CRS-1 launched, the first operational ISS cargo mission. It was under NASA's $1.6 billion contract. The COTS program ended successfully in November 2013, when both SpaceX and Orbital Sciences had built and launched their new rockets and spacecraft. According to NASA's final report, the $800 million COTS investment produced two new medium-class launch vehicles and two automated cargo spacecraft. For comparison, the contract for the Orion spacecraft, built under the traditional cost-plus approach, was $12 billion. After this NASA moved to fixed-price contracts.",
+        "But questions remain. The fixed-price system cut NASA's expenses considerably, but companies other than SpaceX ran into difficulty, and some did not bid at all. Can this model work for every company? Tell us in the comments, and if you liked the video, like it and subscribe to the channel."
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "id": "s1",
+      "chapter": 4,
+      "titleEn": "The Crack That Almost Stopped Falcon 9's Dragon Launch",
+      "hook": "Ek crack, 38 cm ka faisla",
+      "text": "ایک rocket کے engine میں 7.6 cm کی crack نکل آئی، اور launch میں صرف چند دن باقی تھے! یہ Falcon 9 کی کہانی ہے۔ 3 December 2010 کو static fire test شروع ہوا، مگر تقریباً ایک second بعد ہی رک گیا۔ وجہ تھی ایک Merlin engine میں high pressure reading، اور launch computer نے خود ignition روک دیا۔ 4 December کو پہلی کوشش میں بھی یہی مسئلہ آیا، مگر دوسری کوشش کامیاب رہی۔ سب خوش تھے۔ لیکن engine کے معائنے میں engineers نے second stage کے Merlin vacuum nozzle پر 7.6 cm کی crack دیکھ لی۔ اب کیا کیا جائے؟ SpaceX نے nozzle کا 38 cm حصہ کاٹ دینے کا فیصلہ کیا۔ اس سے crack ختم ہو گئی، مگر engine کی performance تھوڑی کم ہو گئی۔ کیا یہ کٹا ہوا nozzle Dragon کو orbit تک پہنچا پائے گا؟ پوری کہانی ہمارے channel پر دیکھیں۔",
+      "roman": "Ek rocket ke engine mein 7.6 cm ki crack nikal aayi, aur launch mein sirf chand din baqi thay! Yeh Falcon 9 ki kahani hai. 3 December 2010 ko static fire test shuru hua, magar taqriban ek second baad hi ruk gaya. Wajah thi ek Merlin engine mein high pressure reading, aur launch computer ne khud ignition rok diya. 4 December ko pehli koshish mein bhi yehi masla aaya, magar doosri koshish kamyab rahi. Sab khush thay. Lekin engine ke muaynay mein engineers ne second stage ke Merlin vacuum nozzle par 7.6 cm ki crack dekh li. Ab kya kiya jaye? SpaceX ne nozzle ka 38 cm hissa kaat dene ka faisla kiya. Is se crack khatam ho gayi, magar engine ki performance thodi kam ho gayi. Kya yeh kata hua nozzle Dragon ko orbit tak pohncha payega? Poori kahani hamare channel par dekhein.",
+      "descriptionEn": "Before the first Dragon orbital flight, a 7.6 cm crack appeared in a Falcon 9 second-stage nozzle.\nSpaceX trimmed 38 cm off it. Did it work?",
+      "tags": [
+        "SpaceX",
+        "Falcon 9",
+        "Dragon",
+        "COTS",
+        "NASA",
+        "Merlin engine",
+        "static fire",
+        "space history",
+        "rocket",
+        "Urdu documentary"
+      ]
+    },
+    {
+      "id": "s2",
+      "chapter": 6,
+      "titleEn": "The Secret Cheese Wheel Hidden Inside SpaceX's Dragon",
+      "hook": "Dragon mein cheese kyun?",
+      "text": "کیا آپ یقین کریں گے کہ SpaceX کے Dragon capsule میں ایک cheese کا پہیہ بھی orbit تک گیا؟ دوستو، یہ مذاق نہیں تھا۔ 8 December 2010 کو Dragon کے اندر weight ballasts میں سے ایک metal barrel تھا۔ اس barrel میں French Le Brouère cheese کا ایک wheel رکھا تھا، جو Bulgnéville, Vosges میں بنتا ہے۔ اسے joke کے طور پر رکھا گیا تھا، اور یہ Monty Python's Flying Circus کے Cheese Shop sketch کی طرف اشارہ تھا۔ Barrel کے lid پر 1984 کی spoof film Top Secret! کے poster کی تصویر لگی تھی۔ Dragon نے 2 orbits مکمل کیں اور Pacific Ocean میں اتر گیا۔ مگر splashdown کے بعد news conference میں Elon Musk نے اس cargo کا راز نہیں کھولا۔ آخر کیوں؟ پوری کہانی ہمارے channel پر دیکھیں۔",
+      "roman": "Kya aap yaqeen karenge ke SpaceX ke Dragon capsule mein ek cheese ka pahiya bhi orbit tak gaya? Dosto, yeh mazaak nahin tha. 8 December 2010 ko Dragon ke andar weight ballasts mein se ek metal barrel tha. Is barrel mein French Le Brouère cheese ka ek wheel rakha tha, jo Bulgnéville, Vosges mein banta hai. Isay joke ke taur par rakha gaya tha, aur yeh Monty Python's Flying Circus ke Cheese Shop sketch ki taraf ishara tha. Barrel ke lid par 1984 ki spoof film Top Secret! ke poster ki tasveer lagi thi. Dragon ne 2 orbits mukammal kin aur Pacific Ocean mein utar gaya. Magar splashdown ke baad news conference mein Elon Musk ne is cargo ka raaz nahin khola. Aakhir kyun? Poori kahani hamare channel par dekhein.",
+      "descriptionEn": "A wheel of French cheese flew inside Dragon on its first orbital mission as a joke ballast.\nWhy did Elon Musk keep quiet about it?",
+      "tags": [
+        "SpaceX",
+        "Dragon",
+        "cheese",
+        "Monty Python",
+        "Elon Musk",
+        "Falcon 9",
+        "COTS Demo 1",
+        "space trivia",
+        "NASA",
+        "Urdu documentary"
+      ]
+    },
+    {
+      "id": "s3",
+      "chapter": 0,
+      "titleEn": "Three Parachutes Over the Pacific: Dragon's Splashdown",
+      "hook": "Teen parachutes, ek splashdown",
+      "text": "19:02 UTC پر ایک capsule سمندر کی طرف اتر رہی تھی، اور سب کی نظریں تین parachutes پر تھیں۔ یہ 8 December 2010 تھا۔ SpaceX کا Dragon capsule Pacific Ocean میں، Baja California سے تقریباً 800 km مغرب میں اترا۔ تینوں parachutes کامیابی سے کھل گئے۔ Recovery craft صرف 20 منٹ کے اندر وہاں پہنچ گئی۔ Capsule اپنے target سے صرف 800 meters دور اتری، جبکہ recovery zone 60 by 20 kilometers کا تھا۔ یعنی نشانہ تقریباً بالکل ٹھیک لگا۔ Launch سے splashdown تک پوری flight 3 hours, 19 minutes, 52 seconds کی تھی۔ یہ SpaceX کی بنائی ہوئی پہلی Dragon تھی جو orbit میں گئی۔ مگر اس کامیابی کے پیچھے کہانی آسان نہیں تھی۔ کیا ہوا تھا پردے کے پیچھے؟ پوری کہانی ہمارے channel پر دیکھیں۔",
+      "roman": "19:02 UTC par ek capsule samundar ki taraf utar rahi thi, aur sab ki nazarein teen parachutes par thin. Yeh 8 December 2010 tha. SpaceX ka Dragon capsule Pacific Ocean mein, Baja California se taqriban 800 km maghrib mein utra. Teenon parachutes kamyabi se khul gaye. Recovery craft sirf 20 minute ke andar wahan pohnch gayi. Capsule apne target se sirf 800 meters door utri, jabke recovery zone 60 by 20 kilometers ka tha. Yaani nishana taqriban bilkul theek laga. Launch se splashdown tak poori flight 3 hours, 19 minutes, 52 seconds ki thi. Yeh SpaceX ki banayi hui pehli Dragon thi jo orbit mein gayi. Magar is kamyabi ke peeche kahani aasan nahin thi. Kya hua tha parde ke peeche? Poori kahani hamare channel par dekhein.",
+      "descriptionEn": "On 8 December 2010, Dragon splashed down in the Pacific just 800 m from its target.\nThe full flight lasted 3 hours, 19 minutes, 52 seconds.",
+      "tags": [
+        "SpaceX",
+        "Dragon",
+        "splashdown",
+        "Pacific Ocean",
+        "COTS Demo Flight 1",
+        "Falcon 9",
+        "parachutes",
+        "NASA",
+        "space history",
+        "Urdu documentary"
+      ]
+    }
+  ]
+}
