@@ -1,0 +1,1928 @@
+{
+  "date": "2026-12-13",
+  "stage": "done",
+  "generatedAt": "2026-12-12T10:27:22.575Z",
+  "language": "ur",
+  "topic": {
+    "name": "Year 2038 Problem: The Day Computer Clocks Run Out",
+    "category": "science",
+    "angle": "At 03:14:07 UTC on 19 January 2038, billions of 32-bit clocks could roll back to 1901. What breaks, and how engineers are racing to fix it.",
+    "why": "The on-this-day list marks the 1901 epoch overflow date, the point where 32-bit time wraps back to December 1901.",
+    "wikiTitles": [
+      "Year 2038 problem",
+      "Unix time",
+      "Year 2000 problem",
+      "Integer overflow"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Year 2038 problem",
+      "url": "https://en.wikipedia.org/wiki/Year_2038_problem"
+    },
+    {
+      "title": "Unix time",
+      "url": "https://en.wikipedia.org/wiki/Unix_time"
+    },
+    {
+      "title": "Year 2000 problem",
+      "url": "https://en.wikipedia.org/wiki/Year_2000_problem"
+    },
+    {
+      "title": "Integer overflow",
+      "url": "https://en.wikipedia.org/wiki/Integer_overflow"
+    }
+  ],
+  "photos": [
+    {
+      "id": "p1",
+      "title": "The Blue Marble, AS17-148-22727",
+      "description": "The Blue Marble, by Apollo 17, AS17-148-22727.",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/The_Blue_Marble%2C_AS17-148-22727.jpg/1920px-The_Blue_Marble%2C_AS17-148-22727.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg",
+      "width": 1920,
+      "height": 1920,
+      "artist": "Harrison Schmitt / Apollo 17",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p2",
+      "title": "1000000000 seconds since Unix time epoch",
+      "description": "The 1000000000 seconds since epoch was celebrated at a party held by DKUUG in Copenhagen, Denmark 2001-09-09 03:46:40",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/1000000000_seconds_since_Unix_time_epoch.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:1000000000_seconds_since_Unix_time_epoch.jpg",
+      "width": 1920,
+      "height": 824,
+      "artist": "Chlor on da.Wikipédia Antaya on fr.Wikipédia (update on Commons)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "p3",
+      "title": "Y2K (4225245098) (cropped to show text)",
+      "description": "Y2K",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Y2K_%284225245098%29_%28cropped_to_show_text%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Y2K_(4225245098)_(cropped_to_show_text).jpg",
+      "width": 1920,
+      "height": 2396,
+      "artist": "とおる。",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "id": "p4",
+      "title": "Juno ISP CD",
+      "description": "Juno Y2K CD for Internet Servce",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Juno_ISP_CD.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Juno_ISP_CD.jpg",
+      "width": 1920,
+      "height": 2408,
+      "artist": "Runxctry",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "id": "p5",
+      "title": "EC1835 C cut",
+      "description": "Robotron Personalcomputer EC 1835 Prototype (1990), recorded in \"Industriemuseum Chemnitz\", Germany",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/EC1835_C_cut.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:EC1835_C_cut.jpg",
+      "width": 1920,
+      "height": 2277,
+      "artist": "Procolotor",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "p6",
+      "title": "Bug de l'an 2000",
+      "description": "Year 2000 Bug： the sign indicates January 1900 instead of January 2000",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Bug_de_l%27an_2000.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Bug_de_l%27an_2000.jpg",
+      "width": 1920,
+      "height": 1440,
+      "artist": "Bug de l'an 2000",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "id": "p7",
+      "title": "Apple Lisa Workshop",
+      "description": "Screenshot of Apple Lisa Workshop",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Apple_Lisa_Workshop.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Apple_Lisa_Workshop.png",
+      "width": 1920,
+      "height": 1333,
+      "artist": "User:Edex67 (contribs)",
+      "license": "Public domain",
+      "licenseUrl": ""
+    },
+    {
+      "id": "p8",
+      "title": "Odometer rollover",
+      "description": "After 99,999.9 miles the odometer in my 1976 Nova rolls back to all zeroes. Everything old is new again! If you're wondering why the transmission indicator is in park it's because I'd drive a short di",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Odometer_rollover.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Odometer_rollover.jpg",
+      "width": 1920,
+      "height": 1757,
+      "artist": "Hellbus",
+      "license": "Public domain",
+      "licenseUrl": ""
+    }
+  ],
+  "youtube": {},
+  "meta": {
+    "youtubeTitle": "19 January 2038: The Day Computer Clocks Run Out | Y2038 True Story",
+    "slug": "2026-12-13-year-2038-problem-the-day-computer-clocks-run-out",
+    "thumbnailText": "CLOCK RESET?",
+    "thumbnailPrompt": "A giant glowing digital clock on a dark server-room wall showing 03:14:07 in bright red-orange digits, with the year 1901 flickering faintly behind it, high contrast, deep blue background, empty dark space on the left for text, no people",
+    "characters": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments.",
+    "descriptionEn": "At 03:14:07 UTC on 19 January 2038, a signed 32-bit counter hits its limit, and one second later many clocks may jump back to 1901. This documentary explains how Unix time works, why a tiny integer could break file systems, databases, phones and embedded devices, and what already went wrong in AOLserver, Microsoft Exchange and Oracle Access Management. We compare it with the Y2K scare, ask whether that famous panic was justified, and follow the engineers fixing it with 64-bit time in Linux, NetBSD, OpenBSD, glibc and more. Will your devices survive the rollover? Watch to find out what is safe, what is not, and what remains unsolved.",
+    "descriptionUr": "19 January 2038 ko 03:14:07 UTC par kai computers ki clock achanak 1901 par wapas ja sakti hai. Is documentary mein hum samjhate hain ke Unix time kya hai, 32-bit integer kyun overflow hota hai, aur kaun si cheezein khatre mein hain: phones, routers, cars aur purane systems. Hum Y2K se muqabla karte hain, pehle ho chuke bugs dekhte hain, aur dekhte hain ke engineers 64-bit time se is masle ko kaise hal kar rahe hain. Poori kahani Urdu aur English mein dekhein.",
+    "tags": [
+      "year 2038 problem",
+      "year 2038 problem explained",
+      "year 2038 problem in computer science",
+      "y2038 problem",
+      "y2038",
+      "y2038 i am syd",
+      "epochalypse",
+      "epochalypse amelia",
+      "epochalypse tunic",
+      "borknagar epochalypse",
+      "y2k38",
+      "unix time",
+      "32-bit time bug",
+      "2038 bug explained",
+      "y2k vs y2038",
+      "computer clock rollover",
+      "integer overflow",
+      "time_t 64-bit",
+      "y2038 documentary",
+      "2038 problem in urdu",
+      "y2038 urdu",
+      "unix time urdu",
+      "computer bug urdu",
+      "y2k documentary",
+      "y2k in urdu",
+      "technology documentary urdu",
+      "computer clocks run out"
+    ],
+    "searchNames": [
+      "year 2038 problem",
+      "y2038",
+      "epochalypse"
+    ],
+    "hashtags": [
+      "#Year2038",
+      "#Y2K38",
+      "#TechDocumentary"
+    ],
+    "metaDescription": "On 19 January 2038 at 03:14:07 UTC, 32-bit clocks may roll back to 1901. Learn what breaks, what already failed, and how engineers are fixing it.",
+    "trendingTags": [
+      "year 2038 problem",
+      "year 2038 problem explained",
+      "year 2038 problem in computer science",
+      "y2038 problem",
+      "y2038",
+      "y2038 i am syd",
+      "epochalypse",
+      "epochalypse amelia",
+      "epochalypse tunic",
+      "borknagar epochalypse"
+    ]
+  },
+  "chapters": [
+    {
+      "titleEn": "03:14:08: The Clock Jumps Back",
+      "titleRoman": "03:14:08: Clock Peeche Chali Gayi",
+      "covers": "Cold open: the moment after 03:14:07 UTC on 19 January 2038, overflow to 20:45:52 UTC 13 December 1901; questions: what breaks, why, can it be fixed; promise of the story",
+      "words": 210,
+      "beats": [
+        {
+          "id": "c1b1",
+          "text": "19 January 2038۔ رات کے 03:14:07 UTC بجے ہیں۔ ایک server room میں سب کچھ معمول کے مطابق چل رہا ہے۔",
+          "roman": "19 January 2038. Raat ke 03:14:07 UTC bajay hain. Ek server room mein sab kuch mamool ke mutabiq chal raha hai.",
+          "visual": {
+            "type": "clip",
+            "query": "dark server room racks",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c1b2",
+          "text": "پھر گھڑی ایک سیکنڈ آگے بڑھتی ہے۔ 03:14:08۔ اور بہت سے computers کے لیے وقت اچانک غلط سمت میں مڑ جاتا ہے۔",
+          "roman": "Phir ghari ek second aagay barhti hai. 03:14:08. Aur bohat se computers ke liye waqt achanak ghalat simt mein mur jata hai.",
+          "visual": {
+            "type": "card",
+            "title": "19 JANUARY 2038",
+            "text": "03:14:07 UTC: the last second a signed 32-bit clock can count"
+          },
+          "highlight": "03:14:08",
+          "factFix": "The highlight '03:14:07 UTC' does not match the beat, which talks about 03:14:08, the moment the overflow happens."
+        },
+        {
+          "id": "c1b3",
+          "text": "جن systems میں وقت signed 32-bit integer میں رکھا جاتا ہے، وہاں یہ نمبر اپنی آخری حد پار کر جاتا ہے۔ اسے integer overflow کہتے ہیں۔",
+          "roman": "Jin systems mein waqt signed 32-bit integer mein rakha jata hai, wahan yeh number apni aakhri hadd paar kar jata hai. Ise integer overflow kehte hain.",
+          "visual": {
+            "type": "clip",
+            "query": "binary code screen",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c1b4",
+          "text": "نمبر بدل کر سب سے چھوٹی value بن جاتا ہے۔ اور machine اسے مستقبل نہیں، ماضی سمجھتی ہے۔ یعنی 13 December 1901 کی رات 20:45:52 UTC۔",
+          "roman": "Number badal kar sab se chhoti value ban jata hai. Aur machine ise mustaqbil nahin, maazi samajhti hai. Yani 13 December 1901 ki raat 20:45:52 UTC.",
+          "visual": {
+            "type": "clip",
+            "query": "clock spinning backwards",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "13 DECEMBER 1901"
+        },
+        {
+          "id": "c1b5",
+          "text": "تصور کریں، ایک ہی سیکنڈ میں بہت سی گھڑیاں 2038 سے سیدھا 1901 میں پہنچ جائیں۔ سننے میں یہ کسی science fiction کہانی جیسا لگتا ہے۔",
+          "roman": "Tasawwur karein, ek hi second mein bohat si gharian 2038 se seedha 1901 mein pahunch jayen. Sunne mein yeh kisi science fiction kahani jaisa lagta hai.",
+          "visual": {
+            "type": "clip",
+            "query": "futuristic city night",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c1b6",
+          "text": "مگر ماہرین اسے Y2038 problem کہتے ہیں۔ اسے Y2K38 بھی کہا جاتا ہے، اور کچھ لوگ اسے Epochalypse کا نام بھی دیتے ہیں۔",
+          "roman": "Magar mahireen ise Y2038 problem kehte hain. Ise Y2K38 bhi kaha jata hai, aur kuch log ise Epochalypse ka naam bhi dete hain.",
+          "visual": {
+            "type": "clip",
+            "query": "programmer typing code",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "Y2038 / EPOCHALYPSE"
+        },
+        {
+          "id": "c1b7",
+          "text": "تو سوال یہ ہے کہ اصل میں کیا ٹوٹے گا؟ کون سے devices سب سے پہلے خطرے میں ہیں؟ اور سب سے اہم، کیا یہ مسئلہ ٹھیک ہو سکتا ہے؟",
+          "roman": "To sawal yeh hai ke asal mein kya tootay ga? Kaun se devices sab se pehle khatre mein hain? Aur sab se aham, kya yeh masla theek ho sakta hai?",
+          "visual": {
+            "type": "clip",
+            "query": "circuit board closeup",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c1b8",
+          "text": "اس کہانی میں ہم 1970 کے Unix engineers تک جائیں گے، Y2K کے خوف کو دیکھیں گے، اور ان bugs کو بھی جو پہلے ہی ظاہر ہو چکے ہیں۔",
+          "roman": "Is kahani mein hum 1970 ke Unix engineers tak jayenge, Y2K ke khauf ko dekhenge, aur un bugs ko bhi jo pehle hi zahir ho chuke hain.",
+          "visual": {
+            "type": "clip",
+            "query": "old computer magnetic tapes",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c1b9",
+          "text": "تو دوستو، چلیں، شروع کرتے ہیں۔ پہلے یہ جانتے ہیں کہ computers وقت گنتے کیسے ہیں، اور یہ سارا سلسلہ کہاں سے شروع ہوا۔",
+          "roman": "To dosto, chalein, shuru karte hain. Pehle yeh jante hain ke computers waqt ginte kaise hain, aur yeh sara silsila kahan se shuru hua.",
+          "visual": {
+            "type": "clip",
+            "query": "clock ticking closeup",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "It is 03:14:07 UTC on 19 January 2038. In a server room, everything is running normally. Then the clock ticks forward one more second, to 03:14:08, and for a great many computers, time suddenly turns in the wrong direction.",
+        "In systems that store time in a signed 32-bit integer, the number passes its final limit. This is called integer overflow. The number flips to the smallest possible value, and the machine no longer thinks it is in the future but in the past: 20:45:52 UTC on 13 December 1901. Imagine a huge number of clocks jumping from 2038 straight back to 1901 in a single second.",
+        "It sounds like science fiction, but experts call it the Y2038 problem. It is also known as Y2K38, and some people call it the Epochalypse. So what will actually break? Which devices are at risk first? And most importantly, can the problem be fixed?",
+        "In this story we will go back to the Unix engineers of 1970, look at the fear around Y2K, and examine bugs that have already appeared. First, let's see how computers count time and where it all began."
+      ]
+    },
+    {
+      "titleEn": "How Unix Time Was Born",
+      "titleRoman": "Unix Time Kaise Bana",
+      "covers": "Early Unix 60 Hz 32-bit counter lasting about 2.25 years; epochs 1971, 1972; 1 January 1970 chosen arbitrarily; counting in seconds; definition of Unix time, examples 1262304000, 31536000; POSIX decisions and leap seconds",
+      "words": 420,
+      "beats": [
+        {
+          "id": "c2b1",
+          "text": "اب ذرا 1970 کی دہائی میں چلتے ہیں۔ یہ وہ زمانہ تھا جب Unix operating system کی ابتدائی شکل بن رہی تھی۔",
+          "roman": "Ab zara 1970 ki dahai mein chalte hain. Yeh woh zamana tha jab Unix operating system ki ibtidai shakl ban rahi thi.",
+          "visual": {
+            "type": "clip",
+            "query": "vintage mainframe tape reels",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "factFix": "The scene of a big room with mainframes, spinning magnetic tapes and young engineers is invented. The sources do not describe it or any such setting."
+        },
+        {
+          "id": "c2b2",
+          "text": "اس system کا نام Unix تھا۔ ان کے سامنے ایک سادہ سوال تھا: machine وقت کو اپنے اندر کیسے یاد رکھے؟",
+          "roman": "Is system ka naam Unix tha. Un ke samnay ek sada sawal tha: machine waqt ko apne andar kaise yaad rakhe?",
+          "visual": {
+            "type": "clip",
+            "query": "vintage computer terminal",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c2b3",
+          "text": "ابتدائی Unix میں وقت ایک 32-bit integer میں رکھا جاتا تھا، جو 60 Hz کی رفتار سے بڑھتا تھا۔ یہی اس زمانے کے hardware کے system clock کی رفتار تھی۔",
+          "roman": "Ibtidai Unix mein waqt ek 32-bit integer mein rakha jata tha, jo 60 Hz ki raftar se barhta tha. Yehi is zamane ke hardware ke system clock ki raftar thi.",
+          "visual": {
+            "type": "clip",
+            "query": "oscilloscope waveform",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "60 HZ COUNTER"
+        },
+        {
+          "id": "c2b4",
+          "text": "مسئلہ یہ تھا کہ اس طرح محفوظ کیے گئے timestamps صرف سوا دو سال سے کچھ زیادہ کا عرصہ سنبھال سکتے تھے۔ یعنی counter بہت جلد بھر جاتا۔",
+          "roman": "Masla yeh tha ke is tarah mehfooz kiye gaye timestamps sirf sawa do saal se kuch zyada ka arsa sambhal sakte thay. Yani counter bohat jald bhar jata.",
+          "visual": {
+            "type": "clip",
+            "query": "calendar pages flipping",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c2b5",
+          "text": "اس لیے epoch، یعنی گنتی کا نقطۂ آغاز، بدلا جاتا رہا۔ Unix کی ابتدائی ترقی میں 1 January 1971 اور 1 January 1972 کی آدھی رات دونوں epochs رہے۔",
+          "roman": "Is liye epoch, yani ginti ka nuqta-e-aaghaz, badla jata raha. Unix ki ibtidai taraqqi mein 1 January 1971 aur 1 January 1972 ki aadhi raat donon epochs rahe.",
+          "visual": {
+            "type": "clip",
+            "query": "old documents desk",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c2b6",
+          "text": "آخرکار epoch 1 January 1970، 00:00:00 UTC بنا۔ دلچسپ بات یہ ہے کہ Unix engineers نے یہ تاریخ arbitrarily چنی، کیونکہ وہ کام کے لیے convenient تھی۔",
+          "roman": "Aakhirkar epoch 1 January 1970, 00:00:00 UTC bana. Dilchasp baat yeh hai ke Unix engineers ne yeh tareekh arbitrarily chuni, kyunke woh kaam ke liye convenient thi.",
+          "visual": {
+            "type": "clip",
+            "query": "wall calendar new year",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "1 JANUARY 1970"
+        },
+        {
+          "id": "c2b7",
+          "text": "ساتھ ہی گنتی کی اکائی بھی بدلی گئی۔ 60 Hz کے ticks کی جگہ اب سیکنڈ گنے جانے لگے، تاکہ جلد overflow نہ ہو۔",
+          "roman": "Saath hi ginti ki ikai bhi badli gayi. 60 Hz ke ticks ki jagah ab second ginay jane lage, taake jald overflow na ho.",
+          "visual": {
+            "type": "clip",
+            "query": "stopwatch seconds ticking",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c2b8",
+          "text": "آج Unix time کی تعریف یہ ہے: Thursday، 1 January 1970 کی آدھی رات UTC کے بعد گزرے ہوئے non-leap سیکنڈز کی تعداد۔",
+          "roman": "Aaj Unix time ki taarif yeh hai: Thursday, 1 January 1970 ki aadhi raat UTC ke baad guzray huay non-leap seconds ki tadaad.",
+          "visual": {
+            "type": "clip",
+            "query": "digital timer numbers",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c2b9",
+          "text": "یعنی Unix time 0 بالکل اسی آدھی رات کا نام ہے۔ اس کے بعد ہر non-leap سیکنڈ پر نمبر ایک بڑھ جاتا ہے۔",
+          "roman": "Yani Unix time 0 bilkul isi aadhi raat ka naam hai. Is ke baad har non-leap second par number ek barh jata hai.",
+          "visual": {
+            "type": "clip",
+            "query": "clock midnight closeup",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "UNIX TIME 0"
+        },
+        {
+          "id": "c2b10",
+          "text": "مثال کے طور پر 1 January 1971 کی آدھی رات Unix time میں 31536000 ہے۔ اور 1 January 2010 کی آدھی رات پر یہ نمبر 1262304000 تھا۔",
+          "roman": "Misal ke taur par 1 January 1971 ki aadhi raat Unix time mein 31536000 hai. Aur 1 January 2010 ki aadhi raat par yeh number 1262304000 tha.",
+          "visual": {
+            "type": "clip",
+            "query": "numbers scrolling screen",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c2b11",
+          "text": "کبھی کبھی لوگ اسے Epoch time بھی کہتے ہیں۔ مگر یہ نام گمراہ کر سکتا ہے، کیونکہ Unix epoch دنیا کا واحد epoch نہیں۔",
+          "roman": "Kabhi kabhi log ise Epoch time bhi kehte hain. Magar yeh naam gumrah kar sakta hai, kyunke Unix epoch duniya ka wahid epoch nahin.",
+          "visual": {
+            "type": "clip",
+            "query": "world clocks wall",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c2b12",
+          "text": "اب مشکل سوال آیا۔ جب POSIX.1 لکھا جا رہا تھا، تو leap seconds کو کیسے سنبھالا جائے؟ کیا وقت کو سیدھی linear گنتی رکھا جائے، یا UTC کے مطابق؟",
+          "roman": "Ab mushkil sawal aaya. Jab POSIX.1 likha ja raha tha, to leap seconds ko kaise sambhala jaye? Kya waqt ko seedhi linear ginti rakha jaye, ya UTC ke mutabiq?",
+          "visual": {
+            "type": "clip",
+            "query": "engineers meeting discussion",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c2b13",
+          "text": "POSIX committee complexity کے خلاف دلائل سے متاثر ہوئی۔ اس نے Unix time کو UTC کے elements کی سادہ زبان میں define کیا، یعنی ہر دن میں بالکل 86400 سیکنڈ۔",
+          "roman": "POSIX committee complexity ke khilaf dalail se mutasir hui. Is ne Unix time ko UTC ke elements ki sada zabaan mein define kiya, yani har din mein bilkul 86400 second.",
+          "visual": {
+            "type": "clip",
+            "query": "office meeting table documents",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "86400 SECONDS PER DAY"
+        },
+        {
+          "id": "c2b14",
+          "text": "یہ definition اتنی سادہ تھی کہ پورا Gregorian leap year rule شامل ہی نہ تھا، اور 2100 leap year بن جاتا۔ 2001 کے edition میں یہ غلطی ٹھیک ہوئی۔",
+          "roman": "Yeh definition itni sada thi ke pura Gregorian leap year rule shamil hi na tha, aur 2100 leap year ban jata. 2001 ke edition mein yeh ghalati theek hui.",
+          "visual": {
+            "type": "clip",
+            "query": "calendar leap year page",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c2b15",
+          "text": "لیکن essential idea وہی رہا: Unix time، UTC کا encoding ہے، سیدھی linear گنتی نہیں۔ اسی وجہ سے positive leap second پر ایک ہی نمبر دو بار آ سکتا ہے۔",
+          "roman": "Lekin essential idea wohi raha: Unix time, UTC ka encoding hai, seedhi linear ginti nahin. Isi wajah se positive leap second par ek hi number do baar aa sakta hai.",
+          "visual": {
+            "type": "clip",
+            "query": "atomic clock laboratory",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c2b16",
+          "text": "مثلاً 1483228800 کا مطلب دو لمحے ہو سکتا ہے: 2016-12-31 23:59:60، یا ایک سیکنڈ بعد 2017-01-01 00:00:00۔ اور اسی طرح کی پیچیدگیاں Unix implementations اور NTP میں بھی ملتی ہیں۔",
+          "roman": "Masalan 1483228800 ka matlab do lamhe ho sakta hai: 2016-12-31 23:59:60, ya ek second baad 2017-01-01 00:00:00. Aur isi tarah ki pechidgian Unix implementations aur NTP mein bhi milti hain.",
+          "visual": {
+            "type": "clip",
+            "query": "fireworks new year countdown",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c2b17",
+          "text": "تو دوستو، یہ سب تو گنتی کا طریقہ تھا۔ مگر اصل خطرہ اس نمبر کو رکھنے والے ڈبے میں چھپا ہے، جس کی جگہ صرف 32 bits ہے۔",
+          "roman": "To dosto, yeh sab to ginti ka tareeqa tha. Magar asal khatra is number ko rakhne wale dibbe mein chhupa hai, jis ki jagah sirf 32 bits hai.",
+          "visual": {
+            "type": "clip",
+            "query": "microchip macro closeup",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "Let's go back to the 1970s, when the early form of the Unix operating system was being built. The engineers faced a simple question: how should a machine remember time internally? In early Unix, time was stored in a 32-bit integer that advanced at 60 Hz, which matched the system clock rate of the hardware of that era.",
+        "The problem was that timestamps stored this way could cover only a little over two years, so the counter would fill up very quickly. For this reason the epoch, the starting point of the count, kept changing. In Unix's early development, midnight on 1 January 1971 and on 1 January 1972 were both used as epochs. Eventually the epoch became 1 January 1970, 00:00:00 UTC. Interestingly, the Unix engineers chose this date arbitrarily, because it was convenient for their work. The unit of counting changed as well: instead of 60 Hz ticks, the system began counting seconds, so that it would not overflow quickly.",
+        "Today, Unix time is defined as the number of non-leap seconds that have passed since midnight UTC at the start of Thursday, 1 January 1970. Unix time 0 is exactly that midnight, and the number rises by one with each non-leap second. For example, midnight on 1 January 1971 is 31536000 in Unix time, and midnight on 1 January 2010 was 1262304000. People sometimes call it Epoch time, but that name can mislead, because the Unix epoch is not the only epoch in the world.",
+        "Then came a hard question. When POSIX.1 was being written, how should leap seconds be handled? Should time be a straight linear count, or follow UTC? The POSIX committee was swayed by arguments against complexity. It defined Unix time in terms of simple elements of UTC, with every day containing exactly 86400 seconds. The definition was so simple that it left out the full Gregorian leap year rule entirely, which would have made 2100 a leap year. This mistake was corrected in the 2001 edition.",
+        "But the essential idea stayed the same: Unix time is an encoding of UTC, not a straight linear count. Because of this, the same number can occur twice around a positive leap second. For example, 1483228800 can mean two moments: 2016-12-31 23:59:60, or one second later, 2017-01-01 00:00:00. Similar complications appear in Unix implementations and in NTP.",
+        "So that was the method of counting. But the real danger hides in the box that holds this number, which has room for only 32 bits."
+      ]
+    },
+    {
+      "titleEn": "The Math of a Single Bit",
+      "titleRoman": "Ek Bit Ka Hisaab",
+      "covers": "Signed 32-bit integer, two's complement, range -2^31 to 2^31-1 (2,147,483,647), sign bit flip, about 68 years either side, 1901 wraparound; comparison with Y2K decimal vs binary representation",
+      "words": 380,
+      "beats": [
+        {
+          "id": "c3b1",
+          "text": "اب دوستو، بات کرتے ہیں اس ڈبے کی جس میں Unix time رکھا جاتا ہے۔ یہ ایک signed 32-bit integer ہے، یعنی 32 binary digits، جنہیں bits کہا جاتا ہے۔",
+          "roman": "Ab dosto, baat karte hain us dibbe ki jis mein Unix time rakha jata hai. Yeh ek signed 32-bit integer hai, yani 32 binary digits, jinhen bits kaha jata hai.",
+          "visual": {
+            "type": "clip",
+            "query": "binary digits matrix",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c3b2",
+          "text": "Signed کا مطلب ہے کہ یہ integer مثبت اور منفی دونوں نمبر، اور zero بھی، رکھ سکتا ہے۔ عام طور پر یہ two's complement format میں محفوظ ہوتا ہے۔",
+          "roman": "Signed ka matlab hai ke yeh integer musbat aur manfi donon number, aur zero bhi, rakh sakta hai. Aam taur par yeh two's complement format mein mehfooz hota hai.",
+          "visual": {
+            "type": "clip",
+            "query": "engineer laptop code review",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c3b3",
+          "text": "اس لیے اس کی range ہے منفی 2 کی power 31 سے لے کر 2 کی power 31 مائنس 1 تک۔ سب سے بڑا نمبر ہے 2,147,483,647۔",
+          "roman": "Is liye is ki range hai manfi 2 ki power 31 se le kar 2 ki power 31 minus 1 tak. Sab se bara number hai 2,147,483,647.",
+          "visual": {
+            "type": "card",
+            "title": "2,147,483,647",
+            "text": "Largest value of a signed 32-bit integer (2^31 - 1)"
+          },
+          "highlight": "2,147,483,647"
+        },
+        {
+          "id": "c3b4",
+          "text": "اب یاد کریں کہ Unix time سیکنڈز گنتا ہے۔ تو 2,147,483,647 سیکنڈز epoch کے بعد، بالکل 03:14:07 UTC پر، 19 January 2038 کو آتے ہیں۔",
+          "roman": "Ab yaad karein ke Unix time seconds ginta hai. To 2,147,483,647 seconds epoch ke baad, bilkul 03:14:07 UTC par, 19 January 2038 ko aate hain.",
+          "visual": {
+            "type": "clip",
+            "query": "digital clock night",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c3b5",
+          "text": "اس لمحے تک سب ٹھیک ہے۔ مگر جیسے ہی system اس میں ایک اور سیکنڈ جمع کرنے کی کوشش کرتا ہے، یعنی 03:14:08، تو integer overflow ہو جاتا ہے۔",
+          "roman": "Is lamhe tak sab theek hai. Magar jaise hi system is mein ek aur second jama karne ki koshish karta hai, yani 03:14:08, to integer overflow ho jata hai.",
+          "visual": {
+            "type": "clip",
+            "query": "server blinking lights",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c3b6",
+          "text": "اس میں sign bit الٹ جاتی ہے، یعنی نمبر مثبت سے منفی کا اشارہ دینے لگتا ہے۔ قیمت بدل کر منفی 2 کی power 31 بن جاتی ہے۔",
+          "roman": "Is mein sign bit ulat jati hai, yani number musbat se manfi ka ishara dene lagta hai. Qeemat badal kar manfi 2 ki power 31 ban jati hai.",
+          "visual": {
+            "type": "clip",
+            "query": "switch flipping electronics",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "SIGN BIT FLIPS"
+        },
+        {
+          "id": "c3b7",
+          "text": "اور منفی 2 کی power 31 کا مطلب ہے epoch سے اتنے ہی سیکنڈز پہلے۔ machine اسے 20:45:52 UTC، 13 December 1901 سمجھ لیتی ہے۔",
+          "roman": "Aur manfi 2 ki power 31 ka matlab hai epoch se itne hi seconds pehle. Machine ise 20:45:52 UTC, 13 December 1901 samajh leti hai.",
+          "visual": {
+            "type": "clip",
+            "query": "old calendar vintage",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c3b8",
+          "text": "یہاں سے گنتی دوبارہ اوپر کی طرف چلتی ہے، zero کی طرف، اور پھر مثبت نمبروں میں۔ یعنی computer ایک پرانی تاریخ سے اپنا سفر دوبارہ شروع کر دیتا ہے۔",
+          "roman": "Yahan se ginti dobara oopar ki taraf chalti hai, zero ki taraf, aur phir musbat numberon mein. Yani computer ek purani tareekh se apna safar dobara shuru kar deta hai.",
+          "visual": {
+            "type": "clip",
+            "query": "odometer numbers rolling",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c3b9",
+          "text": "یہ حد دونوں طرف ہے۔ Signed 32-bit value epoch کے آگے پیچھے تقریباً 68 سال کا احاطہ کرتی ہے۔ سب سے پرانی تاریخ Friday، 13 December 1901 ہے۔",
+          "roman": "Yeh hadd donon taraf hai. Signed 32-bit value epoch ke aage peechay taqriban 68 saal ka ihata karti hai. Sab se purani tareekh Friday, 13 December 1901 hai.",
+          "visual": {
+            "type": "clip",
+            "query": "timeline calendar years",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "ABOUT 68 YEARS EACH SIDE"
+        },
+        {
+          "id": "c3b10",
+          "text": "اور آخری تاریخ Tuesday، 19 January 2038 ہے۔ اس لیے 1901 سے پہلے کی تاریخیں بھی ان databases میں مسئلہ بن سکتی ہیں جو 32-bit Unix time پر چلتے ہیں۔",
+          "roman": "Aur aakhri tareekh Tuesday, 19 January 2038 hai. Is liye 1901 se pehle ki tareekhein bhi un databases mein masla ban sakti hain jo 32-bit Unix time par chalte hain.",
+          "visual": {
+            "type": "clip",
+            "query": "database data center",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c3b11",
+          "text": "یہاں Y2K سے ایک دلچسپ فرق ہے۔ Y2K کا مسئلہ fixed-width decimal، یعنی base-10 representation کی وجہ سے تھا، جبکہ Y2038 fixed-width binary، یعنی base-2 representation سے پیدا ہوتا ہے۔",
+          "roman": "Yahan Y2K se ek dilchasp farq hai. Y2K ka masla fixed-width decimal, yani base-10 representation ki wajah se tha, jabke Y2038 fixed-width binary, yani base-2 representation se paida hota hai.",
+          "visual": {
+            "type": "clip",
+            "query": "1999 office beige computers",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c3b12",
+          "text": "دونوں میں خیال ایک ہی ہے۔ ایک محدود جگہ، ایک محدود گنتی، اور جب وہ بھر جائے تو آگے کا حساب غلط ہو جاتا ہے۔",
+          "roman": "Donon mein khayal ek hi hai. Ek mehdood jagah, ek mehdood ginti, aur jab woh bhar jaye to aagay ka hisaab ghalat ho jata hai.",
+          "visual": {
+            "type": "clip",
+            "query": "glass filling overflowing water",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c3b13",
+          "text": "کچھ groups تو ایسے round binary numbers کا جشن بھی مناتے ہیں۔ 2 کی power 30 کا لمحہ 13:37:04 UTC، 10 January 2004 کو آیا تھا۔",
+          "roman": "Kuch groups to aise round binary numbers ka jashn bhi manate hain. 2 ki power 30 ka lamha 13:37:04 UTC, 10 January 2004 ko aaya tha.",
+          "visual": {
+            "type": "clip",
+            "query": "people celebrating party tech",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c3b14",
+          "text": "مگر 2 کی power 31 کا لمحہ جشن کا نہیں، فکر کا ہے۔ کیونکہ بہت سے computer systems اہم کام وقت کے حساب سے چلاتے ہیں۔",
+          "roman": "Magar 2 ki power 31 ka lamha jashn ka nahin, fikr ka hai. Kyunke bohat se computer systems aham kaam waqt ke hisaab se chalate hain.",
+          "visual": {
+            "type": "clip",
+            "query": "control room monitors",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c3b15",
+          "text": "تو سوال یہ ہے کہ ایک computer کی غلط تاریخ کتنا نقصان کر سکتی ہے؟ اس کا جواب سمجھنے کے لیے ہمیں Y2K کی طرف دیکھنا ہوگا۔",
+          "roman": "To sawal yeh hai ke ek computer ki ghalat tareekh kitna nuqsan kar sakti hai? Is ka jawab samajhne ke liye hamein Y2K ki taraf dekhna hoga.",
+          "visual": {
+            "type": "clip",
+            "query": "old CRT monitor flickering",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "Now let's look at the box that holds Unix time. It is a signed 32-bit integer: 32 binary digits, called bits. Signed means it can hold positive and negative numbers, and zero. It is usually stored in two's complement format, so its range runs from minus 2 to the power 31 up to 2 to the power 31 minus 1. The largest number is 2,147,483,647.",
+        "Remember that Unix time counts seconds. So 2,147,483,647 seconds after the epoch arrives at exactly 03:14:07 UTC on 19 January 2038. Up to that moment, everything is fine. But as soon as the system tries to add one more second, 03:14:08, the integer overflows. The sign bit flips, so the number goes from positive to negative. The value becomes minus 2 to the power 31, which means that many seconds before the epoch. The machine reads this as 20:45:52 UTC on 13 December 1901. From there the count starts climbing again toward zero and then into positive numbers. In other words, the computer restarts its journey from an old date.",
+        "The limit applies in both directions. A signed 32-bit value covers about 68 years on either side of the epoch. The earliest date is Friday, 13 December 1901, and the last is Tuesday, 19 January 2038. So dates before 1901 can also cause trouble in databases that run on 32-bit Unix time.",
+        "There is an interesting difference from Y2K. The Y2K problem came from a fixed-width decimal, base-10 representation, while Y2038 comes from a fixed-width binary, base-2 representation. The idea behind both is the same: limited space, a limited count, and when it fills up, the calculations that follow go wrong.",
+        "Some groups even celebrate round binary numbers. The 2 to the power 30 moment arrived at 13:37:04 UTC on 10 January 2004. But the 2 to the power 31 moment is not one for celebration; it is one for concern, because many computer systems run important tasks according to time. So how much damage can a computer's wrong date do? To understand the answer, we need to look at Y2K."
+      ]
+    },
+    {
+      "titleEn": "The Lesson of Y2K",
+      "titleRoman": "Y2K Ka Sabaq",
+      "covers": "Y2K two-digit years, expensive memory, Bob Bemer, remediation cost about $300 billion, few errors, supporting vs opposing view, Y2K documented errors, date windowing problems in 2020; Y2K page's note that Unix saved dates in 32-bit words causing Y2K38",
+      "words": 470,
+      "beats": [
+        {
+          "id": "c4b1",
+          "text": "Y2K کا مسئلہ بظاہر بہت سادہ تھا۔ بہت سے programs چار digits کے بجائے سال کے صرف آخری دو digits رکھتے تھے، جیسے 1985 کو 85 لکھنا۔",
+          "roman": "Y2K ka masla bazahir bohat saada tha. Bohat se programs chaar digits ke bajaye saal ke sirf aakhri do digits rakhte thay, jaise 1985 ko 85 likhna.",
+          "visual": {
+            "type": "clip",
+            "query": "old office computer screen",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c4b2",
+          "text": "اس طرح سال 2000 اور 1900 ایک جیسے نظر آتے تھے۔ اور کچھ لوگوں کو ڈر تھا کہ اس سے دنیا بھر کا computer نظام بیٹھ سکتا ہے۔",
+          "roman": "Is tarah saal 2000 aur 1900 ek jaise nazar aate thay. Aur kuch logon ko dar tha ke is se dunya bhar ka computer nizam baith sakta hai.",
+          "visual": {
+            "type": "clip",
+            "query": "calendar pages flipping",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c4b3",
+          "text": "مگر یہ غلطی ہوئی کیوں؟ وجہ پیسہ تھی۔ 1960 کی دہائی میں computer memory اور storage بہت مہنگی تھی، اور early core memory کی قیمت ایک dollar فی bit تھی۔",
+          "roman": "Magar yeh ghalti hui kyun? Wajah paisa thi. 1960 ki dahai mein computer memory aur storage bohat mehngi thi, aur early core memory ki qeemat ek dollar fi bit thi.",
+          "visual": {
+            "type": "clip",
+            "query": "computer memory chips",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "ONE DOLLAR PER BIT"
+        },
+        {
+          "id": "c4b4",
+          "text": "1975 میں memory کی قیمت فی kilobyte 10 dollars سے شروع ہو کر 100 dollars سے بھی زیادہ تک جاتی تھی۔ تو programmers کے لیے جگہ بچانا بہت ضروری تھا۔",
+          "roman": "1975 mein memory ki qeemat fi kilobyte 10 dollars se shuru ho kar 100 dollars se bhi zyada tak jati thi. To programmers ke liye jagah bachana bohat zaroori tha.",
+          "visual": {
+            "type": "clip",
+            "query": "circuit board closeup",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c4b5",
+          "text": "Business data punched cards پر چلتا تھا، اور ہر record میں صرف 80 characters ہوتے تھے۔ ہر تاریخ میں دو digits بچانا اس زمانے میں بڑی بات تھی۔",
+          "roman": "Business data punched cards par chalta tha, aur har record mein sirf 80 characters hote thay. Har tareekh mein do digits bachana is zamane mein badi baat thi.",
+          "visual": {
+            "type": "clip",
+            "query": "punched cards machine",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c4b6",
+          "text": "اور اس وقت کوئی نہیں سوچتا تھا کہ یہ programs کئی دہائیوں تک چلتے رہیں گے۔ بعد میں databases آئے، اور اس خطرے پر بہت کم بات ہوئی۔",
+          "roman": "Aur us waqt koi nahin sochta tha ke yeh programs kai dahaiyon tak chalte rahenge. Baad mein databases aaye, aur is khatre par bohat kam baat hui.",
+          "visual": {
+            "type": "clip",
+            "query": "mainframe computer room",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c4b7",
+          "text": "لیکن ایک شخص بہت پہلے یہ دیکھ چکا تھا۔ اس کا نام Bob Bemer تھا۔ اس نے 1958 میں genealogical software پر کام کرتے ہوئے یہ مسئلہ نوٹ کیا۔",
+          "roman": "Lekin ek shakhs bohat pehle yeh dekh chuka tha. Us ka naam Bob Bemer tha. Us ne 1958 mein genealogical software par kaam karte hue yeh masla note kiya.",
+          "visual": {
+            "type": "clip",
+            "query": "vintage computer typing",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "BOB BEMER, 1958"
+        },
+        {
+          "id": "c4b8",
+          "text": "اگلے بیس سال وہ programmers، IBM، امریکی حکومت اور ISO کو سمجھانے کی کوشش کرتا رہا، مگر کوئی خاص نتیجہ نہیں نکلا۔",
+          "roman": "Agle bees saal woh programmers, IBM, Amriki hukumat aur ISO ko samjhane ki koshish karta raha, magar koi khaas nateeja nahin nikla.",
+          "visual": {
+            "type": "clip",
+            "query": "old documents desk",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c4b9",
+          "text": "1980 کی دہائی میں brokerage industry نے کام شروع کیا، کیونکہ bonds کی maturity dates سال 2000 کے بعد تھیں۔",
+          "roman": "1980 ki dahai mein brokerage industry ne kaam shuru kiya, kyunke bonds ki maturity dates saal 2000 ke baad thin.",
+          "visual": {
+            "type": "clip",
+            "query": "stock exchange trading floor",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c4b10",
+          "text": "1987 تک New York Stock Exchange رپورٹس کے مطابق 20 million dollars سے زیادہ خرچ کر چکا تھا، اور اس نے 100 programmers بھی رکھے تھے۔",
+          "roman": "1987 tak New York Stock Exchange reports ke mutabiq 20 million dollars se zyada kharch kar chuka tha, aur us ne 100 programmers bhi rakhe thay.",
+          "visual": {
+            "type": "clip",
+            "query": "stock market screens",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "100 PROGRAMMERS HIRED"
+        },
+        {
+          "id": "c4b11",
+          "text": "پھر بھی زیادہ تر programmers اور managers نے اسے 1990 کی دہائی کے وسط میں سنجیدہ لیا۔ اور زیادہ تر مسئلہ آخری چند برسوں تک حل نہیں ہوا۔",
+          "roman": "Phir bhi zyada tar programmers aur managers ne ise 1990 ki dahai ke wasat mein sanjeeda liya. Aur zyada tar masla aakhri chand barson tak hal nahin hua.",
+          "visual": {
+            "type": "clip",
+            "query": "nervous office staff meeting",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c4b12",
+          "text": "آخرکار کام ہوا، اور بہت بڑے پیمانے پر ہوا۔ ایک اندازے کے مطابق Y2K کی تیاری پر دنیا بھر میں 308 billion dollars خرچ ہوئے۔",
+          "roman": "Aakhirkar kaam hua, aur bohat bade paimane par hua. Ek andaze ke mutabiq Y2K ki tayyari par dunya bhar mein 308 billion dollars kharch hue.",
+          "visual": {
+            "type": "card",
+            "title": "Y2K COST",
+            "text": "About US$308 billion spent worldwide (estimate)"
+          },
+          "highlight": "308 BILLION DOLLARS"
+        },
+        {
+          "id": "c4b13",
+          "text": "IDC کے مطابق صرف امریکہ نے 134 billion dollars لگائے۔ جبکہ کئی companies نے پہلے 400 سے 600 billion dollars کے خرچ کا اندازہ دیا تھا۔",
+          "roman": "IDC ke mutabiq sirf Amrika ne 134 billion dollars lagaye. Jabke kai companies ne pehle 400 se 600 billion dollars ke kharch ka andaza diya tha.",
+          "visual": {
+            "type": "clip",
+            "query": "money counting banknotes",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c4b14",
+          "text": "پھر 2000 آیا، اور بڑی خرابیاں بہت کم ہوئیں۔ مگر کچھ واقعات ریکارڈ ہوئے۔ 28 December 1999 کو UK میں HSBC کی 10,000 card machines کام کرنا چھوڑ گئیں۔",
+          "roman": "Phir 2000 aaya, aur badi kharabiyan bohat kam hui. Magar kuch waqiat record hue. 28 December 1999 ko UK mein HSBC ki 10,000 card machines kaam karna chor gayin.",
+          "visual": {
+            "type": "clip",
+            "query": "credit card payment terminal",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "10,000 CARD MACHINES"
+        },
+        {
+          "id": "c4b15",
+          "text": "8 February 1999 کو Peach Bottom plant میں test کے دوران غلطی سے وقت بدل گیا۔ upgrade نہ ہونے والے computer کی وجہ سے سب computers crash ہوئے۔",
+          "roman": "8 February 1999 ko Peach Bottom plant mein test ke dauran ghalti se waqt badal gaya. upgrade na hone wale computer ki wajah se sab computers crash hue.",
+          "visual": {
+            "type": "clip",
+            "query": "nuclear power plant",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c4b16",
+          "text": "تو کیا یہ سب بے کار خرچ تھا؟ Supporting view کہتا ہے کہ مسئلے اس لیے کم نکلے کیونکہ مرمت پہلے ہو چکی تھی۔",
+          "roman": "To kya yeh sab bekar kharch tha? Supporting view kehta hai ke masle is liye kam nikle kyunke marammat pehle ho chuki thi.",
+          "visual": {
+            "type": "clip",
+            "query": "engineers checking systems",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c4b17",
+          "text": "Opposing view کہتا ہے کہ بہت کم critical problems تھے، اور IDC کے مطابق امریکہ نے شاید 40 billion dollars ضائع کیے ہوں گے۔ دونوں خیالات موجود ہیں۔",
+          "roman": "Opposing view kehta hai ke bohat kam critical problems thay, aur IDC ke mutabiq Amrika ne shayad 40 billion dollars zaya kiye hon ge. Dono khayalat mojood hain.",
+          "visual": {
+            "type": "clip",
+            "query": "financial charts screen",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c4b18",
+          "text": "2020 میں date windowing کا اثر ابھرا۔ 00 سے 19 کو 2000 سے 2019 ماننے والے software کی وجہ سے New York کے parking meters cards نہیں لے رہے تھے۔",
+          "roman": "2020 mein date windowing ka asar ubhra. 00 se 19 ko 2000 se 2019 manne wale software ki wajah se New York ke parking meters cards nahin le rahe thay.",
+          "visual": {
+            "type": "clip",
+            "query": "parking meter street",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c4b19",
+          "text": "جگہ بچانے کی عادت Unix دور تک چلی، جہاں systems dates کو ایک 32-bit word میں seconds کی صورت رکھتے تھے۔ اسی سے Y2K38 بنتا ہے۔ کیا پہلے بھی ہوا؟",
+          "roman": "Jagah bachane ki aadat Unix daur tak chali, jahan systems dates ko ek 32-bit word mein seconds ki soorat rakhte thay. Isi se Y2K38 banta hai. Kya pehle bhi hua?",
+          "visual": {
+            "type": "clip",
+            "query": "server room blinking lights",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "The Y2K problem looked simple on the surface. Many programs kept only the last two digits of the year instead of four, writing 1985 as 85. That made the years 2000 and 1900 look the same, and some people feared that computer systems around the world could collapse.",
+        "But why did this mistake happen? The reason was money. In the 1960s, computer memory and storage were very expensive, and early core memory cost one dollar per bit. In 1975, memory prices ran from 10 dollars per kilobyte to more than 100 dollars. So saving space was very important for programmers. Business data ran on punched cards, and each record had only 80 characters. Saving two digits in every date was a big deal then. And at that time nobody thought these programs would keep running for decades. Databases came later, and the danger was rarely discussed.",
+        "But one person had seen it long before. His name was Bob Bemer. In 1958, while working on genealogical software, he noticed the problem. For the next twenty years he tried to convince programmers, IBM, the American government and ISO, but without much result.",
+        "In the 1980s the brokerage industry started work, because bond maturity dates fell after the year 2000. By 1987, according to New York Stock Exchange reports, it had already spent more than 20 million dollars, and it had also hired 100 programmers. Even so, most programmers and managers took the issue seriously only in the mid-1990s, and most of the problem was not resolved until the last few years.",
+        "In the end the work was done, and on a very large scale. By one estimate, 308 billion dollars was spent worldwide on Y2K preparation. According to IDC, the United States alone spent 134 billion dollars, while many companies had earlier estimated costs of 400 to 600 billion dollars.",
+        "Then 2000 arrived, and major failures were very few. A few incidents were recorded, though. On 28 December 1999, 10,000 HSBC card machines in the UK stopped working. On 8 February 1999, during a test at the Peach Bottom plant, the time was changed by mistake, and because of a computer that had not been upgraded, all the computers crashed.",
+        "So was all that spending wasted? The supporting view says problems were few because repairs had been made beforehand. The opposing view says there were very few critical problems, and according to IDC the United States may have wasted 40 billion dollars. Both views exist.",
+        "In 2020, the effect of date windowing emerged. Because of software that treated 00 to 19 as 2000 to 2019, New York parking meters were not accepting cards. The habit of saving space carried into the Unix era, where systems stored dates as seconds in a single 32-bit word. That is how Y2K38 came about. But has it happened before?"
+      ]
+    },
+    {
+      "titleEn": "Warning Shots: Bugs That Already Happened",
+      "titleRoman": "Pehle Se Aane Wale Bugs",
+      "covers": "AOLserver May 2006 one-billion-second timeout; self-signed CA certificates with long expiry; Microsoft Exchange 1 January 2022 (2201010001 exceeding 2147483647); Oracle Access Management cookie March 2022, patch 33983548; Unix billennium sorting errors",
+      "words": 420,
+      "beats": [
+        {
+          "id": "c5b1",
+          "text": "Y2038 صرف نظریاتی خطرہ نہیں ہے۔ کچھ چھوٹے جھٹکے پہلے ہی ہو چکے ہیں۔ پہلی مثال مئی 2006 کی ہے، اور وہ AOLserver software میں سامنے آئی۔",
+          "roman": "Y2038 sirf nazariyati khatra nahin hai. Kuch chote jhatke pehle hi ho chuke hain. Pehli misaal May 2006 ki hai, aur woh AOLserver software mein samne aayi.",
+          "visual": {
+            "type": "clip",
+            "query": "warning light alarm",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c5b2",
+          "text": "اس software میں database request کے لیے ایک خاص صورت تھی، جسے کبھی time out نہیں ہونا تھا۔ مگر اسے الگ سنبھالنے کے بجائے ایک عارضی طریقہ اپنایا گیا۔",
+          "roman": "Is software mein database request ke liye ek khaas soorat thi, jise kabhi time out nahin hona tha. Magar use alag sambhalne ke bajaye ek arzi tareeqa apnaya gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "web server data center",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c5b3",
+          "text": "طریقہ یہ تھا کہ مستقبل کی ایک بہت دور تاریخ رکھ دی جائے۔ default configuration کے مطابق requests زیادہ سے زیادہ ایک ارب seconds بعد time out ہوتی تھیں۔",
+          "roman": "Tareeqa yeh tha ke mustaqbil ki ek bohat door tareekh rakh di jaye. default configuration ke mutabiq requests zyada se zyada ek arab seconds baad time out hoti thin.",
+          "visual": {
+            "type": "clip",
+            "query": "digital clock countdown",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c5b4",
+          "text": "2038 کی حد سے ایک ارب seconds پہلے 01:27:28 UTC، 13 May 2006 تھا۔ اس کے بعد بھیجی گئی requests کی time-out date حد سے آگے نکل گئی۔",
+          "roman": "2038 ki had se ek arab seconds pehle 01:27:28 UTC, 13 May 2006 tha. Is ke baad bheji gayi requests ki time-out date had se aage nikal gayi.",
+          "visual": {
+            "type": "clip",
+            "query": "code scrolling screen",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "13 MAY 2006"
+        },
+        {
+          "id": "c5b5",
+          "text": "حساب overflow ہوا، اور تاریخ ماضی میں چلی گئی۔ نتیجہ یہ نکلا کہ software crash ہونے لگا۔ operators کو configuration file میں time-out کم کرنا پڑا۔",
+          "roman": "Hisaab overflow hua, aur tareekh maazi mein chali gayi. Nateeja yeh nikla ke software crash hone laga. operators ko configuration file mein time-out kam karna pada.",
+          "visual": {
+            "type": "clip",
+            "query": "programmer laptop frustrated",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c5b6",
+          "text": "دوسری مثال certificates کی ہے۔ 32-bit systems پر بنے کئی self-signed CA certificates کی expiry rollover point سے بھی آگے ہو سکتی ہے۔",
+          "roman": "Doosri misaal certificates ki hai. 32-bit systems par bane kai self-signed CA certificates ki expiry rollover point se bhi aage ho sakti hai.",
+          "visual": {
+            "type": "clip",
+            "query": "digital padlock security",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c5b7",
+          "text": "ایسے certificates ٹھیک کام نہیں کرتے، اور اس کا اثر HTTPS verification پر پڑتا ہے۔ مثلاً VPNs اور وہ sites جو انہیں استعمال کرتی ہیں۔",
+          "roman": "Aise certificates theek kaam nahin karte, aur is ka asar HTTPS verification par padta hai. Maslan VPNs aur woh sites jo unhein istemal karti hain.",
+          "visual": {
+            "type": "clip",
+            "query": "network cables router",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c5b8",
+          "text": "تیسری مثال بہت تازہ ہے۔ 1 January 2022 کو Microsoft Exchange Server کا anti-malware حصہ ایک update کے بعد کام کرنا چھوڑ گیا۔",
+          "roman": "Teesri misaal bohat taaza hai. 1 January 2022 ko Microsoft Exchange Server ka anti-malware hissa ek update ke baad kaam karna chor gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "email inbox laptop",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c5b9",
+          "text": "Update version کا نمبر 220101001 تھا، یعنی 22-01-01 اور ورژن 001۔ software نے اسے 2201010001 سمجھ لیا، جو 32-bit کی حد 2147483647 سے بڑا ہے۔",
+          "roman": "Update version ka number 220101001 tha, yani 22-01-01 aur version 001. software ne ise 2201010001 samajh liya, jo 32-bit ki had 2147483647 se bara hai.",
+          "visual": {
+            "type": "clip",
+            "query": "numbers digits screen",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "2201010001 > 2147483647"
+        },
+        {
+          "id": "c5b10",
+          "text": "نتیجے میں affected Exchange servers اس وقت تک نہیں چلے جب تک anti-malware functions بند نہ کیے گئے۔ automated fix 5 January 2022 کو جاری ہوا۔",
+          "roman": "Nateeje mein affected Exchange servers is waqt tak nahin chale jab tak anti-malware functions band na kiye gaye. automated fix 5 January 2022 ko jari hua.",
+          "visual": {
+            "type": "clip",
+            "query": "IT technician server",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c5b11",
+          "text": "چوتھی مثال Oracle Access Management ورژن 10.1.4.3 کی ہے۔ Identity Console ایک cookie بناتا تھا، جس کی expiry 500,000,000 seconds بعد تھی۔",
+          "roman": "Chauthi misaal Oracle Access Management version 10.1.4.3 ki hai. Identity Console ek cookie banata tha, jis ki expiry 500,000,000 seconds baad thi.",
+          "visual": {
+            "type": "clip",
+            "query": "login screen computer",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c5b12",
+          "text": "یہ تقریباً 15 سال 312 دن بنتے ہیں۔ تقریباً 02:20:48 UTC، 17 March 2022 کے بعد یہ تاریخ 19 January 2038 سے آگے چلی گئی۔",
+          "roman": "Yeh taqriban 15 saal 312 din bante hain. Taqriban 02:20:48 UTC, 17 March 2022 ke baad yeh tareekh 19 January 2038 se aage chali gayi.",
+          "visual": {
+            "type": "clip",
+            "query": "calendar date desk",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c5b13",
+          "text": "پھر gmtime_r call اس نمبر کو تاریخ میں بدل نہیں سکی، اور بعض search کاموں پر exception آنے لگی۔ Oracle نے 6 April 2022 کو patch 33983548 جاری کیا۔",
+          "roman": "Phir gmtime_r call is number ko tareekh mein badal nahin saki, aur baaz search kamon par exception aane lagi. Oracle ne 6 April 2022 ko patch 33983548 jari kiya.",
+          "visual": {
+            "type": "clip",
+            "query": "error message screen",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "PATCH 33983548"
+        },
+        {
+          "id": "c5b14",
+          "text": "حیرت کی بات یہ ہے کہ یہ ورژن 18 June 2009 کا تھا، یعنی کافی پرانا۔ ذرائع کے مطابق نئے versions اس مسئلے سے متاثر معلوم نہیں ہیں۔",
+          "roman": "Hairat ki baat yeh hai ke yeh version 18 June 2009 ka tha, yani kafi purana. Zaraye ke mutabiq naye versions is masle se mutasir maloom nahin hain.",
+          "visual": {
+            "type": "clip",
+            "query": "old software box",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c5b15",
+          "text": "9 September 2001 کو 01:46:40 UTC پر Unix time کا نمبر 1000000000 ہوا، جسے Unix billennium کہا گیا۔",
+          "roman": "9 September 2001 ko 01:46:40 UTC par Unix time ka number 1000000000 hua, jise Unix billennium kaha gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "fireworks celebration night",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "1000000000 SECONDS"
+        },
+        {
+          "id": "c5b16",
+          "text": "کچھ programs timestamps text میں رکھتے تھے۔ sort کرنے پر 1 سے شروع ہونے والے نئے times، 9 سے شروع ہونے والے پرانے times سے پہلے آ گئے۔",
+          "roman": "Kuch programs timestamps text mein rakhte thay. sort karne par 1 se shuru hone wale naye times, 9 se shuru hone wale purane times se pehle aa gaye.",
+          "visual": {
+            "type": "clip",
+            "query": "sorting files folders",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c5b17",
+          "text": "اس سے KNode، KMail اور WordPerfect کے کچھ Filtrix filters متاثر ہوئے۔ زیادہ تر bugs cosmetic تھے، مگر WordPerfect کے لیے user community کو خود patch بنانا پڑا۔",
+          "roman": "Is se KNode, KMail aur WordPerfect ke kuch Filtrix filters mutasir hue. Zyada tar bugs cosmetic thay, magar WordPerfect ke liye user community ko khud patch banana pada.",
+          "visual": {
+            "type": "clip",
+            "query": "programmers collaborating office",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c5b18",
+          "text": "یہ سب مثالیں ایک ہی بات بتاتی ہیں۔ مسئلہ صرف موجودہ تاریخ کا نہیں، آنے والی تاریخوں کا بھی ہے۔ تو اصل خطرہ کہاں ہے؟",
+          "roman": "Yeh sab misalein ek hi baat batati hain. Masla sirf mojooda tareekh ka nahin, aane wali tareekhon ka bhi hai. To asal khatra kahan hai?",
+          "visual": {
+            "type": "clip",
+            "query": "city skyline night",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "Y2038 is not just a theoretical danger. A few small jolts have already happened. The first example is from May 2006, and it appeared in AOLserver software. The software had a special form of database request that was never supposed to time out. Instead of handling it separately, a stopgap approach was used: set a date very far in the future. By default configuration, requests timed out after at most one billion seconds. One billion seconds before the 2038 limit was 01:27:28 UTC on 13 May 2006. After that, the time-out date of requests sent went beyond the limit. The calculation overflowed and the date went into the past. As a result the software began to crash, and operators had to reduce the time-out in the configuration file.",
+        "The second example concerns certificates. Many self-signed CA certificates created on 32-bit systems can have an expiry beyond the rollover point. Such certificates do not work properly, and this affects HTTPS verification, for example VPNs and the sites that use them.",
+        "The third example is very recent. On 1 January 2022, the anti-malware component of Microsoft Exchange Server stopped working after an update. The update's version number was 220101001, meaning 22-01-01 and version 001. The software read it as 2201010001, which is larger than the 32-bit limit of 2147483647. As a result, affected Exchange servers did not run until the anti-malware functions were turned off. An automated fix was released on 5 January 2022.",
+        "The fourth example is Oracle Access Management version 10.1.4.3. The Identity Console created a cookie whose expiry was 500,000,000 seconds away. That is about 15 years and 312 days. After about 02:20:48 UTC on 17 March 2022, that date went beyond 19 January 2038. Then the gmtime_r call could not turn the number into a date, and exceptions began appearing in some searches. Oracle released patch 33983548 on 6 April 2022. Surprisingly, this version was from 18 June 2009, quite old. According to sources, newer versions do not appear to be affected.",
+        "On 9 September 2001 at 01:46:40 UTC, the Unix time number reached 1000000000, which was called the Unix billennium. Some programs stored timestamps as text. When sorted, new times beginning with 1 came before old times beginning with 9. This affected KNode, KMail and some Filtrix filters for WordPerfect. Most of the bugs were cosmetic, but for WordPerfect the user community had to create a patch itself.",
+        "All these examples say one thing: the problem is not only about the present date, but about future dates too. So where does the real danger lie?"
+      ]
+    },
+    {
+      "titleEn": "What Breaks First",
+      "titleRoman": "Sab Se Pehle Kya Tootega",
+      "covers": "Vulnerable systems: ext2/ext3/reiserFS inodes, databases, SQL UNIX_TIMESTAMP, Android 4 devices, PowerPC Macs, iPhone 5 on iOS 9, Windows 10 22H2 x86 jump to 2160, Visual Studio _gmtime32; embedded systems in cars (ABS, ESC), aircraft, routers, IP cameras; caveat that systems tracking only differences or not using dates are fine",
+      "words": 470,
+      "beats": [
+        {
+          "id": "c6b1",
+          "text": "تو سب سے پہلے کیا ٹوٹ سکتا ہے؟ ذرائع کے مطابق ہر وہ system خطرے میں ہے جو signed 32-bit time استعمال کرتا ہو۔ مکمل فہرست بنانا تقریباً ناممکن ہے۔",
+          "roman": "To sab se pehle kya toot sakta hai? Zaraye ke mutabiq har woh system khatre mein hai jo signed 32-bit time istemal karta ho. Mukammal fehrist banana taqriban namumkin hai.",
+          "visual": {
+            "type": "clip",
+            "query": "data center corridor",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c6b2",
+          "text": "اس کی وجہ یہ ہے کہ زیادہ تر implementations hardware کے word size جتنا signed integer رکھتے ہیں۔ اور بہت سے programs 32-bit compatibility mode میں لکھے جاتے ہیں۔",
+          "roman": "Is ki wajah yeh hai ke zyada tar implementations hardware ke word size jitna signed integer rakhte hain. Aur bohat se programs 32-bit compatibility mode mein likhe jate hain.",
+          "visual": {
+            "type": "clip",
+            "query": "rows of servers",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c6b3",
+          "text": "کچھ مشہور مثالیں معلوم ہیں۔ ext2، ext3 اور reiserFS جیسے file systems inodes میں 32 bits کا وقت رکھتے ہیں۔ اسی طرح 32-bit time fields والے databases بھی خطرے میں۔",
+          "roman": "Kuch mashhoor misalein maloom hain. ext2, ext3 aur reiserFS jaise file systems inodes mein 32 bits ka waqt rakhte hain. Isi tarah 32-bit time fields wale databases bhi khatre mein.",
+          "visual": {
+            "type": "clip",
+            "query": "hard drive spinning",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c6b4",
+          "text": "SQL جیسی database query languages میں UNIX_TIMESTAMP() جیسے commands بھی اسی فہرست میں آتے ہیں۔ MySQL کے 8.0.28 سے پرانے versions 19 January 2038 کے بعد 0 واپس دیں گے۔",
+          "roman": "SQL jaisi database query languages mein UNIX_TIMESTAMP() jaise commands bhi isi fehrist mein aate hain. MySQL ke 8.0.28 se purane versions 19 January 2038 ke baad 0 wapas dein ge.",
+          "visual": {
+            "type": "clip",
+            "query": "database code monitor",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "UNIX_TIMESTAMP() = 0"
+        },
+        {
+          "id": "c6b5",
+          "text": "اب devices کی طرف آئیے۔ Android 4 یا اس سے پرانے کئی 32-bit devices متاثر ہو سکتے ہیں، جیسے ZTE Blade، Google Nexus 7 اور 2012 کے کچھ Toshiba tablets۔",
+          "roman": "Ab devices ki taraf aaiye. Android 4 ya is se purane kai 32-bit devices mutasir ho sakte hain, jaise ZTE Blade, Google Nexus 7 aur 2012 ke kuch Toshiba tablets.",
+          "visual": {
+            "type": "clip",
+            "query": "android tablet screen",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "ANDROID 4 OR EARLIER"
+        },
+        {
+          "id": "c6b6",
+          "text": "PowerPC Macs پر Mac OS X Tiger کے دور میں system clock rollover time پر اٹک جائے گی۔ یہ bug El Capitan تک ٹھیک ہو چکا تھا۔",
+          "roman": "PowerPC Macs par Mac OS X Tiger ke daur mein system clock rollover time par atak jaye gi. Yeh bug El Capitan tak theek ho chuka tha.",
+          "visual": {
+            "type": "clip",
+            "query": "old computer desktop",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c6b7",
+          "text": "iPhone 5 جیسے 32-bit devices پر iOS 9 کے آس پاس unlock نہیں ہو سکے گا، اور lockscreen clock بھی نظر نہیں آئے گی۔",
+          "roman": "iPhone 5 jaise 32-bit devices par iOS 9 ke aas paas unlock nahin ho sake ga, aur lockscreen clock bhi nazar nahin aaye gi.",
+          "visual": {
+            "type": "clip",
+            "query": "smartphone lock screen",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c6b8",
+          "text": "Windows 10 version 22H2 پر 32-bit x86 device اگر rollover کے وقت بند ہو اور بعد میں چلے، تو clock چھلانگ لگا کر 12 April 2160 پر جا سکتی ہے۔",
+          "roman": "Windows 10 version 22H2 par 32-bit x86 device agar rollover ke waqt band ho aur baad mein chale, to clock chhalang laga kar 12 April 2160 par ja sakti hai.",
+          "visual": {
+            "type": "card",
+            "title": "12 APRIL 2160",
+            "text": "Windows 10 22H2 x86 clock can skip ahead to this date"
+          }
+        },
+        {
+          "id": "c6b9",
+          "text": "اور Windows settings کے date options میں کوئی selectable نمبر بھی نظر نہیں آتا۔ Visual Studio میں _gmtime32 بھی 19 January 2038 کو 00:00:00 پر roll over ہوتا ہے۔",
+          "roman": "Aur Windows settings ke date options mein koi selectable number bhi nazar nahin aata. Visual Studio mein _gmtime32 bhi 19 January 2038 ko 00:00:00 par roll over hota hai.",
+          "visual": {
+            "type": "clip",
+            "query": "software developer coding",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c6b10",
+          "text": "2005 سے پہلے کے Visual Studio versions میں _gmtime، _gmtime32 سے جڑا تھا۔ 32-bit builds میں Visual Studio 2019 تک _USE_32BIT_TIME_T سے یہی تعلق دوبارہ بنایا جا سکتا ہے۔",
+          "roman": "2005 se pehle ke Visual Studio versions mein _gmtime, _gmtime32 se jura tha. 32-bit builds mein Visual Studio 2019 tak _USE_32BIT_TIME_T se yahi taluq dobara banaya ja sakta hai.",
+          "visual": {
+            "type": "clip",
+            "query": "code editor typing",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c6b11",
+          "text": "اب سب سے مشکل حصہ: embedded systems۔ computer technology ہر 18 سے 24 مہینے میں بدلتی ہے، مگر embedded systems machine کی پوری عمر کے لیے بنتے ہیں۔",
+          "roman": "Ab sab se mushkil hissa: embedded systems. computer technology har 18 se 24 mahine mein badalti hai, magar embedded systems machine ki poori umar ke liye bante hain.",
+          "visual": {
+            "type": "clip",
+            "query": "electronics factory assembly",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "18-24 MONTH TECH CYCLE"
+        },
+        {
+          "id": "c6b12",
+          "text": "ہو سکتا ہے ان میں سے کچھ 2038 میں بھی چل رہے ہوں۔ انہیں update کرنا مشکل، اور بعض صورتوں میں ناممکن ہو سکتا ہے، یعنی پوری replacement درکار ہو۔",
+          "roman": "Ho sakta hai in mein se kuch 2038 mein bhi chal rahe hon. Unhein update karna mushkil, aur baaz soorton mein namumkin ho sakta hai, yani poori replacement darkar ho.",
+          "visual": {
+            "type": "clip",
+            "query": "old machinery factory",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c6b13",
+          "text": "گاڑیوں میں ABS، electronic stability control، traction control اور automatic four-wheel drive جیسے systems embedded computers استعمال کرتے ہیں۔ aircraft میں inertial guidance اور GPS receivers بھی۔",
+          "roman": "Gariyon mein ABS, electronic stability control, traction control aur automatic four-wheel drive jaise systems embedded computers istemal karte hain. aircraft mein inertial guidance aur GPS receivers bhi.",
+          "visual": {
+            "type": "clip",
+            "query": "car dashboard driving",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c6b14",
+          "text": "cell phones، routers، wireless access points اور IP cameras درست وقت اور تاریخ پر انحصار کرتے ہیں، اور ان میں سے بہت سے Unix جیسے systems پر مبنی ہیں۔",
+          "roman": "cell phones, routers, wireless access points aur IP cameras durust waqt aur tareekh par inhisar karte hain, aur in mein se bohat se Unix jaise systems par mabni hain.",
+          "visual": {
+            "type": "clip",
+            "query": "security camera building",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "ROUTERS AND IP CAMERAS"
+        },
+        {
+          "id": "c6b15",
+          "text": "لیکن ہر embedded system خطرے میں نہیں۔ بہت سوں کو تاریخ چاہیے ہی نہیں، اور جو صرف وقتوں کا فرق ناپتے ہیں، انہیں بڑا مسئلہ نہیں ہوتا۔",
+          "roman": "Lekin har embedded system khatre mein nahin. Bohat son ko tareekh chahiye hi nahin, aur jo sirf waqton ka farq naapte hain, unhein bara masla nahin hota.",
+          "visual": {
+            "type": "clip",
+            "query": "engineer testing device",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c6b16",
+          "text": "ذرائع کے مطابق CARB جیسے legislated standards پر مبنی automotive diagnostics اسی category میں آتی ہیں۔ یعنی خطرہ ہر جگہ نہیں، مخصوص جگہوں پر ہے۔",
+          "roman": "Zaraye ke mutabiq CARB jaise legislated standards par mabni automotive diagnostics isi category mein aati hain. Yani khatra har jagah nahin, makhsoos jagahon par hai.",
+          "visual": {
+            "type": "clip",
+            "query": "car diagnostic mechanic",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c6b17",
+          "text": "دوستو، اب تک ہم نے دیکھا کہ خطرہ پرانے devices، پرانے software اور embedded systems میں ہے۔ مگر جب مسئلہ معلوم ہے تو بس ٹھیک کیوں نہیں کر دیتے؟",
+          "roman": "Dosto, ab tak hum ne dekha ke khatra purane devices, purane software aur embedded systems mein hai. Magar jab masla maloom hai to bas theek kyun nahin kar dete?",
+          "visual": {
+            "type": "clip",
+            "query": "aircraft cockpit instruments",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "So what can break first? According to sources, every system that uses signed 32-bit time is at risk. Making a complete list is almost impossible. The reason is that most implementations use a signed integer the size of the hardware word, and many programs are written in 32-bit compatibility mode.",
+        "Some well-known examples are known. File systems such as ext2, ext3 and reiserFS keep 32-bit time in inodes. Databases with 32-bit time fields are also at risk. Commands such as UNIX_TIMESTAMP() in database query languages like SQL fall on this list too. MySQL versions older than 8.0.28 will return 0 after 19 January 2038.",
+        "Now to devices. Many 32-bit devices running Android 4 or earlier may be affected, such as the ZTE Blade, Google Nexus 7 and some 2012 Toshiba tablets. On PowerPC Macs in the Mac OS X Tiger era, the system clock gets stuck at the rollover time. That bug had been fixed by El Capitan. 32-bit devices like the iPhone 5 around iOS 9 will not be able to unlock, and the lockscreen clock will not appear either.",
+        "On Windows 10 version 22H2, if a 32-bit x86 device is shut down at the rollover and started later, the clock can jump to 12 April 2160. Also, no selectable number appears in the date options in Windows settings. In Visual Studio, _gmtime32 also rolls over at 00:00:00 on 19 January 2038. In Visual Studio versions before 2005, _gmtime was tied to _gmtime32. In 32-bit builds up to Visual Studio 2019, this link can be recreated with _USE_32BIT_TIME_T.",
+        "Now the hardest part: embedded systems. Computer technology changes every 18 to 24 months, but embedded systems are built to last the machine's whole life. Some of them may still be running in 2038. Updating them is hard, and in some cases may be impossible, meaning a full replacement is needed. In cars, systems such as ABS, electronic stability control, traction control and automatic four-wheel drive use embedded computers. In aircraft, so do inertial guidance and GPS receivers. Cell phones, routers, wireless access points and IP cameras depend on correct time and date, and many of them are based on Unix-like systems.",
+        "But not every embedded system is at risk. Many do not need the date at all, and those that only measure differences between times do not have a big problem. According to sources, automotive diagnostics based on legislated standards such as CARB fall into this category. So the danger is not everywhere, but in specific places.",
+        "So far we have seen that the danger lies in old devices, old software and embedded systems. But if the problem is known, why not simply fix it?"
+      ]
+    },
+    {
+      "titleEn": "Why There Is No Easy Fix",
+      "titleRoman": "Aasaan Hal Kyun Nahin",
+      "covers": "No universal solution; changing time_t breaks compatibility; unsigned 32-bit extends to 2106 but breaks pre-1970 dates; 64-bit changes struct layouts and ABI; tm_year limit; embedded systems hard or impossible to upgrade; QNX 6 unsigned",
+      "words": 380,
+      "beats": [
+        {
+          "id": "c7b1",
+          "text": "جواب یہ ہے کہ Year 2038 problem کا کوئی universal solution موجود ہی نہیں ہے۔ کئی حل موجود ہیں، مگر ہر حل کے ساتھ compatibility کے مسائل جڑے ہیں۔",
+          "roman": "Jawab yeh hai ke Year 2038 problem ka koi universal solution maujood hi nahin hai. Kai hal maujood hain, magar har hal ke saath compatibility ke masail jure hain.",
+          "visual": {
+            "type": "clip",
+            "query": "computer code screen",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "factFix": "Overgeneralization. The sources say there is no universal solution, but not that every system has its own story or that every fix brings new difficulties."
+        },
+        {
+          "id": "c7b2",
+          "text": "پہلے C language کی مثال لیتے ہیں۔ وہاں وقت کو time_t نام کا data type سنبھالتا ہے، اور اس کی definition بدلنا آسان نہیں۔",
+          "roman": "Pehle C language ki misaal lete hain. Wahan waqt ko time_t naam ka data type sambhalta hai, aur is ki definition badalna aasan nahin.",
+          "visual": {
+            "type": "clip",
+            "query": "programmer typing keyboard",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c7b3",
+          "text": "وجہ یہ ہے کہ جن applications میں تاریخ اور وقت کی representation signed 32-bit time_t پر منحصر ہے، وہ بدلاؤ سے ٹوٹ سکتی ہیں۔",
+          "roman": "Wajah yeh hai ke jin applications mein tareekh aur waqt ki representation signed 32-bit time_t par munhasir hai, woh badlao se toot sakti hain.",
+          "visual": {
+            "type": "clip",
+            "query": "binary code digital",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c7b4",
+          "text": "تو پہلا خیال آتا ہے: time_t کو unsigned 32-bit بنا دیتے ہیں۔ اس سے range بڑھ کر 2106 تک پہنچ جاتی ہے۔",
+          "roman": "To pehla khayal aata hai: time_t ko unsigned 32-bit bana dete hain. Is se range barh kar 2106 tak pohanch jati hai.",
+          "visual": {
+            "type": "clip",
+            "query": "calendar pages flipping",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "RANGE TO 2106"
+        },
+        {
+          "id": "c7b5",
+          "text": "آخری تاریخ 7 February 2106 کو 06:28:15 UTC بنتی ہے، یعنی تقریباً 68 سال کی مزید مہلت۔ مگر اس کی قیمت کیا ہوگی؟",
+          "roman": "Aakhri tareekh 7 February 2106 ko 06:28:15 UTC banti hai, yaani taqreeban 68 saal ki mazeed mohlat. Magar is ki qeemat kya hogi?",
+          "visual": {
+            "type": "clip",
+            "query": "clock ticking close",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c7b6",
+          "text": "قیمت یہ ہے کہ 1970 سے پہلے کی تاریخیں negative numbers سے ظاہر ہوتی ہیں۔ unsigned میں negative نہیں ہوتا، تو ایسی تاریخیں سنبھالنے والے programs متاثر ہوں گے۔",
+          "roman": "Qeemat yeh hai ke 1970 se pehle ki tareekhein negative numbers se zahir hoti hain. unsigned mein negative nahin hota, to aisi tareekhein sambhalne wale programs mutasir honge.",
+          "visual": {
+            "type": "clip",
+            "query": "old documents desk",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c7b7",
+          "text": "دوسرا راستہ ہے time_t کو 64 bits کا کر دینا۔ لیکن موجودہ system میں یہ structures کی layout اور functions کا binary interface بدل دیتا ہے۔",
+          "roman": "Doosra rasta hai time_t ko 64 bits ka kar dena. Lekin mojooda system mein yeh structures ki layout aur functions ka binary interface badal deta hai.",
+          "visual": {
+            "type": "clip",
+            "query": "circuit board closeup",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "64-BIT TIME_T"
+        },
+        {
+          "id": "c7b8",
+          "text": "سادہ لفظوں میں، پرانا compiled code ایک طے شدہ شکل کی توقع رکھتا ہے۔ شکل بدلی تو دونوں طرف کی باتیں آپس میں میل نہیں کھاتیں۔",
+          "roman": "Saada lafzon mein, purana compiled code ek tay shuda shakal ki tawaqqo rakhta hai. Shakal badli to dono taraf ki baatein aapas mein mail nahin khatin.",
+          "visual": {
+            "type": "clip",
+            "query": "whiteboard diagram",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c7b9",
+          "text": "اور 64-bit hardware پر بھی ایک کونا باقی ہے۔ ان operating systems پر بھی software 32-bit integers سے timestamps سنبھال سکتا ہے۔",
+          "roman": "Aur 64-bit hardware par bhi ek kona baqi hai. In operating systems par bhi software 32-bit integers se timestamps sambhal sakta hai.",
+          "visual": {
+            "type": "clip",
+            "query": "engineer laptop office",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c7b10",
+          "text": "ایک اور حد tm_year میں ہے۔ یہ signed 32-bit integer ہے جو 1900 سے گنتی شروع کرتا ہے، اس لیے سال کی زیادہ سے زیادہ قیمت 2,147,485,547 بنتی ہے۔",
+          "roman": "Ek aur hadd tm_year mein hai. Yeh signed 32-bit integer hai jo 1900 se ginti shuru karta hai, is liye saal ki zyada se zyada qeemat 2,147,485,547 banti hai.",
+          "visual": {
+            "type": "clip",
+            "query": "numbers scrolling screen",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c7b11",
+          "text": "اب embedded systems کا مسئلہ۔ یہ مشینیں اس مقصد سے بنتی ہیں کہ جس machine کا حصہ ہوں، اس کی پوری عمر چلیں۔",
+          "roman": "Ab embedded systems ka masla. Yeh masheenein is maqsad se banti hain ke jis machine ka hissa hon, is ki poori umar chalein.",
+          "visual": {
+            "type": "clip",
+            "query": "car dashboard driving",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c7b12",
+          "text": "جبکہ عام computer technology ہر 18 سے 24 مہینے میں نئی generation دیکھ لیتی ہے۔ یعنی ممکن ہے 2038 میں بھی ان میں سے کچھ systems چل رہے ہوں۔",
+          "roman": "Jabke aam computer technology har 18 se 24 mahine mein nayi generation dekh leti hai. Yaani mumkin hai 2038 mein bhi in mein se kuch systems chal rahe hon.",
+          "visual": {
+            "type": "clip",
+            "query": "factory machinery",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "18–24 MONTHS"
+        },
+        {
+          "id": "c7b13",
+          "text": "ان کا software update کرنا مشکل ہو سکتا ہے، اور بعض صورتوں میں ناممکن۔ پھر آخری راستہ صرف replacement بچتا ہے، اگر 32-bit کی حد ٹھیک کرنی ہو۔",
+          "roman": "In ka software update karna mushkil ho sakta hai, aur baaz soorton mein na-mumkin. Phir aakhri rasta sirf replacement bachta hai, agar 32-bit ki hadd theek karni ho.",
+          "visual": {
+            "type": "clip",
+            "query": "router blinking lights",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c7b14",
+          "text": "یہاں ایک دلچسپ بات اور ہے۔ Unix time کے signed یا unsigned ہونے پر شروع میں بحث رہی، اور آخر میں consensus signed کے حق میں بنا۔",
+          "roman": "Yahan ek dilchasp baat aur hai. Unix time ke signed ya unsigned hone par shuru mein behas rahi, aur aakhir mein consensus signed ke haq mein bana.",
+          "visual": {
+            "type": "clip",
+            "query": "office meeting discussion",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c7b15",
+          "text": "پھر بھی QNX operating system کے version 6 کا software development platform unsigned 32-bit time_t استعمال کرتا ہے، جبکہ پرانے releases signed type رکھتے تھے۔",
+          "roman": "Phir bhi QNX operating system ke version 6 ka software development platform unsigned 32-bit time_t istemal karta hai, jabke purane releases signed type rakhte thay.",
+          "visual": {
+            "type": "clip",
+            "query": "data center corridor",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "QNX 6 UNSIGNED"
+        },
+        {
+          "id": "c7b16",
+          "text": "یعنی دنیا میں ایک طریقہ نہیں چلتا۔ تو کیا انجینئرز ہاتھ پر ہاتھ رکھ کر بیٹھے ہیں؟ بالکل نہیں۔ اصل دوڑ تو کئی سال پہلے شروع ہو چکی تھی۔",
+          "roman": "Yaani duniya mein ek tareeqa nahin chalta. To kya engineers haath par haath rakh kar baithe hain? Bilkul nahin. Asal dour to kai saal pehle shuru ho chuki thi.",
+          "visual": {
+            "type": "clip",
+            "query": "airplane cockpit instruments",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "The answer is that there is no universal solution to the Year 2038 problem. Several fixes exist, but each comes with compatibility problems. Take the C language first. There, time is handled by a data type called time_t, and changing its definition is not easy. Applications whose date and time representation depends on a signed 32-bit time_t can break from the change.",
+        "The first idea is to make time_t an unsigned 32-bit type. That extends the range to 2106. The last date becomes 06:28:15 UTC on 7 February 2106, about 68 more years of time. But what is the cost? Dates before 1970 are represented by negative numbers, and unsigned has no negatives, so programs that handle such dates would be affected.",
+        "The second path is to make time_t 64 bits. But on an existing system this changes the layout of structures and the binary interface of functions. Put simply, old compiled code expects a fixed shape. If the shape changes, the two sides no longer match. And even on 64-bit hardware one corner remains: on these operating systems too, software can handle timestamps with 32-bit integers.",
+        "Another limit is in tm_year. It is a signed 32-bit integer that counts from 1900, so the maximum value of the year works out to 2,147,485,547.",
+        "Now the embedded systems problem. These machines are built to last the whole life of the machine they are part of, while ordinary computer technology sees a new generation every 18 to 24 months. So it is possible that some of these systems will still be running in 2038. Updating their software can be hard, and in some cases impossible. Then the only route left is replacement, if the 32-bit limit is to be fixed.",
+        "There is another interesting point. At first there was debate over whether Unix time should be signed or unsigned, and in the end consensus formed in favor of signed. Even so, the software development platform for version 6 of the QNX operating system uses an unsigned 32-bit time_t, while older releases kept the signed type. So the world does not follow a single approach.",
+        "So are engineers sitting with folded hands? Not at all. The real race began many years ago."
+      ]
+    },
+    {
+      "titleEn": "The Engineers' Race",
+      "titleRoman": "Engineers Ki Dour",
+      "covers": "Implemented fixes: Ruby 1.9.2, NetBSD 6.0 with compat layer, OpenBSD 5.5, Linux 5.6 on 32-bit, glibc 2.34 _TIME_BITS, FreeBSD except i386, x32 ABI, NFSv4, ext4 to 2446, XFS big timestamps to 2486, MySQL 8.0.28, MariaDB 11.5.1, Visual C++ 2005 64-bit time_t, Windows FILETIME to 30828, Java/JavaScript, 64-bit lasting 292 billion years, alternatives like TAI64",
+      "words": 470,
+      "beats": [
+        {
+          "id": "c8b1",
+          "text": "تو دوستو، اب آتے ہیں اچھی خبر پر۔ مختلف software اور operating systems نے اس مسئلے کے خلاف اپنے اپنے fixes پہلے ہی نکال لیے ہیں۔",
+          "roman": "To dosto, ab aate hain achi khabar par. Mukhtalif software aur operating systems ne is masle ke khilaf apne apne fixes pehle hi nikal liye hain.",
+          "visual": {
+            "type": "clip",
+            "query": "programmer coding night",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c8b2",
+          "text": "Ruby version 1.9.2 سے شروعات کرتے ہیں، جو 18 August 2010 کو release ہوا۔ اس نے 32-bit time_t والے systems پر وقت 64-bit integer میں رکھنا شروع کیا۔",
+          "roman": "Ruby version 1.9.2 se shuruaat karte hain, jo 18 August 2010 ko release hua. Is ne 32-bit time_t wale systems par waqt 64-bit integer mein rakhna shuru kiya.",
+          "visual": {
+            "type": "clip",
+            "query": "laptop terminal code",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c8b3",
+          "text": "NetBSD نے version 6.0 میں، جو October 2012 میں آیا، 32-bit اور 64-bit دونوں architectures کے لیے 64-bit time_t اپنا لیا۔",
+          "roman": "NetBSD ne version 6.0 mein, jo October 2012 mein aaya, 32-bit aur 64-bit dono architectures ke liye 64-bit time_t apna liya.",
+          "visual": {
+            "type": "clip",
+            "query": "computer chip macro",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "64-BIT TIME_T"
+        },
+        {
+          "id": "c8b4",
+          "text": "پرانے NetBSD release کے لیے compile ہوئی applications binary compatibility layer کے ذریعے چلتی ہیں، لیکن وہ پھر بھی Y2038 problem کا شکار رہیں گی۔",
+          "roman": "Purane NetBSD release ke liye compile hui applications binary compatibility layer ke zariye chalti hain, lekin woh phir bhi Y2038 problem ka shikaar rahengi.",
+          "visual": {
+            "type": "clip",
+            "query": "software developer desk",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c8b5",
+          "text": "OpenBSD نے May 2014 میں version 5.5 کے ساتھ یہی کیا، لیکن بغیر compatibility layer کے۔ اس لیے 32-bit time_t مانگنے والی applications ٹوٹ بھی سکتی ہیں۔",
+          "roman": "OpenBSD ne May 2014 mein version 5.5 ke saath yehi kiya, lekin baghair compatibility layer ke. Is liye 32-bit time_t mangne wali applications toot bhi sakti hain.",
+          "visual": {
+            "type": "clip",
+            "query": "hard drive data",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c8b6",
+          "text": "Linux نے شروع میں 64-bit time_t صرف 64-bit architectures کے لیے رکھا تھا، کیونکہ pure 32-bit ABI کو backward compatibility کی وجہ سے نہیں بدلا گیا۔",
+          "roman": "Linux ne shuru mein 64-bit time_t sirf 64-bit architectures ke liye rakha tha, kyunke pure 32-bit ABI ko backward compatibility ki wajah se nahin badla gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "server room racks",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c8b7",
+          "text": "پھر 2020 کے version 5.6 سے 32-bit architectures پر بھی 64-bit time_t support ہونے لگی۔ یہ زیادہ تر embedded Linux systems کی خاطر کیا گیا۔",
+          "roman": "Phir 2020 ke version 5.6 se 32-bit architectures par bhi 64-bit time_t support hone lagi. Yeh zyada tar embedded Linux systems ki khatir kiya gaya.",
+          "visual": {
+            "type": "clip",
+            "query": "circuit board closeup",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c8b8",
+          "text": "GNU C Library میں version 2.34 سے، جو August 2021 میں آیا، 32-bit platforms پر 64-bit time_t کی support شامل ہوئی۔",
+          "roman": "GNU C Library mein version 2.34 se, jo August 2021 mein aaya, 32-bit platforms par 64-bit time_t ki support shamil hui.",
+          "visual": {
+            "type": "clip",
+            "query": "cloud data servers",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "GLIBC 2.34"
+        },
+        {
+          "id": "c8b9",
+          "text": "اسے چالو کرنے کے لیے compile کرتے وقت _TIME_BITS macro کو 64 define کیا جاتا ہے۔ FreeBSD بھی 64-bit time_t رکھتا ہے، سوائے 32-bit i386 کے۔",
+          "roman": "Ise chalu karne ke liye compile karte waqt _TIME_BITS macro ko 64 define kiya jata hai. FreeBSD bhi 64-bit time_t rakhta hai, siwaye 32-bit i386 ke.",
+          "visual": {
+            "type": "clip",
+            "query": "team collaboration office",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c8b10",
+          "text": "Network File System version 4 نے December 2000 سے اپنی time fields میں 64-bit seconds رکھے ہیں۔ جبکہ version 3 میں unsigned 32-bit seconds ہیں۔",
+          "roman": "Network File System version 4 ne December 2000 se apni time fields mein 64-bit seconds rakhe hain. Jabke version 3 mein unsigned 32-bit seconds hain.",
+          "visual": {
+            "type": "clip",
+            "query": "network cables switch",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c8b11",
+          "text": "ext4 filesystem میں اگر inode 128 bytes سے بڑا ہو تو ہر timestamp کے لیے اضافی field ملتی ہے، اور range سال 2446 تک پہنچ جاتی ہے۔",
+          "roman": "ext4 filesystem mein agar inode 128 bytes se bara ho to har timestamp ke liye izafi field milti hai, aur range saal 2446 tak pohanch jati hai.",
+          "visual": {
+            "type": "clip",
+            "query": "data storage drives",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c8b12",
+          "text": "XFS filesystem میں Linux 5.10 سے optional big timestamps feature آیا، جو range کو سال 2486 تک لے جاتا ہے۔",
+          "roman": "XFS filesystem mein Linux 5.10 se optional big timestamps feature aaya, jo range ko saal 2486 tak le jata hai.",
+          "visual": {
+            "type": "clip",
+            "query": "digital clock numbers",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "XFS TO YEAR 2486"
+        },
+        {
+          "id": "c8b13",
+          "text": "Databases میں MySQL 8.0.28، جو January 2022 میں آیا، کے functions FROM_UNIXTIME، UNIX_TIMESTAMP اور CONVERT_TZ ان platforms پر 64-bit values سنبھالتے ہیں جو انہیں support کرتے ہیں۔",
+          "roman": "Databases mein MySQL 8.0.28, jo January 2022 mein aaya, ke functions FROM_UNIXTIME, UNIX_TIMESTAMP aur CONVERT_TZ un platforms par 64-bit values sambhalte hain jo unhein support karte hain.",
+          "visual": {
+            "type": "clip",
+            "query": "database screen scrolling",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c8b14",
+          "text": "پرانے versions میں built-in function UNIX_TIMESTAMP 19 January 2038 کے 03:14:07 UTC کے بعد 0 لوٹائے گا۔ MariaDB 11.5.1 نے May 2024 میں range 2106 تک بڑھا دی۔",
+          "roman": "Purane versions mein built-in function UNIX_TIMESTAMP 19 January 2038 ke 03:14:07 UTC ke baad 0 lautayega. MariaDB 11.5.1 ne May 2024 mein range 2106 tak barha di.",
+          "visual": {
+            "type": "clip",
+            "query": "analytics dashboard monitor",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c8b15",
+          "text": "Microsoft کی طرف Visual C++ 2005 سے CRT 64-bit time_t استعمال کرتا ہے، جب تک _USE_32BIT_TIME_T macro define نہ ہو۔ Windows API خود اس bug سے متاثر نہیں۔",
+          "roman": "Microsoft ki taraf Visual C++ 2005 se CRT 64-bit time_t istemal karta hai, jab tak _USE_32BIT_TIME_T macro define na ho. Windows API khud is bug se mutasir nahin.",
+          "visual": {
+            "type": "clip",
+            "query": "city traffic night",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c8b16",
+          "text": "دراصل Windows اندر سے وقت کو 1 January 1601 سے 100-nanosecond intervals کی گنتی میں 64-bit signed integer میں رکھتا ہے، جو year 30,828 تک overflow نہیں ہوگا۔",
+          "roman": "Darasal Windows andar se waqt ko 1 January 1601 se 100-nanosecond intervals ki ginti mein 64-bit signed integer mein rakhta hai, jo year 30,828 tak overflow nahin hoga.",
+          "visual": {
+            "type": "clip",
+            "query": "fiber optic cables",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "WINDOWS: YEAR 30,828"
+        },
+        {
+          "id": "c8b17",
+          "text": "Java اور JavaScript 1 January 1970 سے milliseconds کو 64-bit signed integer میں رکھتے ہیں، جو اگلے 292 million سال تک درست چلے گا۔",
+          "roman": "Java aur JavaScript 1 January 1970 se milliseconds ko 64-bit signed integer mein rakhte hain, jo agle 292 million saal tak durust chalega.",
+          "visual": {
+            "type": "clip",
+            "query": "university lecture hall",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c8b18",
+          "text": "64-bit signed integer، جو seconds میں گنے تو تقریباً 292 billion سال بعد overflow ہوگا۔ یہ کائنات کی موجودہ تخمینی عمر سے تقریباً 21 گنا زیادہ ہے۔",
+          "roman": "64-bit signed integer, jo seconds mein gine to taqreeban 292 billion saal baad overflow hoga. Yeh kainat ki mojooda takhmini umar se taqreeban 21 guna zyada hai.",
+          "visual": {
+            "type": "card",
+            "title": "292 BILLION YEARS",
+            "text": "64-bit signed time_t overflow"
+          }
+        },
+        {
+          "id": "c8b19",
+          "text": "TAI64 بھی ایک متبادل ہے۔ یہ International Atomic Time standard کا implementation ہے، اور دوسری نئی representations leap seconds جیسے مسائل بھی حل کرنا چاہتی ہیں۔",
+          "roman": "TAI64 bhi ek mutabadil hai. Yeh International Atomic Time standard ka implementation hai, aur doosri nayi representations leap seconds jaise masail bhi hal karna chahti hain.",
+          "visual": {
+            "type": "clip",
+            "query": "stars galaxy space",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c8b20",
+          "text": "تو بظاہر کام ہو رہا ہے۔ لیکن سوال یہ ہے کہ جو software پرانی شکل میں compile ہو چکا، اس کا کیا ہوگا؟ اگلے حصے میں دیکھتے ہیں۔",
+          "roman": "To bazahir kaam ho raha hai. Lekin sawal yeh hai ke jo software purani shakal mein compile ho chuka, is ka kya hoga? Agle hisse mein dekhte hain.",
+          "visual": {
+            "type": "clip",
+            "query": "old computer lab",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "Now for the good news. Various software projects and operating systems have already released their own fixes for this problem. Let's start with Ruby version 1.9.2, released on 18 August 2010. It began storing time in a 64-bit integer on systems with a 32-bit time_t.",
+        "NetBSD adopted a 64-bit time_t for both 32-bit and 64-bit architectures in version 6.0, which came out in October 2012. Applications compiled for older NetBSD releases run through a binary compatibility layer, but they will still suffer from the Y2038 problem. OpenBSD did the same in May 2014 with version 5.5, but without a compatibility layer, so applications that expect a 32-bit time_t may break.",
+        "Linux at first kept 64-bit time_t only for 64-bit architectures, because the purely 32-bit ABI was not changed, for backward compatibility. Then from version 5.6 in 2020, 32-bit architectures also began to support a 64-bit time_t. This was done mostly for the sake of embedded Linux systems. In the GNU C Library, support for a 64-bit time_t on 32-bit platforms arrived with version 2.34, released in August 2021. To enable it, the _TIME_BITS macro is defined as 64 at compile time. FreeBSD also uses a 64-bit time_t, except on 32-bit i386.",
+        "Network File System version 4 has had 64-bit seconds in its time fields since December 2000, while version 3 has unsigned 32-bit seconds. In the ext4 filesystem, if the inode is larger than 128 bytes, each timestamp gets an extra field, and the range reaches the year 2446. The XFS filesystem gained an optional big timestamps feature from Linux 5.10, which extends the range to the year 2486.",
+        "Among databases, the functions FROM_UNIXTIME, UNIX_TIMESTAMP and CONVERT_TZ in MySQL 8.0.28, which came out in January 2022, handle 64-bit values on platforms that support them. In older versions, the built-in function UNIX_TIMESTAMP will return 0 after 03:14:07 UTC on 19 January 2038. MariaDB 11.5.1 extended the range to 2106 in May 2024.",
+        "On the Microsoft side, since Visual C++ 2005 the CRT has used a 64-bit time_t, unless the _USE_32BIT_TIME_T macro is defined. The Windows API itself is not affected by this bug. Internally, Windows stores time as a 64-bit signed integer counting 100-nanosecond intervals since 1 January 1601, which will not overflow until the year 30,828.",
+        "Java and JavaScript store milliseconds since 1 January 1970 in a 64-bit signed integer, which will work correctly for the next 292 million years. A 64-bit signed integer counted in seconds will overflow after about 292 billion years. That is about 21 times the current estimated age of the universe. TAI64 is another alternative. It is an implementation of the International Atomic Time standard, and other newer representations also aim to solve issues such as leap seconds.",
+        "So on the surface, work is going on. But the question is: what about software that has already been compiled in the old form? Let's look at that in the next part."
+      ]
+    },
+    {
+      "titleEn": "What We Learned and What Remains Open",
+      "titleRoman": "Humne Kya Seekha, Kya Baqi Hai",
+      "covers": "Conclusion: legacy and embedded systems the main risk, old compiled apps still vulnerable, leap second abolition in 2026 note, lessons from Y2K about preparation vs hype, open questions; request to like and subscribe",
+      "words": 380,
+      "beats": [
+        {
+          "id": "c9b1",
+          "text": "Year 2038 problem کا سب سے بڑا خطرہ legacy اور embedded systems میں ہے، یعنی ان میں جو کم یا کبھی update نہیں ہوتے۔",
+          "roman": "Year 2038 problem ka sab se bara khatra legacy aur embedded systems mein hai, yaani un mein jo kam ya kabhi update nahin hote.",
+          "visual": {
+            "type": "clip",
+            "query": "dusty old electronics",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c9b2",
+          "text": "جدید systems اور software updates signed 64-bit integers پر جا رہے ہیں۔ مگر ایک بات یاد رکھنی چاہیے کہ پرانے compiled applications اب بھی کمزور رہ سکتی ہیں۔",
+          "roman": "Jadeed systems aur software updates signed 64-bit integers par ja rahe hain. Magar ek baat yaad rakhni chahiye ke purane compiled applications ab bhi kamzor reh sakti hain.",
+          "visual": {
+            "type": "clip",
+            "query": "modern office computers",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c9b3",
+          "text": "اور 64-bit operating system بھی مکمل ضمانت نہیں۔ اگر software اندر 32-bit integers میں timestamps رکھے، تو مسئلہ وہاں پھر زندہ ہو جاتا ہے۔",
+          "roman": "Aur 64-bit operating system bhi mukammal zamanat nahin. Agar software andar 32-bit integers mein timestamps rakhe, to masla wahan phir zinda ho jata hai.",
+          "visual": {
+            "type": "clip",
+            "query": "code review monitor",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "OLD APPS STILL AT RISK"
+        },
+        {
+          "id": "c9b4",
+          "text": "ذرائع کے مطابق 2026 میں CGPM کی Resolution 5 نے civil time میں leap seconds ختم کرنے کا فیصلہ کیا، جو 20 May 2027 سے نافذ ہوگا۔",
+          "roman": "Zaraye ke mutabiq 2026 mein CGPM ki Resolution 5 ne civil time mein leap seconds khatam karne ka faisla kiya, jo 20 May 2027 se nafiz hoga.",
+          "visual": {
+            "type": "clip",
+            "query": "atomic clock laboratory",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c9b5",
+          "text": "اس کے بعد UTC، TAI سے 37 seconds کے مستقل فرق پر رہے گا، جب تک مستقبل میں کبھی leap hour کی ضرورت نہ پڑے۔",
+          "roman": "Is ke baad UTC, TAI se 37 seconds ke mustaqil farq par rahega, jab tak mustaqbil mein kabhi leap hour ki zaroorat na pare.",
+          "visual": {
+            "type": "clip",
+            "query": "wall clock closeup",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c9b6",
+          "text": "ذرائع کے مطابق امکان ہے کہ Unix time کو آئندہ اسی نئے UTC کے حساب سے define کیا جائے گا۔ یعنی پیمانہ بھی بدل رہا ہے۔",
+          "roman": "Zaraye ke mutabiq imkaan hai ke Unix time ko aainda isi naye UTC ke hisab se define kiya jaye ga. Yaani paimana bhi badal raha hai.",
+          "visual": {
+            "type": "clip",
+            "query": "time lapse night sky",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c9b7",
+          "text": "اب Y2K سے سبق لیتے ہیں۔ اس کی تیاری پر غالباً 300 billion dollars سے زیادہ خرچ ہوئے، اور نتیجے میں 1 January 2000 کو زیادہ تر مسائل معمولی رہے۔",
+          "roman": "Ab Y2K se sabaq lete hain. Is ki tayyari par ghaliban 300 billion dollars se zyada kharch hue, aur nateeje mein 1 January 2000 ko zyada tar masail mamooli rahe.",
+          "visual": {
+            "type": "clip",
+            "query": "1999 office beige computers",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "highlight": "OVER $300 BILLION"
+        },
+        {
+          "id": "c9b8",
+          "text": "اس پر دو نظریے ہیں۔ ایک کے مطابق مسائل اس لیے کم رہے کہ تیاری بروقت ہوئی۔ دوسرے کے مطابق شروع سے خطرہ بڑھا چڑھا کر پیش کیا گیا تھا۔",
+          "roman": "Is par do nazariye hain. Ek ke mutabiq masail is liye kam rahe ke tayyari barwaqt hui. Doosre ke mutabiq shuru se khatra barha chara kar pesh kiya gaya tha.",
+          "visual": {
+            "type": "clip",
+            "query": "newspaper headlines stack",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c9b9",
+          "text": "International Data Corporation کا اندازہ تھا کہ امریکہ نے شاید 40 billion dollars ضائع کیے۔ مگر کئی ممالک کم کوشش کے باوجود معمولی مسائل تک محدود رہے۔",
+          "roman": "International Data Corporation ka andaza tha ke America ne shayad 40 billion dollars zaya kiye. Magar kai mumalik kam koshish ke bawajood mamooli masail tak mehdood rahe.",
+          "visual": {
+            "type": "clip",
+            "query": "stock market screens",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c9b10",
+          "text": "Date windowing جیسے عارضی حل نے 2020 میں نئی لہر پیدا کی۔ New York City کے parking meters credit cards لینے سے انکار کرنے لگے۔",
+          "roman": "Date windowing jaise aarzi hal ne 2020 mein nayi lehar paida ki. New York City ke parking meters credit cards lene se inkaar karne lage.",
+          "visual": {
+            "type": "clip",
+            "query": "parking meter street",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c9b11",
+          "text": "windowing مستقل حل نہیں تھی۔ ذرائع یہ بھی بتاتے ہیں کہ Unix دور میں تاریخیں 32-bit word میں بچانے کا رواج بھی اسی طرح کے Y2K38 مسئلے کا سبب بنا۔",
+          "roman": "windowing mustaqil hal nahin thi. Zaraye yeh bhi batate hain ke Unix daur mein tareekhein 32-bit word mein bachane ka riwaj bhi isi tarah ke Y2K38 masle ka sabab bana.",
+          "visual": {
+            "type": "clip",
+            "query": "magnetic tape mainframe",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          },
+          "factFix": "Overstated causation. The source says saving space on stored dates persisted into the Unix era and causes a similar Y2K38 problem. It does not say this habit alone was the cause."
+        },
+        {
+          "id": "c9b12",
+          "text": "Y2K میں کئی ممالک نے coordination اور contingency plans پر کام کیا، اور کچھ experts کا ماننا ہے کہ اسی تیاری نے بڑے مسائل کو روکا۔",
+          "roman": "Y2K mein kai mumalik ne coordination aur contingency plans par kaam kiya, aur kuch experts ka manna hai ke isi tayyari ne bare masail ko roka.",
+          "visual": {
+            "type": "clip",
+            "query": "control room monitors",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c9b13",
+          "text": "تو کھلے سوال کیا ہیں؟ دنیا میں کتنے legacy اور embedded systems ابھی چل رہے ہیں؟ کون سے update ہو سکتے ہیں، اور کون سے صرف replace؟",
+          "roman": "To khule sawal kya hain? Duniya mein kitne legacy aur embedded systems abhi chal rahe hain? Kaun se update ho sakte hain, aur kaun se sirf replace?",
+          "visual": {
+            "type": "clip",
+            "query": "city skyline night",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c9b14",
+          "text": "ذرائع کے مطابق ایسے تمام data structures کی مکمل فہرست بنانا تقریباً ناممکن ہے، اس لیے کئی کمزور جگہیں شاید ابھی چھپی ہوئی ہوں۔",
+          "roman": "Zaraye ke mutabiq aise tamam data structures ki mukammal fehrist banana taqreeban na-mumkin hai, is liye kai kamzor jagahein shayad abhi chhupi hui hon.",
+          "visual": {
+            "type": "clip",
+            "query": "airport runway plane takeoff",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c9b15",
+          "text": "اور 19 January 2038 کو 03:14:07 UTC کے بعد کیا ہوگا، یہ آج کی تیاری پر منحصر ہے۔",
+          "roman": "Aur 19 January 2038 ko 03:14:07 UTC ke baad kya hoga, yeh aaj ki tayyari par munhasir hai.",
+          "visual": {
+            "type": "clip",
+            "query": "dark server room blue",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        },
+        {
+          "id": "c9b16",
+          "text": "دوستو، آپ کے خیال میں کون سا system سب سے زیادہ خطرے میں ہے؟ Comments میں بتائیں، اور پسند آئے تو like کریں اور channel کو subscribe کریں۔",
+          "roman": "Dosto, aap ke khayal mein kaun sa system sab se zyada khatre mein hai? Comments mein batayein, aur pasand aaye to like karein aur channel ko subscribe karein.",
+          "visual": {
+            "type": "clip",
+            "query": "engineer walking corridor",
+            "prompt": "Server room: dark, rows of blinking racks with blue light, digital wall clock reading 03:14:07. Engineer (30s, South Asian, glasses, grey hoodie, modern office) reviewing code on a laptop. 1970s Unix engineers (young men, 1970s clothes, large mainframe room with magnetic tapes). Y2K era office, 1999: beige PCs, CRT monitors, nervous staff in business clothes. Embedded devices: car dashboard, router, IP camera, aircraft cockpit instruments."
+          }
+        }
+      ],
+      "checked": true,
+      "articleEn": [
+        "The biggest danger of the Year 2038 problem lies in legacy and embedded systems, meaning those that are rarely or never updated. Modern systems and software updates are moving to signed 64-bit integers. But one thing must be remembered: old compiled applications can still remain vulnerable. And a 64-bit operating system is not a complete guarantee either. If software internally stores timestamps in 32-bit integers, the problem comes alive again there.",
+        "According to sources, in 2026 Resolution 5 of the CGPM decided to end leap seconds in civil time, taking effect from 20 May 2027. After that, UTC will stay at a constant offset of 37 seconds from TAI, unless a leap hour is needed some time in the future. According to sources, it is possible that Unix time will be defined in terms of this new UTC in the future. So the standard itself is changing too.",
+        "Now let's take lessons from Y2K. Probably more than 300 billion dollars was spent preparing for it, and as a result most issues on 1 January 2000 were minor. There are two views on this. One holds that issues were few because preparation was done in time. The other holds that the danger was exaggerated from the start. International Data Corporation estimated that America may have wasted 40 billion dollars. But many countries with little effort stayed limited to minor issues.",
+        "Stopgap fixes such as date windowing created a new wave in 2020, when New York City parking meters began refusing credit cards. Windowing was not a permanent solution. Sources also say that the Unix-era habit of storing dates in a 32-bit word was the cause of a similar Y2K38 problem. In Y2K, many countries worked on coordination and contingency plans, and some experts believe that this very preparation prevented bigger problems.",
+        "So what are the open questions? How many legacy and embedded systems are still running in the world? Which can be updated, and which can only be replaced? According to sources, making a complete list of all such data structures is almost impossible, so many weak spots may still be hidden. And what happens after 03:14:07 UTC on 19 January 2038 depends on today's preparation.",
+        "Friends, which system do you think is most at risk? Tell us in the comments, and if you liked this, please like and subscribe to the channel."
+      ]
+    }
+  ],
+  "shorts": [
+    {
+      "id": "s1",
+      "chapter": 0,
+      "titleEn": "The Second When Computer Clocks Jump Back to 1901",
+      "hook": "Ek second mein 1901!",
+      "text": "کیا ایک second میں computers کی گھڑی 2038 سے سیدھا 1901 میں پہنچ سکتی ہے؟ 19 January 2038، رات 03:14:07 UTC۔ ایک server room میں سب کچھ معمول کے مطابق چل رہا ہے۔ پھر گھڑی ایک second آگے بڑھتی ہے۔ 03:14:08۔ اور بہت سے computers کے لیے وقت غلط سمت میں مڑ جاتا ہے۔ جن systems میں وقت signed 32-bit integer میں رکھا جاتا ہے، وہاں number اپنی آخری حد پار کر جاتا ہے۔ اسے integer overflow کہتے ہیں۔ number سب سے چھوٹی value بن جاتا ہے، اور machine اسے مستقبل نہیں، ماضی سمجھتی ہے۔ یعنی 13 December 1901 کی رات 20:45:52 UTC۔ مگر یہ سب ہوتا کیسے ہے؟ اور کیا ہر system اس کا شکار ہوگا؟ پوری کہانی ہمارے channel پر دیکھیں۔",
+      "roman": "Kya ek second mein computers ki ghari 2038 se seedha 1901 mein pahunch sakti hai? 19 January 2038, raat 03:14:07 UTC. Ek server room mein sab kuch mamool ke mutabiq chal raha hai. Phir ghari ek second aagay barhti hai. 03:14:08. Aur bohat se computers ke liye waqt ghalat simt mein mur jata hai. Jin systems mein waqt signed 32-bit integer mein rakha jata hai, wahan number apni aakhri hadd paar kar jata hai. Isay integer overflow kehte hain. number sab se chhoti value ban jata hai, aur machine isay mustaqbil nahin, maazi samajhti hai. Yani 13 December 1901 ki raat 20:45:52 UTC. Magar yeh sab hota kaise hai? Aur kya har system is ka shikar hoga? Poori kahani hamare channel par dekhein.",
+      "descriptionEn": "At 03:14:08 UTC on 19 January 2038, systems storing time in a signed 32-bit integer overflow and read the date as 13 December 1901.\nWhy does one extra second cause this?",
+      "tags": [
+        "Year2038",
+        "Y2038",
+        "Epochalypse",
+        "Unix time",
+        "integer overflow",
+        "32-bit",
+        "computer bug",
+        "tech explained",
+        "programming",
+        "Urdu explainer"
+      ]
+    },
+    {
+      "id": "s2",
+      "chapter": 4,
+      "titleEn": "The 2006 Bug That Crashed Software 32 Years Early",
+      "hook": "Jab bug 2006 mein aaya",
+      "text": "کیا 2038 کا bug 2006 میں ہی ایک software کو crash کر چکا تھا؟ May 2006 میں AOLserver software میں یہ مسئلہ سامنے آیا۔ اس میں ایک database request ایسی تھی جسے کبھی time out نہیں ہونا تھا۔ مگر اسے الگ سنبھالنے کے بجائے مستقبل کی ایک بہت دور کی تاریخ رکھ دی گئی۔ default configuration کے مطابق requests زیادہ سے زیادہ ایک ارب seconds بعد time out ہوتی تھیں۔ اور 2038 کی حد سے ایک ارب seconds پہلے 01:27:28 UTC، 13 May 2006 تھا۔ اس کے بعد بھیجی گئی requests کی time-out date حد سے آگے نکل گئی۔ حساب overflow ہوا، اور تاریخ ماضی میں چلی گئی۔ software crash ہو گیا۔ پھر operators نے کیا کیا؟ پوری کہانی ہمارے channel پر دیکھیں۔",
+      "roman": "Kya 2038 ka bug 2006 mein hi ek software ko crash kar chuka tha? May 2006 mein AOLserver software mein yeh masla samne aaya. Is mein ek database request aisi thi jise kabhi time out nahin hona tha. Magar isay alag sambhalne ke bajaye mustaqbil ki ek bohat door ki tareekh rakh di gayi. default configuration ke mutabiq requests zyada se zyada ek arab seconds baad time out hoti thin. Aur 2038 ki hadd se ek arab seconds pehle 01:27:28 UTC, 13 May 2006 tha. Is ke baad bheji gayi requests ki time-out date hadd se aagay nikal gayi. Hisaab overflow hua, aur tareekh maazi mein chali gayi. software crash ho gaya. Phir operators ne kya kiya? Poori kahani hamare channel par dekhein.",
+      "descriptionEn": "In May 2006, AOLserver requests set to time out after one billion seconds overflowed the 2038 limit and crashed the software.\nA real early warning of the Y2038 problem.",
+      "tags": [
+        "AOLserver",
+        "Y2038",
+        "2006 bug",
+        "Unix time",
+        "overflow",
+        "software crash",
+        "32-bit time",
+        "tech history",
+        "programming",
+        "Urdu explainer"
+      ]
+    },
+    {
+      "id": "s3",
+      "chapter": 1,
+      "titleEn": "Unix's First Clock Could Only Count About 2 Years",
+      "hook": "Unix ki pehli ghari",
+      "text": "کیا آپ جانتے ہیں کہ Unix کی پہلی گھڑی صرف سوا دو سال چل سکتی تھی؟ 1970 کی دہائی۔ Unix operating system کی ابتدائی شکل بن رہی تھی۔ سوال سادہ تھا: machine وقت کو اپنے اندر کیسے یاد رکھے؟ ابتدائی Unix میں وقت ایک 32-bit integer میں رکھا جاتا تھا، جو 60 Hz کی رفتار سے بڑھتا تھا۔ یہی اس زمانے کے hardware کے system clock کی رفتار تھی۔ مسئلہ یہ تھا کہ ایسے timestamps صرف سوا دو سال سے کچھ زیادہ کا عرصہ سنبھال سکتے تھے۔ اس لیے epoch بدلا جاتا رہا۔ 1 January 1971 اور 1 January 1972 کی آدھی رات، دونوں epochs رہے۔ پھر موجودہ epoch 1 January 1970 کیسے چنا گیا؟ پوری کہانی ہمارے channel پر دیکھیں۔",
+      "roman": "Kya aap jante hain ke Unix ki pehli ghari sirf sawa do saal chal sakti thi? 1970 ki dahai. Unix operating system ki ibtidai shakl ban rahi thi. Sawal sada tha: machine waqt ko apne andar kaise yaad rakhe? Ibtidai Unix mein waqt ek 32-bit integer mein rakha jata tha, jo 60 Hz ki raftar se barhta tha. Yehi is zamane ke hardware ke system clock ki raftar thi. Masla yeh tha ke aise timestamps sirf sawa do saal se kuch zyada ka arsa sambhal sakte thay. Is liye epoch badla jata raha. 1 January 1971 aur 1 January 1972 ki aadhi raat, donon epochs rahe. Phir mojooda epoch 1 January 1970 kaise chuna gaya? Poori kahani hamare channel par dekhein.",
+      "descriptionEn": "Early Unix stored time in a 32-bit integer ticking at 60 Hz, which covered only a little over two and a quarter years.\nSo the epoch was changed several times.",
+      "tags": [
+        "Unix",
+        "Unix epoch",
+        "60 Hz",
+        "Unix history",
+        "32-bit",
+        "timestamp",
+        "computer history",
+        "tech explained",
+        "programming",
+        "Urdu explainer"
+      ]
+    }
+  ],
+  "metaChecked": true,
+  "wordCount": 3906
+}
